@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayBesG
 titel: Bayerisches Besoldungsgesetz
-stand: Fassung gültig ab 01.10.2026
-gilt_ab: '2026-10-01'
+stand: Fassung gültig ab 01.12.2026
+gilt_ab: '2026-12-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBesG
 ---
 
 # Bayerisches Besoldungsgesetz (BayBesG)
 
-Stand: Fassung gültig ab 01.10.2026
+Stand: Fassung gültig ab 01.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBesG>
 
@@ -401,7 +401,7 @@ Die Beträge der aufsteigenden Grundgehaltssätze für die Besoldungsordnung A s
 
 - 1\. für die Wahrnehmung von Aufgaben nach Art. 3 des Bayerischen Verfassungsschutzgesetzes oder im Verfassungsschutzdienst bei einer Tätigkeit für eine Stelle im Sinn von Art. 3 Abs. 1 Nr. 3 des Bayerischen Sicherheitsüberprüfungsgesetzes,
 - 2\. im Polizeivollzugsdienst (Art. 1 des Polizeiorganisationsgesetzes, Art. 1 des Polizeiaufgabengesetzes),
-- 3\. in Justizvollzugsanstalten, an der Bayerischen Justizvollzugsakademie in Straubing, in abgeschlossenen Vorführbereichen der Gerichte, in Abschiebungshafteinrichtungen sowie in geschlossenen Abteilungen oder Stationen bei psychiatrischen Krankenhäusern oder bei Entziehungsanstalten, die ausschließlich dem Vollzug von Maßregeln der Sicherung und Besserung dienen,
+- 3\. in Justizvollzugsanstalten, an der Bayerischen Justizvollzugsakademie in Straubing, in abgeschlossenen Vorführbereichen der Gerichte, in für den Vollzug von Zurückweisungshaft, Abschiebungshaft oder Ausreisegewahrsam errichteten weiteren speziellen Hafteinrichtungen, in Einrichtungen, die zur Unterbringung während des Asylverfahrens an der Grenze einschließlich vorgeschaltetem Screening und für Rückkehrgrenzverfahren genutzt werden, sowie in geschlossenen Abteilungen oder Stationen bei psychiatrischen Krankenhäusern oder bei Entziehungsanstalten, die ausschließlich dem Vollzug von Maßregeln der Sicherung und Besserung dienen,
 - 4\. im Einsatzdienst der Feuerwehr (Art. 4 Abs. 1 des Bayerischen Feuerwehrgesetzes),
 - 5\. im Steuerfahndungsdienst (§§ 208 und 404 der Abgabenordnung),
 - 6\. als Hubschrauberführer oder Hubschrauberführerin sowie als Flugtechniker oder Flugtechnikerin mit einem gültigen Luftfahrtschein bei der Polizeihubschrauberstaffel in Bayern.
@@ -1672,6 +1672,8 @@ Vizepräsident, Vizepräsidentin der Verwaltung der staatlichen Schlösser, Gär
 
 Vizepräsident, Vizepräsidentin des Landesamts für Asyl und Rückführungen
 
+Vizepräsident, Vizepräsidentin des Landesamts für Bevölkerungsschutz im Staatsministerium des Innern, für Sport und Integration
+
 Vizepräsident, Vizepräsidentin des Landesamts für Finanzen
 
 Vizepräsident, Vizepräsidentin des Landesamts für Gesundheit und Lebensmittelsicherheit
@@ -1789,6 +1791,8 @@ Präsident, Präsidentin der Lotterie- und Spielbankverwaltung
 Präsident, Präsidentin der Verwaltung der staatlichen Schlösser, Gärten und Seen
 
 Präsident, Präsidentin des Landesamts für Asyl und Rückführungen
+
+Präsident, Präsidentin des Landesamts für Bevölkerungsschutz im Staatsministerium des Innern, für Sport und Integration⁴⁾
 
 Präsident, Präsidentin des Landesamts für Finanzen
 
@@ -2331,7 +2335,7 @@ Universitätsprofessor, Universitätsprofessorin²⁾
 >
 > 1) Als Eingangsamt.
 >
-> 2) Auch als Eingangsamt für den allgemeinen Vollzugsdienst bei den Justizvollzugsanstalten, für den Vollzugsdienst bei den für den Vollzug von Zurückweisungshaft, Abschiebungshaft oder Ausreisegewahrsam errichteten weiteren speziellen Hafteinrichtungen oder für die Fachlaufbahn Naturwissenschaft und Technik.
+> 2) Auch als Eingangsamt für den allgemeinen Vollzugsdienst bei den Justizvollzugsanstalten, für den Vollzugsdienst bei den für den Vollzug von Zurückweisungshaft, Abschiebungshaft oder Ausreisegewahrsam errichteten weiteren speziellen Hafteinrichtungen, in Einrichtungen, die zur Unterbringung während des Asylverfahrens an der Grenze einschließlich vorgeschaltetem Screening und für Rückkehrgrenzverfahren genutzt werden, oder für die Fachlaufbahn Naturwissenschaft und Technik.
 >
 > 3) Auch als Eingangsamt für den Werkdienst bei den Justizvollzugsanstalten.
 >
@@ -2563,6 +2567,8 @@ Universitätsprofessor, Universitätsprofessorin²⁾
 > 2) Des Landeskriminalamts oder des Polizeipräsidiums München.
 >
 > 3) Soweit der Amtsinhaber oder die Amtsinhaberin zugleich Professor oder Professorin ist, kann abweichend von Art. 5 Satz 1 die Besoldung aus dem zuerst übertragenen Amt gewährt werden. Dies gilt auch für befristete Leistungsbezüge für die Dauer der Befristung.
+>
+> 4) Als Abteilungsleiter oder Abteilungsleiterin.
 >
 > 1) In den Staatsministerien können zwei leitende Beamte oder Beamtinnen bestellt werden; die Ernennung zum Ministerialdirektor oder zur Ministerialdirektorin setzt voraus, dass dem Beamten oder der Beamtin mindestens die fachliche Teilamtsleitung über mehrere Abteilungen oder die ständige Vertretung über den gesamten Geschäftsbereich oder die Funktion eines Bevollmächtigten des Freistaates Bayern beim Bund übertragen ist.
 >
@@ -2918,8 +2924,8 @@ Gültig ab 1. Oktober 2026
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10** | **11** |  |  |  |
 | **2-Jahres-Rhythmus** |  |  |  |  |  |  |  |  |  |  |  |  |
-| **R 1** | 5 401,84 | 5 698,52 | 5 995,16 | 6 291,80 | 6 588,46 | 6 885,16 | 7 181,76 | 7 478,49 | 7 775,10 | 8 071,81 |  |  |
-| **R 2** |  |  | 6 705,31 | 7 001,98 | 7 298,65 | 7 595,31 | 7 891,95 | 8 188,56 | 8 485,26 | 8 781,89 |  |  |
+|  | **R 1** | 5 401,84 | 5 698,52 | 5 995,16 | 6 291,80 | 6 588,46 | 6 885,16 | 7 181,76 | 7 478,49 | 7 775,10 | 8 071,81 |  |
+|  | **R 2** |  |  | 6 705,31 | 7 001,98 | 7 298,65 | 7 595,31 | 7 891,95 | 8 188,56 | 8 485,26 | 8 781,89 |  |
 |  | **R 3** | 9 633,94 |  |  |  |  |  |  |  |  |  |  |
 |  | **R 4** | 10 182,33 |  |  |  |  |  |  |  |  |  |  |
 |  | **R 5** | 10 811,52 |  |  |  |  |  |  |  |  |  |  |
@@ -3047,8 +3053,8 @@ Gültig ab 1. Oktober 2026
 
 |  | Grundgehaltsspanne von – bis | **1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10** | **11** | **12** | **13** | **14** | **15** |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  | 2 848,18 | 3 170,47 | 3 536,70 | 3 952,77 | 4 425,62 | 4 976,05 | 5 612,89 | 6 336,53 | 7 158,71 | 8 092,87 | 9 154,35 | 10 360,35 | 11 730,69 | 13 287,66 |  | **Zonenstufe** | **Monatsbetrag** |  |  |
-|  | 2 848,17 | 3 170,46 | 3 536,69 | 3 952,76 | 4 425,61 | 4 976,04 | 5 612,88 | 6 336,52 | 7 158,70 | 8 092,86 | 9 154,34 | 10 360,34 | 11 730,68 | 13 287,65 |  |  |  |  |  |  |
+|  |  | 2 848,17 | 2 848,18 | 3 170,47 | 3 536,70 | 3 952,77 | 4 425,62 | 4 976,05 | 5 612,89 | 6 336,53 | 7 158,71 | 8 092,87 | 9 154,35 | 10 360,35 | 11 730,69 | 13 287,66 |  | **Zonenstufe** | **Monatsbetrag** |  |
+|  |  | 3 170,46 | 3 536,69 | 3 952,76 | 4 425,61 | 4 976,04 | 5 612,88 | 6 336,52 | 7 158,70 | 8 092,86 | 9 154,34 | 10 360,34 | 11 730,68 | 13 287,65 |  |  |  |  |  |  |
 |  | **Zonenstufe** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | **1** | Die betragsmäßige Zuordnung ergibt sich aus Anlage VI (VI.1, VI.2) zum Bundesbesoldungsgesetz. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | **1** | siehe Verweisung |  |
 |  | **2** | **2** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -3114,7 +3120,7 @@ Gültig ab 1. Oktober 2026
 <!-- norm id="anlage9" -->
 ### Anlage 9 Mehrarbeitsvergütung
 
-Stundensätze)
+(Stundensätze)
 
 Gültig ab 1. Oktober 2026
 

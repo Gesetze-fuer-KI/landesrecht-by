@@ -3,14 +3,14 @@ land: BY
 abkuerzung: ZustVSt
 titel: Verordnung über Organisation und Zuständigkeiten in der Bayerischen Steuerverwaltung
 kurztitel: Steuer-Zuständigkeitsverordnung
-stand: Fassung gültig ab 01.11.2026
-gilt_ab: '2026-11-01'
+stand: Fassung gültig ab 01.12.2026
+gilt_ab: '2026-12-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayZustVSt
 ---
 
 # Verordnung über Organisation und Zuständigkeiten in der Bayerischen Steuerverwaltung (ZustVSt)
 
-Stand: Fassung gültig ab 01.11.2026
+Stand: Fassung gültig ab 01.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayZustVSt>
 
@@ -400,7 +400,7 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Deggendorf |
 | 30 | Zwiesel | a) | Grunderwerbsteuer |  | Dingolfing,<br>Landshut,<br>Straubing |
 |  |  | b) | Erhebung |  | Deggendorf,<br>Grafenau,<br>Passau,<br>Straubing |
-|  |  | c) | die Feststellung der Grundsteueräquivalenzbeträge, Grundsteuerwerte, Grundsteuermessbeträge und der Grundsteuerzerlegungen |  | Amberg,<br>Deggendorf,<br>Dingolfing,<br>Eggenfelden,<br>Eichstätt,<br>Erding,<br>Grafenau,<br>Ingolstadt,<br>Kempten-Immenstadt,<br>Mittelfranken-West,<br>Nördlingen,<br>Nürnberg,<br>Pfaffenhofen,<br>Starnberg,<br>Straubing,<br>Wunsiedel |
+|  |  | c) | die Feststellung der Grundsteueräquivalenzbeträge, Grundsteuerwerte, Grundsteuermessbeträge und der Grundsteuerzerlegungen |  | Amberg,<br>Deggendorf,<br>Dingolfing,<br>Eggenfelden,<br>Eichstätt,<br>Erding,<br>Grafenau,<br>Ingolstadt,<br>Kaufbeuren,<br>Kempten-Immenstadt,<br>Mittelfranken-Ost,<br>Mittelfranken-West,<br>Nördlingen,<br>Nürnberg,<br>Pfaffenhofen,<br>Starnberg,<br>Straubing,<br>Wunsiedel |
 |  | **Regierungsbezirk Oberpfalz** |  |  |  |  |
 | 31 | Amberg | a) | Besteuerung der Körperschaften |  | Neumarkt i. d. OPf. |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Neumarkt i. d. OPf. |
@@ -491,7 +491,7 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Obernburg a. Main |
 |  |  | f) | Liquiditätsprüfung |  | Obernburg a. Main |
 |  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Lohr a. Main,<br>Obernburg a.Main |
-| 50 | Bad Kissingen | a) | Besteuerung der Körperschaften |  | Bad Neustadt a. d. Saale |
+| 51 | Bad Kissingen | a) | Besteuerung der Körperschaften |  | Bad Neustadt a. d. Saale |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Bad Neustadt a. d. Saale |
 |  |  | c) | Betriebsprüfung |  | Bad Neustadt a. d. Saale |
 |  |  | d) | Umsatzsteuerprüfung |  | Bad Neustadt a. d. Saale |

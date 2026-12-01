@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayKlimaG
 titel: Bayerisches Klimaschutzgesetz
-stand: Fassung gültig ab 01.04.2026
-gilt_ab: '2026-04-01'
+stand: Fassung gültig ab 01.12.2026
+gilt_ab: '2026-12-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayKlimaG
 ---
 
 # Bayerisches Klimaschutzgesetz (BayKlimaG)
 
-Stand: Fassung gültig ab 01.04.2026
+Stand: Fassung gültig ab 01.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayKlimaG>
 
@@ -28,15 +28,13 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 <!-- norm id="art2" -->
 ## Art. 2 Minderungsziele
 
-(1) ¹Das CO₂-Äquivalent der Treibhausgasemissionen je Einwohner soll bis zum Jahr 2030 um mindestens 65 % gesenkt werden, bezogen auf den Durchschnitt des Jahres 1990. ²Der Koordinierungsstab nach Art. 13 hat bei Hinweisen auf das Verfehlen der Zielmarke nach Satz 1 im Jahr 2025 dem Ministerrat zusätzliche steuernde Maßnahmen vorzuschlagen.
+(1) Der Freistaat Bayern trägt zur Erreichung der nationalen Klimaschutzziele gemäß Bundes-Klimaschutzgesetz (KSG) bei, indem er anstrebt, dass die Treibhausgasemissionen je Einwohner in Bayern bis zum Erreichen der Klimaneutralität Deutschlands in jedem Zieljahr den bundesdeutschen Durchschnittswert unterschreiten.
 
-(2) Spätestens bis zum Jahr 2040 soll Bayern klimaneutral sein.
+(2) ¹Jeder soll nach seinen Möglichkeiten zur Verwirklichung der Minderungsziele beitragen. ²Die staatlichen Behörden unterstützen die Verwirklichung der Minderungsziele im Rahmen ihrer hoheitlichen Tätigkeit.
 
-(3) ¹Jeder soll nach seinen Möglichkeiten zur Verwirklichung der Minderungsziele beitragen. ²Die staatlichen Behörden unterstützen die Verwirklichung der Minderungsziele im Rahmen ihrer hoheitlichen Tätigkeit.
+(3) Treibhausgase im Sinne dieses Gesetzes sind die in Anhang V Teil 2 der Verordnung (EU) 2018/1999 genannten Stoffe, die in Bayern emittiert werden.
 
-(4) Treibhausgase im Sinne dieses Gesetzes sind die in Anhang V Teil 2 der Verordnung (EU) 2018/1999 genannten Stoffe, die in Bayern emittiert werden.
-
-(5) ¹Bei der Verwirklichung der Minderungsziele kommt der Energieeinsparung, der effizienten Bereitstellung, Umwandlung, Nutzung und Speicherung von Energie, dem Ausbau erneuerbarer Energien, dem energie- und ressourcenschonenden Einsatz der Informations- und Kommunikationstechnik und digitaler Instrumente sowie der Modernisierung des Verkehrssektors und der energetischen Sanierung des Gebäudebestands besondere Bedeutung zu. ²Die Errichtung und der Betrieb von Anlagen zur Erzeugung von erneuerbaren Energien sowie den dazugehörigen Nebenanlagen liegen im überragenden öffentlichen Interesse und dienen der öffentlichen Sicherheit.
+(4) ¹Bei der Verwirklichung der Minderungsziele kommt der Energieeinsparung, der effizienten Bereitstellung, Umwandlung, Nutzung und Speicherung von Energie, dem Ausbau erneuerbarer Energien, dem energie- und ressourcenschonenden Einsatz der Informations- und Kommunikationstechnik und digitaler Instrumente sowie der Modernisierung des Verkehrssektors und der energetischen Sanierung des Gebäudebestands besondere Bedeutung zu. ²Die Errichtung und der Betrieb von Anlagen zur Erzeugung von erneuerbaren Energien sowie den dazugehörigen Nebenanlagen liegen im überragenden öffentlichen Interesse und dienen der öffentlichen Sicherheit.
 
 <!-- norm id="art3" -->
 ## Art. 3 Vorbildfunktion des Staates
@@ -56,7 +54,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 <!-- norm id="art4" -->
 ## Art. 4 Ausgleich von Treibhausgasemissionen
 
-(1) ¹Die Behörden und Einrichtungen der unmittelbaren Staatsverwaltung des Freistaates Bayern gleichen spätestens ab dem Jahr 2028 unbeschadet des Vorrangs der Vermeidung ihre verbleibenden Treibhausgasemissionen mit geeigneten Maßnahmen zugunsten des Klimaschutzes aus. ²Für die Staatskanzlei und die Staatsministerien gilt Satz 1 bereits ab dem Jahr 2023. ³Den kommunalen Gebietskörperschaften wird empfohlen, entsprechend Satz 1 zu verfahren.
+(1) ¹Die Behörden und Einrichtungen der unmittelbaren Staatsverwaltung des Freistaates Bayern gleichen spätestens ab dem Jahr 2028 unbeschadet des Vorrangs der Vermeidung ihre verbleibenden Treibhausgasemissionen mit geeigneten Maßnahmen zugunsten des Klimaschutzes aus. ²Für die Staatskanzlei und die Staatsministerien gilt Satz 1 bereits ab dem Jahr 2023. ³Geeignete Maßnahmen nach Satz 1 sind auch Maßnahmen nach Art. 3 Abs. 3, soweit sie zu einer nachweisbaren Treibhausgaseinsparung führen ⁴Den kommunalen Gebietskörperschaften wird empfohlen, entsprechend Satz 1 zu verfahren.
 
 (2) ¹Das Landesamt für Umwelt kann
 
@@ -70,17 +68,17 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 
 (1) Die Staatsregierung stellt
 
-- 1\. ein Bayerisches Klimaschutzprogramm mit Maßnahmen zur Erreichung der in Art. 2 Abs. 1 und 2 genannten Minderungsziele einschließlich sachgerechter landesbezogener Beiträge zu den bundesweiten Sektorzielen nach Anlage 2 des Bundes-Klimaschutzgesetzes und
+- 1\. ein Bayerisches Klimaschutzprogramm mit Maßnahmen zur Unterstützung der in Art. 2 genannten Minderungsziele und
 - 2\. eine Strategie zur Anpassung an die Folgen des Klimawandels
 
 auf und schreibt diese regelmäßig fort.
 
-(2) ¹Den kommunalen Gebietskörperschaften wird empfohlen, in Übereinstimmung mit den Programmen nach Abs. 1 ergänzende örtliche Klimaschutzprogramme und Anpassungsstrategien aufzustellen und die darin vorgesehenen Maßnahmen umzusetzen. ²Das Landesamt für Umwelt unterstützt die kommunalen Gebietskörperschaften dabei, indem es ortsbezogene Daten zu den Möglichkeiten nachhaltiger Nutzung erneuerbarer Energien erhebt, aufbereitet, fortschreibt und veröffentlicht.
+(2) ¹Den kommunalen Gebietskörperschaften wird empfohlen, in Übereinstimmung mit den Programmen nach Abs. 1 ergänzende örtliche Klimaschutzprogramme und Anpassungsstrategien aufzustellen und die darin vorgesehenen Maßnahmen umzusetzen. ²Das Landesamt für Umwelt unterstützt die kommunalen Gebietskörperschaften dabei, indem es ortsbezogene Daten zu den Möglichkeiten nachhaltiger Nutzung erneuerbarer Energien erhebt, aufbereitet, fortschreibt und veröffentlicht. ³Hat eine kreisfreie Gemeinde oder ein Landkreis ein Klimaanpassungskonzept nach § 12 des Bundes-Klimaanpassungsgesetzes (KAnG) aufgestellt, ist dieses der zuständigen Regierung bis 31. Dezember 2027 zur Kenntnis zu geben.
 
 <!-- norm id="art6" -->
 ## Art. 6 Erhebung von Kehrbuchdaten
 
-¹Die bevollmächtigten Bezirksschornsteinfeger übermitteln zum Zweck einer räumlich hochaufgelösten Energie- und Emissionsberichterstattung beginnend mit dem Berichtsjahr 2022 dem Landesamt für Statistik jährlich jeweils für das Ende des Vorjahres die folgenden Erhebungsmerkmale zu den im Kehrbuch erfassten Anlagen maschinell verwertbar und lesbar in elektronischer Form:
+(1) ¹Die bevollmächtigten Bezirksschornsteinfeger übermitteln zum Zweck einer räumlich hochaufgelösten Energie- und Emissionsberichterstattung beginnend mit dem Berichtsjahr 2022 dem Landesamt für Statistik jährlich jeweils für das Ende des Vorjahres die folgenden Erhebungsmerkmale zu den im Kehrbuch erfassten Anlagen maschinell verwertbar und lesbar in elektronischer Form:
 
 - 1\. Art,
 - 2\. Brennstoff,
@@ -90,7 +88,9 @@ auf und schreibt diese regelmäßig fort.
 - 6\. Standort und
 - 7\. Anschrift.
 
-²Von den bevollmächtigen Bezirksschornsteinfegern als Auskunftspflichtigen sind als Hilfsmerkmale Name, Anschrift, Telefonnummer und E-Mail-Adresse zu erfassen.
+²Von den bevollmächtigten Bezirksschornsteinfegern als Auskunftspflichtigen sind als Hilfsmerkmale Name, Anschrift, Telefonnummer und E-Mail-Adresse zu erfassen. ³Für die Erhebung besteht seitens der bevollmächtigten Bezirksschornsteinfeger Auskunftspflicht. ⁴Die Auskunftspflicht erstreckt sich auch auf übergebene Kehrbücher.
+
+(2) ¹Das Landesamt für Statistik darf die nach Abs. 1 erhobenen Merkmale auf Anfrage einer öffentlichen Stelle, insbesondere einer Kreisverwaltungsbehörde, – soweit fachlich erforderlich auch Einzelangaben – an diese übermitteln, wenn dies im Einzelfall zur Erfüllung der gesetzlich übertragenen Aufgaben der empfangenden Stelle zum Schutz vor Luft-, Boden- oder Gewässerverschmutzung oder zur Sicherstellung der Gasversorgung erforderlich ist. ²Eine Verarbeitung der übermittelten Daten durch die empfangende Stelle ist nur zu den in Satz 1 genannten Zwecken zulässig.
 
 <!-- norm id="art7" -->
 ## Art. 7 Staatliche Zuwendungen
@@ -127,7 +127,7 @@ auf und schreibt diese regelmäßig fort.
 <!-- norm id="art13" -->
 ## Art. 13 Koordinierungsstab
 
-¹Als Steuerungs- und Kontrollinstanz für ein klimaneutrales Bayern 2040 besteht ein Koordinierungsstab Klimaschutz aus Staatskanzlei und Staatsministerien. ²Er überwacht die Einhaltung der landesbezogenen Minderungsbeiträge und entwickelt Vorschläge zur Fortentwicklung der geeigneten Maßnahmen. ³Das Staatsministerium unterrichtet den Ministerrat über die Ergebnisse.
+¹Als Steuerungs- und Kontrollinstanz für ein klimaneutrales Bayern besteht ein Koordinierungsstab Klimaschutz aus Staatskanzlei und Staatsministerien. ²Er überwacht die Einhaltung der landesbezogenen Minderungsbeiträge und entwickelt Vorschläge zur Fortentwicklung der geeigneten Maßnahmen. ³Das Staatsministerium unterrichtet den Ministerrat über die Ergebnisse.
 
 <!-- norm id="art14" -->
 ## Art. 14 Inkrafttreten

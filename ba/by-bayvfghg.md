@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: VfGHG
 titel: Gesetz über den Bayerischen Verfassungsgerichtshof
-stand: Fassung gültig ab 01.01.2025
-gilt_ab: '2025-01-01'
+stand: Fassung gültig ab 01.12.2026
+gilt_ab: '2026-12-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayVfGHG
 ---
 
 # Gesetz über den Bayerischen Verfassungsgerichtshof (VfGHG)
 
-Stand: Fassung gültig ab 01.01.2025
+Stand: Fassung gültig ab 01.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayVfGHG>
 
@@ -54,12 +54,12 @@ Der Verfassungsgerichtshof ist zuständig zur Entscheidung
 (2) ¹An den einzelnen Verfahren wirken mit:
 
 - 1\. in den Fällen des Art. 2 Nr. 1 der Präsident, acht berufsrichterliche Mitglieder, von denen drei dem Verwaltungsgerichtshof angehören, sowie zehn weitere Mitglieder,
-- 2\. in den Fällen des Art. 2 Nrn. 5, 7 und 8 und, wenn der Organstreit die Verfassungsmäßigkeit einer Rechtsvorschrift betrifft, auch im Fall des Art. 2 Nr. 4, der Präsident und acht berufsrichterliche Mitglieder, von denen drei dem Verwaltungsgerichtshof angehören,
+- 2\. in den Fällen des Art. 2 Nr. 5, 7 und 8 und, wenn der Organstreit die Verfassungsmäßigkeit einer Rechtsvorschrift betrifft, auch im Fall des Art. 2 Nr. 4, der Präsident und acht berufsrichterliche Mitglieder, von denen drei dem Verwaltungsgerichtshof angehören,
 - 3\. in den übrigen Fällen der Präsident, drei berufsrichterliche Mitglieder, von denen zwei dem Verwaltungsgerichtshof angehören, und fünf weitere Mitglieder.
 
 ²Für die Verfahrensarten im Sinn des Satzes 1 können im Geschäftsverteilungsplan jeweils mehrere Spruchgruppen gebildet werden. ³Jedes Mitglied des Verfassungsgerichtshofs gehört mindestens einer Spruchgruppe an.
 
-(3) ¹Kommt der Verfassungsgerichtshof in einem vor ihm anhängigen anderen Verfahren in der Zusammensetzung nach Art. 3 Abs. 2 Nrn. 1 oder 3 zu der Auffassung, daß eine entscheidungserhebliche Rechtsvorschrift des bayerischen Landesrechts verfassungswidrig sei, so hat er über diese Frage in der in Art. 3 Abs. 2 Nr. 2 vorgeschriebenen Zusammensetzung vorab zu entscheiden. ²Er hat das bei ihm anhängige Verfahren bis zu dieser Entscheidung auszusetzen. ³Die Entscheidung ist zu begründen und die für verfassungswidrig gehaltene Rechtsvorschrift zu bezeichnen.
+(3) ¹Kommt der Verfassungsgerichtshof in einem vor ihm anhängigen anderen Verfahren in der Zusammensetzung nach Abs. 2 Satz 1 Nr. 1 oder Nr. 3 zu der Auffassung, daß eine entscheidungserhebliche Rechtsvorschrift des bayerischen Landesrechts verfassungswidrig sei, so hat er über diese Frage in der in Art. 3 Abs. 2 Nr. 2 vorgeschriebenen Zusammensetzung vorab zu entscheiden. ²Er hat das bei ihm anhängige Verfahren bis zu dieser Entscheidung auszusetzen. ³Die Entscheidung ist zu begründen und die für verfassungswidrig gehaltene Rechtsvorschrift zu bezeichnen.
 
 (4) ¹Hält eine Spruchgruppe ihre Zuständigkeit nicht für gegeben, gibt sie durch Beschluß das Verfahren an die nach ihrer Ansicht zuständige Spruchgruppe ab. ²Hält sich auch diese nicht für zuständig, bestimmt das Berufsrichterplenum die zuständige Spruchgruppe mit bindender Wirkung; das gleiche gilt, wenn mehrere Spruchgruppen sich für zuständig halten.
 
@@ -109,12 +109,12 @@ Der Verfassungsgerichtshof ist zuständig zur Entscheidung
 <!-- norm id="art8" -->
 ### Art. 8 Vorrang der Amtsausübung
 
-¹Die Tätigkeit als Mitglied des Verfassungsgerichtshofs geht allen anderen Aufgaben vor. ²Der Generalsekretär ist von den Aufgaben im richterlichen Hauptamt freigestellt. ³Für den Präsidenten und die berufsrichterlichen Mitglieder des Verfassungsgerichtshofs gelten die Vorschriften des Bayerischen Richter- und Staatsanwaltsgesetzes sowie des Deutschen Richtergesetzes nicht hinsichtlich ihrer Stellung als Verfassungsrichter.
+¹Die Tätigkeit als Mitglied des Verfassungsgerichtshofs geht allen anderen Aufgaben vor. ²Der Generalsekretär ist von den Aufgaben im richterlichen Hauptamt freigestellt. ³Für den Präsidenten und die berufsrichterlichen Mitglieder des Verfassungsgerichtshofs gelten die Vorschriften des Bayerischen Richter- und Staatsanwaltsgesetzes sowie des Deutschen Richtergesetzes (DRiG) nicht hinsichtlich ihrer Stellung als Verfassungsrichter.
 
 <!-- norm id="art9" -->
 ### Art. 9 Ausschließung und Ablehnung
 
-Auf die Ausschließung und die Ablehnung eines Mitglieds des Verfassungsgerichtshofs sind die Vorschriften der §§ 22 bis 30 StPO entsprechend anzuwenden.
+Auf die Ausschließung und die Ablehnung eines Mitglieds des Verfassungsgerichtshofs sind die Vorschriften der §§ 22 bis 30 der Strafprozeßordnung (StPO) entsprechend anzuwenden.
 
 <!-- norm id="art10" -->
 ### Art. 10 Geschäftsverteilung
@@ -155,9 +155,23 @@ Beim Verfassungsgerichtshof wird eine Geschäftsstelle eingerichtet.
 <!-- norm id="art14" -->
 #### Art. 14 Antragstellung
 
-(1) ¹Das Verfahren vor dem Verfassungsgerichtshof wird nur auf schriftlichen Antrag eingeleitet. ²Dem Antrag und allen anderen Schriftsätzen sind jeweils so viele Abschriften beizufügen, als weitere Beteiligte vorhanden sind.
+(1) ¹Das Verfahren vor dem Verfassungsgerichtshof wird auf schriftlichen Antrag eingeleitet. ²Dem Antrag und allen anderen Schriftsätzen sind jeweils so viele Abschriften beizufügen, als weitere Beteiligte vorhanden sind. ³Das gilt nicht für elektronisch übermittelte Dokumente.
 
 (2) ¹Den übrigen Beteiligten ist vom Verfassungsgerichtshof eine Abschrift des Antrags zu übermitteln. ²Zugleich ist ihnen Gelegenheit zu geben, innerhalb bestimmter Frist schriftlich Stellung zu nehmen.
+
+<!-- norm id="art14a" -->
+#### Art. 14a Elektronischer Rechtsverkehr
+
+¹Die Vorschriften der Verwaltungsgerichtsordnung (VwGO) zum elektronischen Rechtsverkehr sowie die auf dieser Grundlage erlassenen Rechtsverordnungen finden entsprechende Anwendung. ²Abweichend davon gilt die Nutzungspflicht des § 55d VwGO für den darin genannten Nutzerkreis ab dem 1. März 2027.
+
+<!-- norm id="art14b" -->
+#### Art. 14b Elektronische Aktenführung
+
+(1) Die Verfahrensakten werden elektronisch geführt, soweit der Verfassungsgerichtshof im Einzelfall nichts anderes bestimmt.
+
+(2) ¹Der Verfassungsgerichtshof bestimmt in seiner Geschäftsordnung den Zeitpunkt, von dem an die Verfahrensakten elektronisch geführt werden, und legt die organisatorisch-technischen Rahmenbedingungen für die Bildung, Führung und Verwahrung der elektronischen Akten einschließlich der einzuhaltenden Anforderungen der Barrierefreiheit fest. ²Die elektronische Aktenführung kann auf einzelne Verfahrensarten beschränkt werden.
+
+(3) § 55b Abs. 2 bis 6 VwGO findet entsprechende Anwendung.
 
 <!-- norm id="art15" -->
 #### Art. 15 Zustellung, Ladung
@@ -169,7 +183,7 @@ Beim Verfassungsgerichtshof wird eine Geschäftsstelle eingerichtet.
 
 (1) ¹Die Beteiligten können sich in jeder Lage des Verfahrens durch Bevollmächtigte vertreten lassen. ²Die Vollmacht ist schriftlich zu erteilen oder zu bestätigen und kann nachgereicht werden. ³Der Verfassungsgerichtshof kann hierfür eine Frist bestimmen.
 
-(2) ¹Erfordert es die Sach- und Rechtslage oder ist der Antragsteller zum Vortrag nicht geeignet, so kann ihm der Verfassungsgerichtshof auftragen, einen Bevollmächtigten nach Absatz 4 Satz 1 zu bestellen. ²Der Verfassungsgerichtshof kann mehreren Beteiligten mit gleichen Interessen die Bestellung eines gemeinsamen Bevollmächtigten auftragen.
+(2) ¹Erfordert es die Sach- und Rechtslage oder ist der Antragsteller zum Vortrag nicht geeignet, so kann ihm der Verfassungsgerichtshof auftragen, einen Bevollmächtigten nach Abs. 4 Satz 1 zu bestellen. ²Der Verfassungsgerichtshof kann mehreren Beteiligten mit gleichen Interessen die Bestellung eines gemeinsamen Bevollmächtigten auftragen.
 
 (3) Ist ein Bevollmächtigter bestellt, so sind die Mitteilungen des Gerichts an ihn zu richten.
 
@@ -195,12 +209,12 @@ Beim Verfassungsgerichtshof wird eine Geschäftsstelle eingerichtet.
 <!-- norm id="art18" -->
 #### Art. 18 Amts- und Rechtshilfe
 
-¹Gerichte und Behörden haben dem Verfassungsgerichtshof Rechts- und Amtshilfe zu leisten und ihm insbesondere die von ihm verlangten Akten und Urkunden vorzulegen. ²§ 99 Abs. 1 und 2 Sätze 1 und 2 VwGO finden entsprechende Anwendung.
+¹Gerichte und Behörden haben dem Verfassungsgerichtshof Rechts- und Amtshilfe zu leisten und ihm insbesondere die von ihm verlangten Akten und Urkunden vorzulegen. ²§ 99 Abs. 1 und 2 Satz 1 und 5 bis 11 VwGO findet mit der Maßgabe, dass die Entscheidung im Sinn des § 99 Abs. 2 Satz 1 VwGO dem Verfassungsgerichtshof obliegt, entsprechende Anwendung.
 
 <!-- norm id="art19" -->
 #### Art. 19 Akteneinsicht
 
-(1) ¹Die Beteiligten haben das Recht, auf der Geschäftsstelle des Verfassungsgerichtshofs Einsicht in die Akten zu nehmen. ²Ist für einen Beteiligten die Akteneinsicht auf der Geschäftsstelle des Verfassungsgerichtshofs wegen persönlicher Umstände erheblich erschwert oder unmöglich, so können die Akten an ein anderes Gericht oder eine andere Behörde zur Einsichtnahme übersandt werden.
+(1) ¹Die Beteiligten haben das Recht, auf der Geschäftsstelle des Verfassungsgerichtshofs Einsicht in die Akten zu nehmen; § 100 Abs. 2 Satz 1 bis 4 VwGO gilt entsprechend. ²Ist für einen Beteiligten die Akteneinsicht auf der Geschäftsstelle des Verfassungsgerichtshofs wegen persönlicher Umstände erheblich erschwert oder unmöglich, so können die Akten an ein anderes Gericht oder eine andere Behörde zur Einsichtnahme übersandt werden.
 
 (2) ¹Ausgenommen von dem Recht auf Akteneinsicht sind Akten oder Aktenstücke, deren Einsichtnahme vom Verfassungsgerichtshof mit dem Staatswohl für unvereinbar erklärt wird. ²Hält der Präsident die Einsichtnahme in Akten oder Aktenstücke mit dem Staatswohl für unvereinbar, so ist diese bis zur Entscheidung des Verfassungsgerichtshofs vorläufig zu verweigern; dasselbe gilt, wenn der Landtag, die Staatsregierung oder das zuständige Staatsministerium, soweit sie am Verfahren beteiligt sind, die Einsichtnahme mit dem Staatswohl für unvereinbar halten. ³Die Entscheidung des Verfassungsgerichtshofs ist unverzüglich herbeizuführen. ⁴Er entscheidet in der für die Hauptsache nach Art. 3 Abs. 2 vorgeschriebenen Besetzung.
 
@@ -242,7 +256,7 @@ Der Präsident kann für jedes Verfahren aus dem Kreis der berufsrichterlichen M
 
 (2) ¹Die Beteiligten werden von allen Beweisterminen unter Mitteilung des Beweisthemas benachrichtigt und können der Beweisaufnahme beiwohnen. ²Sie können an Zeugen und Sachverständige sachdienliche Fragen richten oder richten lassen. ³Über die Aussagen von Zeugen, Sachverständigen und Beteiligten ist eine Niederschrift aufzunehmen.
 
-(3) Bei Beweisaufnahmen außerhalb der Sitzung entscheidet über eine Beschwerde gegen die Festsetzung eines Ordnungsmittels im Fall des § 180 GVG oder die Anordnung von Zwangsmitteln der Verfassungsgerichtshof in der kleinen Besetzung; im übrigen sind richterliche Maßnahmen im Rahmen der Beweisaufnahme nicht gesondert anfechtbar.
+(3) Bei Beweisaufnahmen außerhalb der Sitzung entscheidet über eine Beschwerde gegen die Festsetzung eines Ordnungsmittels im Fall des § 180 des Gerichtsverfassungsgesetzes (GVG) oder die Anordnung von Zwangsmitteln der Verfassungsgerichtshof in der kleinen Besetzung; im übrigen sind richterliche Maßnahmen im Rahmen der Beweisaufnahme nicht gesondert anfechtbar.
 
 (4) Auf die Beweisaufnahme finden im übrigen in den Fällen des Art. 2 Nr. 1 die Vorschriften der Strafprozeßordnung, in den übrigen Fällen die Vorschriften der Zivilprozessordnung entsprechende Anwendung.
 
@@ -257,7 +271,7 @@ Der Präsident kann für jedes Verfahren aus dem Kreis der berufsrichterlichen M
 
 (4) Die Mitglieder des Verfassungsgerichtshofs sind verpflichtet, über den Gang der Beratung und Abstimmung Stillschweigen zu wahren.
 
-(5) Im übrigen sind hinsichtlich der Öffentlichkeit, Sitzungspolizei, Gerichtssprache, Beratung und Abstimmung die Vorschriften der Titel 14 bis 16 des Gerichtsverfassungsgesetzes entsprechend anwendbar.
+(5) Im übrigen sind hinsichtlich der Öffentlichkeit, Sitzungspolizei, Gerichtssprache, Beratung und Abstimmung die Vorschriften der Titel 14 bis 16 GVG entsprechend anwendbar.
 
 <!-- norm id="art25" -->
 #### Art. 25 Entscheidung
@@ -272,7 +286,7 @@ Der Präsident kann für jedes Verfahren aus dem Kreis der berufsrichterlichen M
 
 (5) Jeder Richter hat das Recht, seine von der Entscheidung oder von deren Begründung abweichende Ansicht in einem Sondervotum schriftlich niederzulegen; das Sondervotum ist ohne Angabe des Verfassers der Entscheidung anzuschließen.
 
-(6) Ausfertigungen der Entscheidung sind den Beteiligten durch den Urkundsbeamten der Geschäftsstelle zuzustellen.
+(6) Abschriften der Entscheidung sind den Beteiligten durch den Urkundsbeamten der Geschäftsstelle zuzustellen.
 
 (7) Wird eine Rechtsvorschrift für verfassungswidrig, nichtig oder nur in einer bestimmten Auslegung für verfassungsgemäß erklärt, ist die Entscheidung des Verfassungsgerichtshofs im Gesetz- und Verordnungsblatt zu veröffentlichen.
 
@@ -311,7 +325,7 @@ Der Präsident kann für jedes Verfahren aus dem Kreis der berufsrichterlichen M
 
 (4) ¹Gegen den Kostenfestsetzungsbeschluß kann binnen einer Frist von zwei Wochen ab Zustellung Erinnerung eingelegt werden. ²Über die Erinnerung entscheidet der Verfassungsgerichtshof in der kleinen Besetzung. ³Die Erinnerung hat aufschiebende Wirkung.
 
-(5) Der Verfassungsgerichtshof setzt in der kleinen Besetzung den Gegenstandswert nach der Bundesgebührenordnung für Rechtsanwälte fest.
+(5) Der Verfassungsgerichtshof setzt in der kleinen Besetzung den Gegenstandswert nach dem Rechtsanwaltsvergütungsgesetz (RVG) fest.
 
 <!-- norm id="art29" -->
 #### Art. 29 Bindungswirkung der Entscheidung, Vollzug
@@ -385,7 +399,7 @@ Die Anklageschrift wird dem Angeklagten zugestellt.
 
 (5) ¹Vor Abschluß der Voruntersuchung ist dem Angeklagten Gelegenheit zu seiner Verteidigung zu geben. ²Nach der abschließenden Anhörung legt der Untersuchungsführer die Akten mit einem zusammenfassenden Bericht dem Präsidenten vor.
 
-(6) ¹Im Übrigen finden Art. 26, 27, 29, 30, 32 und 51 Abs. 2, Art. 54 des Bayerischen Disziplinargesetzes auf die Voruntersuchung entsprechende Anwendung. ²Dem Angeklagten ist zu gestatten, die Akten und beigezogenen Schriftstücke einzusehen, soweit dies ohne Gefährdung des Untersuchungszwecks möglich ist. ³An Stelle des Verwaltungsgerichts entscheidet der Verfassungsgerichtshof in der kleinen Besetzung.
+(6) ¹Im Übrigen finden Art. 26, 27, 29, 30, 32 und 51 Abs. 2, Art. 54 des Bayerischen Disziplinargesetzes (BayDG) auf die Voruntersuchung entsprechende Anwendung. ²Dem Angeklagten ist zu gestatten, die Akten und beigezogenen Schriftstücke einzusehen, soweit dies ohne Gefährdung des Untersuchungszwecks möglich ist. ³An Stelle des Verwaltungsgerichts entscheidet der Verfassungsgerichtshof in der kleinen Besetzung.
 
 (7) Der Präsident des Verfassungsgerichtshofs kann in den Fällen, in denen eine Voruntersuchung nicht stattfindet, zur Vorbereitung der Verhandlung vor dem Verfassungsgerichtshof einzelne Ermittlungen anordnen und mit der Durchführung ein berufsrichterliches Mitglied der zuständigen Spruchgruppe beauftragen.
 
@@ -468,7 +482,7 @@ Im übrigen finden auf die Verhandlung vor dem Verfassungsgerichtshof die Vorsch
 
 (2) ¹Der Antragsteller und die Wählergruppe müssen sich durch einen Bevollmächtigten vertreten lassen. ²Dieser hat bei seiner ersten Äußerung eine schriftliche Vollmacht vorzulegen. ³Wird der Antrag von einer politischen Partei gestellt, ist zugleich der Nachweis vorzulegen, daß die Vollmacht von dem nach der Parteisatzung hierzu Berechtigten erteilt wurde.
 
-(3) Ausfertigungen der Entscheidung sind der Staatsregierung, auch wenn sie den Antrag nicht gestellt hat, den Bevollmächtigten des Antragstellers und der beteiligten Wählergruppe, dem Landtag und dem Landeswahlleiter zuzustellen.
+(3) Abschriften der Entscheidung sind der Staatsregierung, auch wenn sie den Antrag nicht gestellt hat, den Bevollmächtigten des Antragstellers und der beteiligten Wählergruppe, dem Landtag und dem Landeswahlleiter zuzustellen.
 
 <!-- gliederung id="dritterteil-kapitelii-3abschnitt" ebene="3" -->
 #### 3. Abschnitt Entscheidungen über die Gültigkeit der Wahl der Mitglieder des Landtags und den Verlust der Mitgliedschaft beim Landtag (Art. 2 Nr. 3)
@@ -486,12 +500,12 @@ Im übrigen finden auf die Verhandlung vor dem Verfassungsgerichtshof die Vorsch
 
 (3) ¹Der fristgemäß eingereichte Antrag ist den weiteren Beteiligten zur Äußerung binnen einer zu bestimmenden Frist mitzuteilen. ²Beteiligt sind außer dem Antragsteller der Landtag und die Personen, deren Mitgliedschaft im Landtag durch die beantragte Entscheidung betroffen wäre. ³Die Äußerung und die Gegenerklärung erfolgen schriftlich. ⁴Der Verfassungsgerichtshof kann von einer mündlichen Verhandlung absehen, wenn er eine solche nach der Sach- und Rechtslage nicht für geboten erachtet.
 
-(4) Ist die Frist des Absatzes 2 Satz 1 nicht eingehalten worden, so ist der Antrag als unzulässig zurückzuweisen.
+(4) Ist die Frist des Abs. 2 Satz 1 nicht eingehalten worden, so ist der Antrag als unzulässig zurückzuweisen.
 
-(5) Ausfertigungen der Entscheidung sind dem Abgeordneten, dem Landtag, den etwaigen übrigen Beteiligten, der Staatsregierung und dem Landeswahlleiter zuzustellen.
+(5) Abschriften der Entscheidung sind dem Abgeordneten, dem Landtag, den etwaigen übrigen Beteiligten, der Staatsregierung und dem Landeswahlleiter zuzustellen.
 
 <!-- gliederung id="dritterteil-kapitelii-4abschnitt" ebene="3" -->
-#### 4. Abschnitt Verfassungsstreitigkeiten zwischen obersten Staatsorganen; Meinungsverschiedenheiten über Verfassungsänderung (Art. 2 Nrn. 4 und 8)
+#### 4. Abschnitt Verfassungsstreitigkeiten zwischen obersten Staatsorganen; Meinungsverschiedenheiten über Verfassungsänderung (Art. 2 Nr. 4 und 8)
 
 <!-- norm id="art49" -->
 ##### Art. 49 Verfahren, Zustellung
@@ -500,7 +514,7 @@ Im übrigen finden auf die Verhandlung vor dem Verfassungsgerichtshof die Vorsch
 
 (2) ¹Antragsberechtigt sind der Landtag, die Staatsregierung und die in der Verfassung mit eigenen Rechten ausgestatteten Teile eines obersten Staatsorgans. ²Letztere müssen sich durch einen Bevollmächtigten vertreten lassen, der den Antrag zu stellen und dabei den Nachweis seiner Bevollmächtigung vorzulegen hat. ³Bei Meinungsverschiedenheiten innerhalb des Landtags (Art. 75 Abs. 3 der Verfassung) müssen sich auch die Mitglieder des Landtags, die die gegenteilige Ansicht vertreten, durch einen Bevollmächtigten vertreten lassen.
 
-(3) Ausfertigungen der Entscheidung sind dem Landtag und der Staatsregierung zuzustellen.
+(3) Abschriften der Entscheidung sind dem Landtag und der Staatsregierung zuzustellen.
 
 <!-- gliederung id="dritterteil-kapitelii-5abschnitt" ebene="3" -->
 #### 5. Abschnitt Richtervorlagen (Art. 2 Nr. 5)
@@ -514,7 +528,7 @@ Im übrigen finden auf die Verhandlung vor dem Verfassungsgerichtshof die Vorsch
 
 (3) Der Verfassungsgerichtshof gibt dem Landtag, der Staatsregierung und den sonst am Verfahren Beteiligten Gelegenheit zur Äußerung.
 
-(4) Ausfertigungen der Entscheidung sind dem Landtag und der Staatsregierung zuzustellen.
+(4) Abschriften der Entscheidung sind dem Landtag und der Staatsregierung zuzustellen.
 
 <!-- gliederung id="dritterteil-kapitelii-6abschnitt" ebene="3" -->
 #### 6. Abschnitt Verfassungsbeschwerden (Art. 2 Nr. 6)
@@ -530,7 +544,7 @@ Im übrigen finden auf die Verhandlung vor dem Verfassungsgerichtshof die Vorsch
 
 (4) Wird der Nachweis, daß der Rechtsweg erschöpft oder das Abhilfegesuch an das zuständige Staatsministerium ohne Erfolg geblieben ist, bei Einreichung der Verfassungsbeschwerde nicht erbracht, so kann ihn der Präsident unter Setzung einer Frist beim Beschwerdeführer anfordern.
 
-(5) Ist ein Rechtsweg nicht zulässig und auch ein Gesuch um Abhilfe nach Absatz 3 Satz 1 nicht möglich, so ist
+(5) Ist ein Rechtsweg nicht zulässig und auch ein Gesuch um Abhilfe nach Abs. 3 Satz 1 nicht möglich, so ist
 
 - 1\. die Verfassungsbeschwerde gegen die Handlung einer Behörde spätestens zwei Monate seit der Kenntnisnahme des Beschwerdeführers,
 - 2\. die Verfassungsbeschwerde gegen eine gerichtliche Entscheidung spätestens zwei Monate seit der schriftlichen Bekanntgabe der vollständigen Entscheidung an den Beschwerdeführer,
@@ -538,7 +552,7 @@ Im übrigen finden auf die Verhandlung vor dem Verfassungsgerichtshof die Vorsch
 
 zu erheben.
 
-(6) Im Fall des Art. 48 Abs. 3 der Verfassung findet Absatz 1 Satz 1 entsprechende Anwendung.
+(6) Im Fall des Art. 48 Abs. 3 der Verfassung findet Abs. 1 Satz 1 entsprechende Anwendung.
 
 <!-- norm id="art52" -->
 ##### Art. 52 Äußerung der Staatsregierung oder des zuständigen Staatsministeriums
@@ -571,7 +585,7 @@ Vor einer abschließenden Entscheidung übermittelt der Verfassungsgerichtshof e
 
 (3) Der Verfassungsgerichtshof kann von einer mündlichen Verhandlung absehen, wenn er eine solche nach der Sach- und Rechtslage nicht für geboten erachtet.
 
-(4) Ausfertigungen der Entscheidung sind dem Landtag und der Staatsregierung zuzustellen.
+(4) Abschriften der Entscheidung sind dem Landtag und der Staatsregierung zuzustellen.
 
 (5) Der Verfassungsgerichtshof kann trotz einer Rücknahme der Popularklage über diese entscheiden, wenn er eine Entscheidung im öffentlichen Interesse für geboten hält; er hat über die Popularklage zu entscheiden, wenn die juristische Person des öffentlichen Rechts, deren Rechtsvorschrift angegriffen ist, eine Entscheidung binnen vier Wochen ab Zustellung der Rücknahmeerklärung beantragt.
 
@@ -584,11 +598,9 @@ Vor einer abschließenden Entscheidung übermittelt der Verfassungsgerichtshof e
 ¹Abweichend von Art. 7 Abs. 1 Satz 2 BayRiStAG ist für den Präsidenten des Verfassungsgerichtshofs, der bereits vor dem 1. August 2024 gewählt worden ist, im richterlichen Hauptamt der Eintritt in den Ruhestand bis zum Ende der Wahlperiode hinausgeschoben, wenn er dies beantragt. ²Hierüber ist der Landtag zu unterrichten.
 
 <!-- norm id="art57" -->
-### Art. 57 Inkrafttreten; Außerkrafttreten
+### Art. 57 Inkrafttreten
 
-(1) Dieses Gesetz tritt am 1. Januar 1991 in Kraft.
-
-(2) Abweichend von Absatz 1 Satz 1 treten Art. 3 Abs. 6, Art. 10 Abs. 1 und Art. 30 Abs. 2 am 1. August 1990 in Kraft.
+Dieses Gesetz tritt am 1. Januar 1991 in Kraft.
 
 <!-- norm id="schlussformel" -->
 ### Schlussformel

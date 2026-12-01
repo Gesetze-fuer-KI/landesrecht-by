@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: LABV
 titel: Verordnung über die Landesanwaltschaft Bayern
-stand: Fassung gültig ab 01.05.2019
-gilt_ab: '2019-05-01'
+stand: Fassung gültig ab 01.12.2026
+gilt_ab: '2026-12-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayLABV
 ---
 
 # Verordnung über die Landesanwaltschaft Bayern (LABV)
 
-Stand: Fassung gültig ab 01.05.2019
+Stand: Fassung gültig ab 01.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayLABV>
 
@@ -42,7 +42,7 @@ erlässt die Bayerische Staatsregierung folgende Verordnung:
 
 (2) Die Landesanwälte müssen die Befähigung zum Richteramt besitzen oder die Voraussetzungen des § 174 VwGO erfüllen.
 
-(3) ¹Die Dienstaufsicht über den Generallandesanwalt übt der Staatsminister des Innern, für Sport und Integration aus. ²Der Generallandesanwalt ist Dienstvorgesetzter der Beamten der Landesanwaltschaft Bayern. ³Aufsichtsbehörde in den Fällen, in denen die Befugnisse als Disziplinarbehörde nach § 2 Nr. 2 oder § 5 der Verordnung über die Zuständigkeiten zur Durchführung des Bayerischen Disziplinargesetzes und zur Vertretung des Freistaates Bayern in Disziplinarsachen (ZustV-BayDG) auf die Landesanwaltschaft Bayern übertragen wurden, ist – vorbehaltlich des Satzes 1 – die jeweils zuständige oberste Dienstbehörde. ⁴Aufsichtsbehörde in den Fällen, in denen die Disziplinarbefugnisse gemäß § 4 Abs. 2 Satz 1 oder § 5 Satz 1 der Verordnung zur Durchführung des Bayerischen Disziplinargesetzes und zur Vertretung des Freistaates Bayern in Disziplinarsachen für den kommunalen Bereich (DVKommBayDG) auf die Landesanwaltschaft Bayern übertragen wurden, ist das Staatsministerium des Innern, für Sport und Integration. ⁵Aufsichtsbehörde in den Fällen, in denen die Disziplinarbefugnisse nach einer weiteren auf Grund des Art. 18 Abs. 5 BayDG erlassenen Rechtsverordnung auf die Landesanwaltschaft Bayern übertragen wurden, ist – vorbehaltlich des Satzes 1 – das jeweils für die Rechtsaufsicht zuständige Staatsministerium.
+(3) ¹Die Dienstaufsicht über den Generallandesanwalt übt der Staatsminister des Innern, für Sport und Integration aus. ²Der Generallandesanwalt ist Dienstvorgesetzter der Beamten der Landesanwaltschaft Bayern. ³Aufsichtsbehörde in den Fällen, in denen die Befugnisse als Disziplinarbehörde nach § 28 Nr. 2 oder § 31 der Zuständigkeitsverordnung (ZustV) auf die Landesanwaltschaft Bayern übertragen wurden, ist – vorbehaltlich des Satzes 1 – die jeweils zuständige oberste Dienstbehörde. ⁴Aufsichtsbehörde in den Fällen, in denen die Disziplinarbefugnisse gemäß § 4 Abs. 2 Satz 1 oder § 5 Satz 1 der Verordnung zur Durchführung des Bayerischen Disziplinargesetzes und zur Vertretung des Freistaates Bayern in Disziplinarsachen für den kommunalen Bereich (DVKommBayDG) auf die Landesanwaltschaft Bayern übertragen wurden, ist das Staatsministerium des Innern, für Sport und Integration. ⁵Aufsichtsbehörde in den Fällen, in denen die Disziplinarbefugnisse nach einer weiteren auf Grund des Art. 18 Abs. 5 BayDG erlassenen Rechtsverordnung auf die Landesanwaltschaft Bayern übertragen wurden, ist – vorbehaltlich des Satzes 1 – das jeweils für die Rechtsaufsicht zuständige Staatsministerium.
 
 (4) Die Bestimmungen der Geschäftsordnung des Verwaltungsgerichtshofs über die Amtstracht gelten für die Landesanwälte der Landesanwaltschaft Bayern entsprechend.
 
@@ -56,11 +56,11 @@ erlässt die Bayerische Staatsregierung folgende Verordnung:
 - 3\. der Freistaat Bayern als Hoheitsträger beigeladen wird,
 - 4\. der Freistaat Bayern vor dem Bundesverwaltungsgericht Klage nach § 50 Abs. 1 Nr. 1 VwGO erhebt.
 
-²Für die Vertretung in Disziplinarsachen nach dem Bayerischen Disziplinargesetz gelten § 6 ZustV-BayDG, § 6 DVKommBayDG sowie die Regelungen der weiteren auf Grund des Art. 18 Abs. 5 BayDG erlassenen Rechtsverordnungen.
+²Für die Vertretung in Disziplinarsachen nach dem Bayerischen Disziplinargesetz gelten § 32 ZustV, § 6 DVKommBayDG sowie die Regelungen der weiteren auf Grund des Art. 18 Abs. 5 BayDG erlassenen Rechtsverordnungen.
 
-(2) ¹In Verfahren vor den Verwaltungsgerichten obliegt die Vertretung der Ausgangsbehörde. ²Ist eine Ausgangsbehörde nicht zu ermitteln oder fehlt eine solche, ist die Regierung am Sitz des Gerichts Vertretungsbehörde. ³Die Ausgangsbehörde kann die Vertretung in Verfahren, die ihr von herausgehobener Bedeutung oder prozessrechtlich schwierig erscheinen, auf die Widerspruchsbehörde, eine andere oder höhere Behörde desselben Geschäftsbereichs mit Ausnahme der obersten Landesbehörde oder die für die Vertretung des öffentlichen Interesses zuständige Regierung mit deren Einverständnis übertragen. ⁴Die Übernahme der Vertretung ist dem Gericht durch die übernehmende Behörde mitzuteilen. ⁵Ab Eingang der Mitteilung bei Gericht ist die Zuständigkeit übergegangen. ⁶Ist die Ausgangsbehörde einem Präsidium der Bayerischen Landespolizei oder dem Präsidium der Bayerischen Bereitschaftspolizei nachgeordnet, obliegt die Vertretung dem jeweiligen Präsidium.
+(2) ¹In Verfahren vor den Verwaltungsgerichten obliegt die Vertretung der Ausgangsbehörde. ²Ist eine Ausgangsbehörde nicht zu ermitteln oder fehlt eine solche, ist die Regierung am Sitz des Gerichts Vertretungsbehörde. ³Die Ausgangsbehörde kann die Vertretung in Verfahren, die ihr von herausgehobener Bedeutung oder prozessrechtlich schwierig erscheinen, auf die Widerspruchsbehörde, eine andere oder höhere Behörde desselben Geschäftsbereichs mit Ausnahme der obersten Landesbehörde oder die für die Vertretung des öffentlichen Interesses zuständige Regierung mit deren Einverständnis übertragen. ⁴Die Übernahme der Vertretung ist dem Gericht durch die übernehmende Behörde mitzuteilen. ⁵Ab Eingang der Mitteilung bei Gericht ist die Zuständigkeit übergegangen. ⁶Ist die Ausgangsbehörde einem Präsidium der Bayerischen Landespolizei oder dem Präsidium der Bayerischen Bereitschaftspolizei nachgeordnet, obliegt die Vertretung dem jeweiligen Präsidium. ⁷Ist die Ausgangsbehörde eine staatliche Grund- oder Mittelschule, obliegt die Vertretung dem für die Schulaufsicht zuständigen Staatlichen Schulamt.
 
-(3) ¹In Verfahren vor dem Verwaltungsgerichtshof und dem Bundesverwaltungsgericht wird der Freistaat Bayern durch die Landesanwaltschaft Bayern vertreten. ²Die Landesanwaltschaft Bayern kann die Vertretung im Einzelfall auf die Ausgangsbehörde oder in den Fällen des Abs. 2 Satz 6 auf die Vertretungsbehörde mit deren Einverständnis übertragen. ³Ist das Landesjustizprüfungsamt oder ein Amt für Ländliche Entwicklung Ausgangsbehörde, so obliegt diesem die Vertretung, es sei denn, es überträgt sie im Einzelfall auf die Landesanwaltschaft Bayern. ⁴Für die Übertragung gelten jeweils Abs. 2 Sätze 4 und 5 entsprechend.
+(3) ¹In Verfahren vor dem Verwaltungsgerichtshof und dem Bundesverwaltungsgericht wird der Freistaat Bayern durch die Landesanwaltschaft Bayern vertreten. ²Die Landesanwaltschaft Bayern kann die Vertretung im Einzelfall auf die Ausgangsbehörde oder in den Fällen des Abs. 2 Satz 6 und 7 auf die Vertretungsbehörde mit deren Einverständnis übertragen. ³Ist das Landesjustizprüfungsamt oder ein Amt für Ländliche Entwicklung Ausgangsbehörde, so obliegt diesem die Vertretung, es sei denn, es überträgt sie im Einzelfall auf die Landesanwaltschaft Bayern. ⁴Für die Übertragung gelten jeweils Abs. 2 Sätze 4 und 5 entsprechend.
 
 (4) Die Vertretung umfasst auch die Befugnis zur Einlegung eines Rechtsmittels oder die Stellung eines Antrags auf Zulassung eines Rechtsmittels; die Landesanwaltschaft Bayern kann bereits bei den Verwaltungsgerichten Rechtsmittel einlegen oder deren Zulassung beantragen.
 
@@ -68,7 +68,7 @@ erlässt die Bayerische Staatsregierung folgende Verordnung:
 
 (6) Die Vertretungsbehörden können Vertreter anderer Staatsbehörden zur mündlichen Verhandlung und zum Beweistermin zuziehen.
 
-(7) ¹Behörden, denen die Vertretung übertragen wurde oder gemäß Abs. 2 Satz 6 obliegt, sowie die Landesanwaltschaft Bayern nehmen ihre Aufgaben im Benehmen mit den beteiligten Verwaltungsbehörden wahr. ²Sie haben grundsätzlich den ihnen im Einzelfall von den beteiligten Behörden gegebenen Instruktionen zu entsprechen. ³Satz 2 gilt nicht, soweit der Vertretungsbehörde als Widerspruchsbehörde die Vertretung übertragen wurde oder ihr die Vertretung gemäß Abs. 2 Satz 6 obliegt. ⁴Lassen sich Meinungsverschiedenheiten zwischen Staatsministerien und der Landesanwaltschaft Bayern nicht ausgleichen, entscheidet die Staatsregierung.
+(7) ¹Behörden, denen die Vertretung übertragen wurde oder gemäß Abs. 2 Satz 6 oder Satz 7 obliegt, sowie die Landesanwaltschaft Bayern nehmen ihre Aufgaben im Benehmen mit den beteiligten Verwaltungsbehörden wahr. ²Sie haben grundsätzlich den ihnen im Einzelfall von den beteiligten Behörden gegebenen Instruktionen zu entsprechen. ³Satz 2 gilt nicht, soweit der Vertretungsbehörde als Widerspruchsbehörde die Vertretung übertragen wurde oder ihr die Vertretung gemäß Abs. 2 Satz 6 oder Satz 7 obliegt. ⁴Lassen sich Meinungsverschiedenheiten zwischen Staatsministerien und der Landesanwaltschaft Bayern nicht ausgleichen, entscheidet die Staatsregierung.
 
 <!-- norm id="par4" -->
 ## § 4 Vertretung der Staatskasse
@@ -97,11 +97,9 @@ Vor den Gerichten der Verwaltungsgerichtsbarkeit wird die Staatskasse in Verfahr
 Das Staatsministerium des Innern, für Sport und Integration erlässt die zum Vollzug dieser Verordnung erforderlichen Verwaltungsvorschriften.
 
 <!-- norm id="par7" -->
-## § 7 Inkrafttreten, Außerkrafttreten
+## § 7 Inkrafttreten
 
-(1) Diese Verordnung tritt am 1. September 2008 in Kraft.
-
-(2) Mit Ablauf des 31. August 2008 tritt die Verordnung über die Landesanwaltschaft Bayern (LABV) vom 4. November 1975 (BayRS 34-3-I), zuletzt geändert durch § 16 der Verordnung vom 25. November 2003 (GVBl S. 880), außer Kraft.
+Diese Verordnung tritt am 1. September 2008 in Kraft.
 
 <!-- norm id="schlussformel" -->
 ## Schlussformel

@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayHintG
 titel: Bayerisches Hinterlegungsgesetz
-stand: Fassung gültig ab 01.01.2023
-gilt_ab: '2023-01-01'
+stand: Fassung gültig ab 01.12.2026
+gilt_ab: '2026-12-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayHintG
 ---
 
 # Bayerisches Hinterlegungsgesetz (BayHintG)
 
-Stand: Fassung gültig ab 01.01.2023
+Stand: Fassung gültig ab 01.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayHintG>
 
@@ -70,12 +70,12 @@ Dieses Gesetz gilt für Hinterlegungsverfahren bei den Justizbehörden des Freis
 
 (1) Die Beteiligten sind entsprechend Art. 29 des Bayerischen Verwaltungsverfahrensgesetzes (BayVwVfG) zur Einsicht in die Hinterlegungsakten berechtigt.
 
-(2) ¹Die Hinterlegungsakten können elektronisch geführt werden. ²Das Staatsministerium bestimmt durch Rechtsverordnung den Zeitpunkt, von dem an elektronische Hinterlegungsakten geführt werden, sowie die hierfür geltenden organisatorisch-technischen Rahmenbedingungen für die Bildung, Führung und Aufbewahrung der elektronischen Hinterlegungsakten. ³§ 298a Abs. 1 Satz 4 Halbsatz 1 und Abs. 2 sowie § 299 Abs. 3 der Zivilprozessordnung (ZPO) gelten entsprechend.
+(2) ¹Die Hinterlegungsakten können elektronisch geführt werden. ²Das Staatsministerium bestimmt durch Rechtsverordnung den Zeitpunkt, von dem an elektronische Hinterlegungsakten geführt werden, sowie die hierfür geltenden organisatorisch-technischen Rahmenbedingungen für die Bildung, Führung und Aufbewahrung der elektronischen Hinterlegungsakten. ³Die Anordnung der elektronischen Aktenführung kann auf einzelne Hinterlegungsstellen oder Hinterlegungsverfahren beschränkt werden. ⁴Akten, die in Papierform angelegt wurden, können in Papierform weitergeführt werden oder ab einem bestimmten Stichtag oder Ereignis in elektronischer Form weitergeführt werden. ⁵§ 298a Abs. 2 und § 299 Abs. 3 der Zivilprozessordnung (ZPO) gelten entsprechend.
 
 <!-- norm id="art7" -->
 ### Art. 7 Form; elektronischer Rechtsverkehr; Zustellung
 
-(1) ¹Anträge und Erklärungen nach diesem Gesetz sind schriftlich, zu Protokoll der Geschäftsstelle oder als elektronisches Dokument einzureichen. ²Nachweise können als elektronisches Dokument eingereicht werden, wenn sie in elektronischer Form errichtet sind oder soweit sie nicht im Original oder in besonderer Form vorzulegen sind. ³Die §§ 130a, 130d und 298 ZPO, die Elektronischer-Rechtsverkehr-Verordnung (ERVV) sowie die Bekanntmachungen zu § 5 ERVV gelten entsprechend. ⁴Das Staatsministerium kann durch Rechtsverordnung elektronische Formulare einführen. ⁵§ 130c Satz 2 bis 4 ZPO gilt entsprechend.
+(1) ¹Anträge, Ersuchen und sonstige Erklärungen nach diesem Gesetz sind schriftlich, zu Protokoll der Geschäftsstelle oder als elektronisches Dokument einzureichen. ²Nachweise können als elektronisches Dokument eingereicht werden, wenn sie in elektronischer Form errichtet sind oder soweit sie nicht im Original oder in besonderer Form vorzulegen sind. ³Die §§ 130a, 130d und 298 ZPO, die Elektronischer-Rechtsverkehr-Verordnung (ERVV) sowie die Bekanntmachungen zu § 5 ERVV gelten entsprechend. ⁴Das Staatsministerium kann durch Rechtsverordnung elektronische Formulare einführen. ⁵§ 130c Satz 2 bis 4 ZPO gilt entsprechend.
 
 (2) ¹Entscheidungen der Hinterlegungsstellen und Protokolle können in elektronischer Form erstellt werden. ²§§ 130b und 317 Abs. 3 ZPO gelten entsprechend. ³Entscheidungen der Hinterlegungsstellen sollen schriftlich oder in elektronischer Form ergehen. ⁴Sie sind entsprechend Art. 41 BayVwVfG bekannt zu geben und entsprechend Art. 39 BayVwVfG zu begründen.
 
@@ -163,7 +163,7 @@ Kraft des Hinterlegungsverhältnisses ist der Freistaat Bayern gegenüber dem Em
 <!-- norm id="art14" -->
 ### Art. 14 Anzeige der Hinterlegung
 
-(1) ¹Hat der Hinterleger einen Vorbehalt nach Art. 11 Abs. 2 Nr. 5 erklärt, so hat er der Hinterlegungsstelle binnen eines Monats nach Vollziehung der Hinterlegung nachzuweisen, dass und wann der Gläubiger die Anzeige nach § 374 Abs. 2 BGB empfangen hat. ²Wird der Nachweis nicht erbracht oder hat der Hinterleger einen Vorbehalt nach Art. 11 Abs. 2 Nr. 5 nicht erklärt, gilt die Hinterlegungsstelle als ermächtigt, die Anzeige für den Hinterleger vorzunehmen.
+(1) ¹Hat der Hinterleger einen Vorbehalt nach Art. 11 Abs. 1 Nr. 5 erklärt, so hat er der Hinterlegungsstelle binnen eines Monats nach Vollziehung der Hinterlegung nachzuweisen, dass und wann der Gläubiger die Anzeige nach § 374 Abs. 2 BGB empfangen hat. ²Wird der Nachweis nicht erbracht oder hat der Hinterleger einen Vorbehalt nach Art. 11 Abs. 1 Nr. 5 nicht erklärt, gilt die Hinterlegungsstelle als ermächtigt, die Anzeige für den Hinterleger vorzunehmen.
 
 (2) Eine Anzeige nach Abs. 1 Satz 2 ist den weiteren Beteiligten zuzustellen.
 

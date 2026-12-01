@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BBiGHwOV
 titel: Verordnung zur Umsetzung des Berufsbildungsgesetzes, des Berufsqualifikationsfeststellungsgesetzes und der Handwerksordnung
-stand: Fassung gültig ab 01.09.2021
-gilt_ab: '2021-09-01'
+stand: Fassung gültig ab 01.12.2026
+gilt_ab: '2026-12-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBBiGHwOV
 ---
 
 # Verordnung zur Umsetzung des Berufsbildungsgesetzes, des Berufsqualifikationsfeststellungsgesetzes und der Handwerksordnung (BBiGHwOV)
 
-Stand: Fassung gültig ab 01.09.2021
+Stand: Fassung gültig ab 01.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBBiGHwOV>
 
@@ -101,20 +101,24 @@ folgende Verordnung:
 
 Aufgaben im Sinne des Teils 3 sind
 
-- 1\. bei der Berufsbildung im öffentlichen Dienst (§ 73 Abs. 2 BBiG)
+- 1\. bei der Berufsbildung im öffentlichen Dienst (§ 73 Abs. 2 und § 75b BBiG)
   - a) die Überwachung der persönlichen und fachlichen Eignung des Ausbildenden und des Ausbilders sowie der Eignung der Ausbildungsstätte (§ 32 BBiG),
   - b) die Untersagung des Einstellens und Ausbildens durch die zuständige Behörde (§ 33 BBiG),
   - c) die Verkürzung oder die Verlängerung der Ausbildungsdauer (§ 8 Abs. 1 und 2 BBiG),
   - d) die Einrichtung und Führung des Verzeichnisses der Berufsausbildungsverhältnisse (§ 34 BBiG),
   - e) die Errichtung von Prüfungsausschüssen für die Zwischen- und Abschlussprüfung und die Berufung der Mitglieder, die Bildung von Prüferdelegationen und die Entscheidung über deren Mitglieder, die Übertragung der Abnahme sowie die abschließende Bewertung von Prüfungsleistungen und die Berufung von weiteren Prüfenden (§§ 39, 40 Abs. 3 und 4, § 42 Abs. 2 und 3, § 48 Abs. 1 Satz 2 BBiG),
-  - f) die Zulassung zur Abschlussprüfung (§§ 43, 44 BBiG),
-  - g) der Erlass einer Prüfungsordnung für die Abschlussprüfung (§ 47 BBiG),
-  - h) der Erlass ergänzender Bestimmungen (§ 9 BBiG),
-  - i) die Überwachung der Berufsausbildung und die Bestellung von Ausbildungsberatern (§ 76 Abs. 1 BBiG),
-  - j) der Erlass von Fortbildungsprüfungsregelungen (§ 54 Abs. 1 Satz 2 und 3 BBiG) sowie die Durchführung von Prüfungen im Bereich der beruflichen Fortbildung (§ 56 BBiG),
-  - k) der Erlass von Umschulungsprüfungsregelungen (§ 59 Satz 2 und 3 BBiG) sowie die Durchführung von Prüfungen im Bereich der beruflichen Umschulung (§ 62 Abs. 3 und 4 BBiG),
-  - l) die Errichtung eines Berufsbildungsausschusses (§ 77 BBiG),
-  - m) die Wahrnehmung der Zuständigkeiten nach der Ausbilder-Eignungsverordnung,
+  - f) die Bestimmung, dass Prüfungsabnahmen und die Bewertung von Prüfungsleistungen unter Einsatz der Übertragung von Bild und Ton (Videokonferenz) erfolgen können (§ 42a BBiG),
+  - g) die Zulassung zur Abschlussprüfung (§§ 43, 44 BBiG),
+  - h) der Erlass einer Prüfungsordnung für die Abschlussprüfung (§ 47 BBiG),
+  - i) der Erlass ergänzender Bestimmungen (§ 9 BBiG),
+  - j) die Überwachung der Berufsausbildung und die Bestellung von Ausbildungsberatern (§ 76 Abs. 1 BBiG),
+  - k) die Durchführung des Verfahrens zur Feststellung und Bescheinigung der individuellen beruflichen Handlungsfähigkeit am Maßstab eines anerkannten Ausbildungsberufs nach den §§ 50b bis 50d BBiG und der Berufsbildungsfeststellungsverfahrensverordnung (BBFVerfV),
+  - l) die Einrichtung von Feststellungstandems (§ 50c Abs. 1 Satz 1 BBiG),
+  - m) der Erlass von Regelungen für das Verfahren zur Feststellung und Bescheinigung der individuell erworbenen beruflichen Handlungsfähigkeit nach § 50c Abs. 4 BBiG und der Berufsbildungsfeststellungsverfahrensverordnung,
+  - n) die Durchführung von Prüfungen im Bereich der beruflichen Fortbildung (§ 56 BBiG),
+  - o) die Durchführung von Prüfungen im Bereich der beruflichen Umschulung (§ 62 Abs. 3 und 4 BBiG),
+  - p) die Errichtung eines Berufsbildungsausschusses (§ 77 BBiG),
+  - q) die Wahrnehmung der Zuständigkeiten nach der Ausbilder-Eignungsverordnung,
 - 2\. die Berufung der Mitglieder und stellvertretenden Mitglieder der Berufsbildungsausschüsse (§ 77 Abs. 2 und 5, § 80 BBiG; Art. 6 des Gesetzes zur Ergänzung und Ausführung des Gesetzes zur vorläufigen Regelung des Rechts der Industrie- und Handelskammern,
 - 3\. die Feststellung der Gleichwertigkeit im Ausland erworbener Ausbildungsnachweise nach dem Berufsqualifikationsfeststellungsgesetz.
 
@@ -140,10 +144,10 @@ Für die Berufsbildung im öffentlichen Dienst werden die Aufgaben der Staatsmin
 
 Für die Berufsbildung im Ausbildungsberuf Straßenwärter/Straßenwärterin sind zuständig
 
-- 1\. für die Aufgaben nach § 4 Nr. 1 Buchst. a bis c und i die Regierungen für die Berufsbildung bei den nachgeordneten Behörden und die Rechtsaufsichtsbehörden für die Berufsbildung im kommunalen Bereich,
+- 1\. für die Aufgaben nach § 4 Nr. 1 Buchst. a bis c und j die Regierungen für die Berufsbildung bei den nachgeordneten Behörden und die Rechtsaufsichtsbehörden für die Berufsbildung im kommunalen Bereich,
 - 2\. für die Aufgaben nach § 4 Nr. 1 Buchst. d die Landesbaudirektion Bayern,
-- 3\. für die Aufgaben nach § 4 Nr. 1 Buchst. l und m die Bayerische Verwaltungsschule,
-- 4\. für die Aufgaben nach § 4 Nr. 1 Buchst. f und h die ausbildenden Stellen.
+- 3\. für die Aufgaben nach § 4 Nr. 1 Buchst. p und q die Bayerische Verwaltungsschule,
+- 4\. für die Aufgaben nach § 4 Nr. 1 Buchst. g und i die ausbildenden Stellen.
 
 <!-- norm id="par8" -->
 #### § 8 Aus- und Fortbildungsberufen für Bäderbetriebe
@@ -155,16 +159,16 @@ Für den Ausbildungsberuf zum/zur Fachangestellten für Bäderbetriebe und für 
 
 ¹Für die Berufsbildung in den anderen Ausbildungsberufen des öffentlichen Dienstes sind zuständig
 
-- 1\. für die Aufgaben nach § 4 Nr. 1 Buchst. a bis c und i die Rechtsaufsichtsbehörden,
-- 2\. für die Aufgaben nach § 4 Nr. 1 Buchst. f und h die ausbildenden Stellen,
-- 3\. für die Aufgaben nach § 4 Nr. 1 Buchst. l und m die Bayerische Verwaltungsschule.
+- 1\. für die Aufgaben nach § 4 Nr. 1 Buchst. a bis c und j die Rechtsaufsichtsbehörden,
+- 2\. für die Aufgaben nach § 4 Nr. 1 Buchst. g und i die ausbildenden Stellen,
+- 3\. für die Aufgaben nach § 4 Nr. 1 Buchst. p und q die Bayerische Verwaltungsschule.
 
 ²§§ 6 und 14 bleiben unberührt.
 
 <!-- norm id="par10" -->
 #### § 10 Sparkassen
 
-Für die Berufsbildung im Bereich der Sparkassen ist der Sparkassenverband Bayern zuständig.
+Für die Aufgaben nach § 4 im Bereich der Sparkassen ist der Sparkassenverband Bayern zuständig.
 
 <!-- gliederung id="teil3-kapitel3" ebene="2" -->
 ### Kapitel 3 Aufgaben des Staatsministeriums der Justiz
@@ -185,7 +189,7 @@ Für die Ausbildungsberufe im Bereich des öffentlichen Dienstes
 - 1\. Vermessungstechniker und Vermessungstechnikerin sowie
 - 2\. Geomatiker und Geomatikerin
 
-ist für die Aufgaben nach § 4 Nr. 1 und 2 mit Ausnahme der Zuständigkeiten nach § 4 Nr. 1 Buchst. b und g das Landesamt für Digitalisierung, Breitband und Vermessung zuständig.
+ist für die Aufgaben nach § 4 Nr. 1 und 2 mit Ausnahme der Zuständigkeiten nach § 4 Nr. 1 Buchst. b und h das Landesamt für Digitalisierung, Breitband und Vermessung zuständig.
 
 <!-- gliederung id="teil3-kapitel5" ebene="2" -->
 ### Kapitel 5 Aufgaben des Staatsministeriums für Wirtschaft, Landesentwicklung und Energie
@@ -209,19 +213,19 @@ ist für die Aufgaben nach § 4 Nr. 1 und 2 mit Ausnahme der Zuständigkeiten na
 <!-- norm id="par14" -->
 #### § 14 Bayerische Verwaltungsschule
 
-Die Bayerische Verwaltungsschule ist im Bereich des öffentlichen Dienstes zuständig für die Aufgaben nach § 4 Nr. 1 und 3
+Die Bayerische Verwaltungsschule ist im Bereich des öffentlichen Dienstes zuständig für die Aufgaben nach § 4
 
-- 1\. für die Ausbildungsberufe zur
-  - a) Fachkraft für Wasserversorgungstechnik,
-  - b) Fachkraft für Abwassertechnik,
-  - c) Fachkraft für Kreislauf- und Abfallwirtschaft,
-  - d) Fachkraft für Rohr-, Kanal- und Industrieservice sowie
+- 1\. für die Ausbildungsberufe
+  - a) Umwelttechnologe/-technologin für Wasserversorgung,
+  - b) Umwelttechnologe/-technologin für Abwasserbewirtschaftung,
+  - c) Umwelttechnologe/-technologin für Kreislauf- und Abfallbewirtschaftung,
+  - d) Umwelttechnologe/-technologin für Rohrleitungsnetze und Industrieanlagen sowie
 
-- 2\. für die entsprechenden Fortbildungsabschlüsse in den umwelttechnischen Berufen
-  - a) Wassermeister/Wassermeisterin,
-  - b) Abwassermeister/Abwassermeisterin,
-  - c) Meister/Meisterin für Kreislauf- und Abfallwirtschaft und Städtereinigung,
-  - d) Meister/Meisterin für Rohr-, Kanal- und Industrieservice.
+- 2\. für Fortbildungsabschlüsse in den Bereichen
+  - a) Wasserversorgung,
+  - b) Abwasserbewirtschaftung,
+  - c) Kreislauf- und Abfallbewirtschaftung sowie Städtereinigung,
+  - d) Rohrleitungsnetze und Industrieanlagen.
 
 <!-- gliederung id="teil3-kapitel7" ebene="2" -->
 ### Kapitel 7 Aufgaben des Staatsministeriums für Gesundheit, Pflege und Prävention
@@ -229,15 +233,17 @@ Die Bayerische Verwaltungsschule ist im Bereich des öffentlichen Dienstes zust�
 <!-- norm id="par15" -->
 #### § 15 Sozialversicherungsfachangestellter/Sozialversicherungsfachangestellte
 
-Für den Ausbildungsberuf Sozialversicherungsfachangestellter oder Sozialversicherungsfachangestellte im Bereich der gesetzlichen Krankenversicherung ist für die Aufgaben nach § 4 mit Ausnahme der Zuständigkeiten nach § 4 Nr. 1 Buchst. g das Landesamt für Gesundheit und Lebensmittelsicherheit zuständig.
+Für den Ausbildungsberuf Sozialversicherungsfachangestellter oder Sozialversicherungsfachangestellte im Bereich der gesetzlichen Krankenversicherung ist für die Aufgaben nach § 4 mit Ausnahme der Zuständigkeiten nach § 4 Nr. 1 Buchst. h das Landesamt für Gesundheit und Lebensmittelsicherheit zuständig.
 
 <!-- gliederung id="kapitel8" ebene="1" -->
 ## Kapitel 8 Aufgaben des Staatsministeriums für Familie, Arbeit und Soziales
 
 <!-- norm id="par16" -->
-### § 16 Geprüfte Fachkraft zur Arbeits- und Berufsförderung in Werkstätten für behinderte Menschen
+### § 16 Geprüfte Fachkraft zur Arbeits- und Berufsförderung
 
-Zuständige Stelle im Sinn des § 1 der Verordnung über die Bestimmung der zuständigen Stelle für die Durchführung der Prüfung zum anerkannten Abschluss Geprüfte Fachkraft zur Arbeits- und Berufsförderung in Werkstätten für behinderte Menschen ist das Zentrum Bayern Familie und Soziales.
+(1) Zuständige Stelle im Sinn des § 1 der Verordnung über die Bestimmung der zuständigen Stelle für die Durchführung der Prüfung zum anerkannten Abschluss Geprüfte Fachkraft zur Arbeits- und Berufsförderung in Werkstätten für behinderte Menschen ist das Zentrum Bayern Familie und Soziales.
+
+(2) Zuständige Stelle für die Berufung der Mitglieder des Berufsbildungsausschusses für den Abschluss Geprüfte Fachkraft zur Arbeits- und Berufsförderung gemäß § 77 Abs. 2 BBiG ist das Zentrum Bayern Familie und Soziales.
 
 <!-- gliederung id="teil4" ebene="1" -->
 ## Teil 4 Landesausschuss für Berufsbildung
