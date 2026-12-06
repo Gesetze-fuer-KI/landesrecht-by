@@ -1,11 +1,5 @@
-Bayern Stand 2026-12-05: 0 geändert, 6 neu, 3 entfernt
+Bayern Stand 2026-12-06: 0 geändert, 3 neu, 0 entfernt
 
-- neu: BayHO (Haushaltsordnung des Freistaates Bayern)
-- neu: HG 2019/2020 (Gesetz über die Feststellung des Haushaltsplans des Freistaates Bayern für die Haushaltsjahre 2019 und 2020)
-- neu: BayHSchLNV (Verordnung über die Nebentätigkeit des beamteten wissenschaftlichen und künstlerischen Personals an den staatlichen Hochschulen)
-- neu: HFKomV (Verordnung über die Einrichtung einer Härtefallkommission nach § 23a des Aufenthaltsgesetzes)
-- neu: IFPV (Verordnung über das Staatsinstitut für Frühpädagogik und Medienkompetenz)
-- neu: HeilfürsV (Verordnung über die freie Heilfürsorge für die Polizei)
-- entfernt: by-baybildgrundv
-- entfernt: by-baybo
-- entfernt: by-baydvfag_schkfrg
+- neu: BayBO (Bayerische Bauordnung)
+- neu: BayBildGrundV (Verordnung zur beruflichen Grundbildung in Bayern)
+- neu: DVFAG/SchKFrG (Verordnung zur Durchführung des Art. 10a des Finanzausgleichsgesetzes und des Art. 4 des Gesetzes über die Kostenfreiheit des Schulwegs)
