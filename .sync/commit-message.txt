@@ -1,15 +1,15 @@
-Bayern Stand 2026-12-08: 0 geändert, 0 neu, 13 entfernt
+Bayern Stand 2026-12-09: 0 geändert, 13 neu, 0 entfernt
 
-- entfernt: by-bayavbaystg
-- entfernt: by-bayavsg
-- entfernt: by-bayavueg
-- entfernt: by-baybaukag
-- entfernt: by-baybrrg_126
-- entfernt: by-baydvsoschg_2
-- entfernt: by-bayfev
-- entfernt: by-bayfo
-- entfernt: by-bayfwhoezg
-- entfernt: by-baygzvju
-- entfernt: by-bayhopfdv
-- entfernt: by-bayingamv
-- entfernt: by-baykwaldv
+- neu: BauKaG (Gesetz über die Bayerische Architektenkammer und die Bayerische Ingenieurekammer-Bau)
+- neu: FwHOEzG (Feuerwehr- und Hilfsorganisationen-Ehrenzeichengesetz)
+- neu: BayIngAMV (Verordnung zur Regelung von Ausgleichsmaßnahmen nach dem Bayerischen Ingenieurgesetz)
+- neu: BayFEV (Verordnung zur Erprobung elektronischer Fernprüfungen an den Hochschulen in Bayern)
+- neu: FO (Feldgeschworenenordnung)
+- neu: GZVJu (Verordnung über gerichtliche Zuständigkeiten im Bereich des Staatsministeriums der Justiz)
+- neu: HeimKoZuV (Verordnung zur Durchführung der Art. 25 und 36 des Bayerischen Schulfinanzierungsgesetzes)
+- neu: KWaldV (Verordnung über die Bewirtschaftung und Beaufsichtigung des Körperschaftswaldes)
+- neu: AVBayStG (Verordnung zur Ausführung des Bayerischen Stiftungsgesetzes)
+- neu: AVSG (Verordnung zur Ausführung der Sozialgesetze)
+- neu: AVÜG (Verordnung zur Ausführung des Gesetzes zur Übertragung staatlicher Kassengeschäfte auf die Landkreise)
+- neu: BayBRRG_126 (Verordnung zur Durchführung des § 54 Abs. 3 des Beamtenstatusgesetzes)
+- neu: BayHopfDV (Verordnung zur Durchführung des Hopfengesetzes)
