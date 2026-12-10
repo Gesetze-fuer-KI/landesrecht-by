@@ -3,14 +3,14 @@ land: BY
 abkuerzung: AVBayFwG
 titel: Verordnung zur Ausführung des Bayerischen Feuerwehrgesetzes
 kurztitel: Feuerwehrgesetzausführungsverordnung
-stand: Fassung gültig ab 15.04.2026
-gilt_ab: '2026-04-15'
+stand: Fassung gültig ab 01.10.2026
+gilt_ab: '2026-10-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayAVFwG
 ---
 
 # Verordnung zur Ausführung des Bayerischen Feuerwehrgesetzes (AVBayFwG)
 
-Stand: Fassung gültig ab 15.04.2026
+Stand: Fassung gültig ab 01.10.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayAVFwG>
 
@@ -123,8 +123,10 @@ Die Mitglieder der Freiwilligen Feuerwehren und der Pflichtfeuerwehren können f
 
 (1) ¹Die Entschädigung der Feuerwehrkommandanten bemisst sich nach den von der Feuerwehr im Einsatzdienst verwendeten Fahrzeugen entsprechend der **Anlage 1**. ²Sie beträgt mindestens für jedes Fahrzeug der Gruppe A monatlich 30,30 € und für jedes Fahrzeug der Gruppe B monatlich 51,00 €.
 
-- [**Redaktioneller Hinweis:** Gemäß Bek. v. 13.12.2024 (BayMBl. 2025 Nr. 9) beträgt die Entschädigung
-  - – ab 1.2.2025 für Fahrzeuge der Gruppe A 35,70 €, für Fahrzeuge der Gruppe B 60,00 €.]
+- [**Redaktioneller Hinweis:** Gemäß Bek. v. 26.11.2026 (BayMBl. 2026 Nr. 547) beträgt die Entschädigung
+  - – ab 1.10.2026 für Fahrzeuge der Gruppe A 36,80 €, für Fahrzeuge der Gruppe B 61,70 €.]
+  - – ab 1.9.2027 für Fahrzeuge der Gruppe A 37,80 €, für Fahrzeuge der Gruppe B 63,00 €.]
+  - – ab 1.1.2028 für Fahrzeuge der Gruppe A 38,00 €, für Fahrzeuge der Gruppe B 63,70 €.]
 
 ³Fahrzeuge, die in der Regel von Angehörigen einer Ständigen Wache besetzt werden, bleiben bei der Festsetzung der Entschädigung unberücksichtigt. ⁴Die Gemeinden können bestimmen, dass die Entschädigung auch den Verdienstausfall abgilt; in diesem Fall ist sie über die Mindestsätze hinaus angemessen zu erhöhen. ⁵Der Verdienstausfall kann jedoch nicht abgegolten werden, wenn er durch die Teilnahme an Ausbildungsveranstaltungen entsteht, die länger als zwei Tage dauern.
 
@@ -136,8 +138,10 @@ Die Mitglieder der Freiwilligen Feuerwehren und der Pflichtfeuerwehren können f
 
 (5) Für die Teilnahme an Brandwachen und Sicherheitswachen erhalten Feuerwehrleute, wenn nicht der Lohn fortzuzahlen oder Verdienstausfall zu erstatten ist, eine Entschädigung von 15,10 € je Stunde.
 
-- [**Redaktioneller Hinweis:** Gemäß Bek. v. 13.12.2024 (BayMBl. 2025 Nr. 9) beträgt der Stundensatz
-  - – ab 1.2.2025 17,90 €.]
+- [**Redaktioneller Hinweis:** Gemäß Bek. v. 26.11.2026 (BayMBl. 2026 Nr. 547) beträgt der Stundensatz
+  - – ab 1.10.2026 18,40 €.]
+  - – ab 1.9.2027 18,80 €.]
+  - – ab 1.1.2028 19,00 €.]
 
 (6) ¹Einheitliche Änderungen aller Grundgehälter der Besoldungsordnung A gelten mit dem gleichen Vomhundertsatz unmittelbar für die Mindestsätze des Abs. 1, für die auf dieser Grundlage festgesetzten Entschädigungen und für die Entschädigung nach Abs. 5. ²Centbeträge sind dabei auf volle zehn Cent aufzurunden.
 
@@ -168,8 +172,10 @@ Die Mitglieder der Freiwilligen Feuerwehren und der Pflichtfeuerwehren können f
 | 2. | für die Kreisbrandinspektoren monatlich | 531,20 € bis 1 150,00 €, |
 | 3. | für die Kreisbrandmeister monatlich | 217,40 € bis 400,00 €. |
 
-- [**Redaktioneller Hinweis:** Gemäß Bek. v. 13.12.2024 (BayMBl. 2025 Nr. 9) beträgt die Entschädigung
-  - – ab 1.2.2025 für Kreisbrandräte 1 130,50 € bis 2 342,70 €, für Kreisbrandinspektoren 622,40 € bis 1 347,10 € und für Kreisbrandmeister 254,80 € bis 468,70 €.
+- [**Redaktioneller Hinweis:** Gemäß Bek. v. 26.11.2026 (BayMBl. 2026 Nr. 547) beträgt die Entschädigung
+  - – ab 1.10.2026 für Kreisbrandräte 1 162,40 € bis 2 408,80 €, für Kreisbrandinspektoren 640,00 € bis 1 385,10 € und für Kreisbrandmeister 262,00 € bis 482,00 €.
+  - – ab 1.9.2027 für Kreisbrandräte 1 185,70 € bis 2 457,00 €, für Kreisbrandinspektoren 652,80 € bis 1 412,80 € und für Kreisbrandmeister 267,30 € bis 491,70 €.
+  - – ab 1.1.2028 für Kreisbrandräte 1 197,60 € bis 2 481,60 €, für Kreisbrandinspektoren 659,40 € bis 1 427,00 € und für Kreisbrandmeister 270,00 € bis 496,70 €.
 
 ²Bei der Festsetzung der Entschädigung ist insbesondere zu berücksichtigen, welchen Umfang die mit dem Amt verbundene Tätigkeit hat und ob und in welcher Höhe Verdienstausfall abgegolten wird. ³Der Verdienstausfall kann jedoch nicht abgegolten werden, wenn er durch die Teilnahme an Ausbildungsveranstaltungen entsteht, die länger als zwei Tage dauern.
 
