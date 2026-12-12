@@ -1,4 +1,4 @@
-Bayern Stand 2026-12-11: 0 geändert, 0 neu, 2 entfernt
+Bayern Stand 2026-12-12: 0 geändert, 2 neu, 0 entfernt
 
-- entfernt: by-baybqfg
-- entfernt: by-baydvkommdg
+- neu: BayBQFG (Bayerisches Gesetz über die Feststellung der Gleichwertigkeit ausländischer Berufsqualifikationen)
+- neu: DVKommBayDG (Verordnung zur Durchführung des Bayerischen Disziplinargesetzes und zur Vertretung des Freistaates Bayern in Disziplinarsachen für den kommunalen Bereich)
