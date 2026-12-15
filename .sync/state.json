@@ -180,7 +180,7 @@
    "next_version_from": null
   },
   "by-bayagrscho": {
-   "lastmod": "2026-09-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayagsg": {
@@ -256,7 +256,7 @@
    "next_version_from": null
   },
   "by-bayapolmch": {
-   "lastmod": "2021-07-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayarbschv": {
@@ -492,7 +492,7 @@
    "next_version_from": null
   },
   "by-baybetrlnichtbeisb": {
-   "lastmod": "1999-01-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baybetrverfaufv": {
@@ -504,7 +504,7 @@
    "next_version_from": null
   },
   "by-baybezo": {
-   "lastmod": "2026-10-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baybezvihk": {
@@ -991,6 +991,11 @@
    "lastmod": "2022-10-01",
    "next_version_from": null
   },
+  "by-bayflulaermvmuc": {
+   "lastmod": null,
+   "next_version_from": "2027-07-01",
+   "waiting": true
+  },
   "by-bayflulaermvn": {
    "lastmod": "2014-10-01",
    "next_version_from": null
@@ -1172,7 +1177,7 @@
    "next_version_from": null
   },
   "by-baygo": {
-   "lastmod": "2026-10-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baygrkrv": {
@@ -1260,7 +1265,7 @@
    "next_version_from": null
   },
   "by-bayheilquellenv": {
-   "lastmod": "2010-12-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayheilvfv": {
@@ -1424,7 +1429,7 @@
    "next_version_from": null
   },
   "by-bayjfpo": {
-   "lastmod": "2024-08-05",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayjg": {
@@ -1496,7 +1501,7 @@
    "next_version_from": null
   },
   "by-bayklinfbv": {
-   "lastmod": "2014-08-30",
+   "lastmod": "2026-11-18",
    "next_version_from": null
   },
   "by-baykoenigshsvermrg": {
@@ -1524,7 +1529,7 @@
    "next_version_from": null
   },
   "by-baykommzg": {
-   "lastmod": "2026-08-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baykompruefg": {
@@ -1668,7 +1673,7 @@
    "next_version_from": null
   },
   "by-baylkro": {
-   "lastmod": "2026-10-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baylkrsitzv": {
@@ -1696,7 +1701,7 @@
    "next_version_from": null
   },
   "by-baylpo_i": {
-   "lastmod": "2025-03-18",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baylpo_ii": {
@@ -1704,11 +1709,11 @@
    "next_version_from": null
   },
   "by-baylrauszg": {
-   "lastmod": "2026-04-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baylrauszgav": {
-   "lastmod": "1984-10-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baylstifterrg": {
@@ -1716,7 +1721,7 @@
    "next_version_from": null
   },
   "by-baylstvg": {
-   "lastmod": "2024-12-17",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayltuntg": {
@@ -1787,12 +1792,16 @@
    "lastmod": "2026-05-16",
    "next_version_from": null
   },
+  "by-baymov": {
+   "lastmod": "2026-12-15",
+   "next_version_from": null
+  },
   "by-baymrvg": {
    "lastmod": "2025-12-01",
    "next_version_from": null
   },
   "by-baymso": {
-   "lastmod": "2026-08-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baymumlv": {
@@ -2008,7 +2017,7 @@
    "next_version_from": null
   },
   "by-baypofdh": {
-   "lastmod": "2014-08-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baypog": {
@@ -2044,7 +2053,7 @@
    "next_version_from": null
   },
   "by-baypruefvogymnl": {
-   "lastmod": "2023-05-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayprvprofv": {
@@ -2148,7 +2157,7 @@
    "next_version_from": null
   },
   "by-bayrso": {
-   "lastmod": "2026-08-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayrufug": {
@@ -2236,11 +2245,11 @@
    "next_version_from": null
   },
   "by-bayseng_2023": {
-   "lastmod": "2024-04-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baysichpruefg": {
-   "lastmod": "2020-09-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baysiedlverwv": {
@@ -2256,7 +2265,7 @@
    "next_version_from": null
   },
   "by-baysozkipaedg": {
-   "lastmod": "2025-12-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayspielbabv": {
@@ -2476,7 +2485,7 @@
    "next_version_from": null
   },
   "by-bayverdog": {
-   "lastmod": "2000-01-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayverf": {
@@ -2556,7 +2565,7 @@
    "next_version_from": null
   },
   "by-bayvgemo": {
-   "lastmod": "2024-01-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayvgtiers": {
@@ -2620,7 +2629,7 @@
    "next_version_from": null
   },
   "by-bayvwvfg": {
-   "lastmod": "2025-01-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayvwzvg": {
@@ -2664,7 +2673,7 @@
    "next_version_from": null
   },
   "by-baywg": {
-   "lastmod": "2026-01-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-baywgv": {
@@ -2892,7 +2901,7 @@
    "next_version_from": null
   },
   "by-bayzuwvadwag": {
-   "lastmod": "2017-02-01",
+   "lastmod": "2026-12-15",
    "next_version_from": null
   },
   "by-bayzvenev": {

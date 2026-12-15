@@ -3,14 +3,14 @@ land: BY
 abkuerzung: LStVG
 titel: Gesetz über das Landesstrafrecht und das Verordnungsrecht auf dem Gebiet der öffentlichen Sicherheit und Ordnung
 kurztitel: Landesstraf- und Verordnungsgesetz
-stand: Fassung gültig ab 17.12.2024
-gilt_ab: '2024-12-17'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayLStVG
 ---
 
 # Gesetz über das Landesstrafrecht und das Verordnungsrecht auf dem Gebiet der öffentlichen Sicherheit und Ordnung (LStVG)
 
-Stand: Fassung gültig ab 17.12.2024
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayLStVG>
 
@@ -557,6 +557,8 @@ vollzogen.
 (2) ¹Lassen sich die Grenzen des Geltungsbereichs einer Verordnung oder die Grenzen des Bereichs, in dem einzelne ihrer Vorschriften gelten, nicht hinreichend deutlich und anschaulich beschreiben oder durch Abdruck einer genauen Karte festlegen, so genügt es, wenn die Verordnung die Grenzen des Bereichs grob umschreibt und im übrigen auf Karten (Maßstab mindestens 1 : 25 000) oder Verzeichnisse Bezug nimmt. ²Diese Unterlagen müssen von der in der Verordnung bezeichneten Behörde archivmäßig verwahrt werden und allgemein zugänglich sein.
 
 (3) ¹Ist es zur Verhütung erheblicher Gefahren für Leben, Gesundheit oder zum Schutz von Sachgütern erforderlich, eine Verordnung sofort bekanntzumachen und ist eine Bekanntmachung andernfalls nicht rechtzeitig möglich, so kann die Verordnung auch im Internet, in Rundfunk oder Medien oder durch geeignete Kommunikationsmittel wirksam bekannt gemacht werden. ²Der Wortlaut der Verordnung ist anschließend nachrichtlich im amtlichen Verkündungsorgan zu veröffentlichen, soweit er nicht bereits im Rahmen der Bekanntmachung nach Satz 1 öffentlich und dauerhaft gesichert nachlesbar ist.
+
+(4) Kann die Verkündungsfähigkeit der handelnden Stelle nicht auf andere Weise gesichert werden und ist eine Bekanntmachung andernfalls nicht rechtzeitig möglich, gilt Abs. 3 entsprechend.
 
 <!-- norm id="art52" -->
 ### Art. 52 Hinweis auf die Bekanntmachung

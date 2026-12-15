@@ -3,14 +3,14 @@ land: BY
 abkuerzung: GO
 titel: Gemeindeordnung für den Freistaat Bayern
 kurztitel: Gemeindeordnung
-stand: Fassung gültig ab 01.10.2026
-gilt_ab: '2026-10-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayGO
 ---
 
 # Gemeindeordnung für den Freistaat Bayern (GO)
 
-Stand: Fassung gültig ab 01.10.2026
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayGO>
 
@@ -185,7 +185,7 @@ Nichtamtliche Fassung des Landesportals.
 <!-- norm id="art14" -->
 #### Art. 14 Bekanntmachung; Gebühren
 
-(1) Rechtsverordnungen nach Art. 12 sind, soweit sie vom Landratsamt erlassen werden, gemäß Art. 51 Abs. 1 des Landesstraf- und Verordnungsgesetzes in Verbindung mit Art. 20 Abs. 2 der Landkreisordnung, soweit sie von der Regierung erlassen werden, im Amtsblatt der Regierung bekanntzumachen.
+(1) Rechtsverordnungen nach Art. 12 sind, soweit sie vom Landratsamt erlassen werden, gemäß Art. 51 Abs. 1 des Landesstraf- und Verordnungsgesetzes (LStVG) in Verbindung mit Art. 20 Abs. 2 der Landkreisordnung, soweit sie von der Regierung erlassen werden, im Amtsblatt der Regierung bekanntzumachen.
 
 (2) ¹Für Änderungen nach Art. 11 und Rechtshandlungen, die aus Anlaß solcher Änderungen erforderlich sind, werden Abgaben nicht erhoben, soweit eine Befreiung landesrechtlich zulässig ist. ²Auslagen werden nicht ersetzt.
 
@@ -421,7 +421,7 @@ zu erwarten sind.
 
 (1) ¹Satzungen treten eine Woche nach ihrer Bekanntmachung in Kraft. ²In der Satzung kann ein anderer Zeitpunkt bestimmt werden, in bewehrten Satzungen und anderen Satzungen, die nicht mit rückwirkender Kraft erlassen werden dürfen, jedoch frühestens der auf die Bekanntmachung folgende Tag.
 
-(2) ¹Satzungen sind auszufertigen und im Amtsblatt der Gemeinde amtlich bekanntzumachen; das Amtsblatt der Verwaltungsgemeinschaft gilt als Amtsblatt der Gemeinde, wenn die Gemeinde, die einer Verwaltungsgemeinschaft angehört, kein eigenes Amtsblatt unterhält. ²Hat die Gemeinde kein Amtsblatt im Sinn des Satzes 1, so sind die Satzungen im Amtsblatt des Landkreises oder des Landratsamts, sonst in regelmäßig erscheinenden Druckwerken amtlich bekanntzumachen; die amtliche Bekanntmachung kann auch dadurch bewirkt werden, daß die Satzung in der Verwaltung der Gemeinde niedergelegt und die Niederlegung digital über das Internet, durch Anschlag oder Anzeige an den für öffentliche Bekanntmachungen allgemein bestimmten Stellen (Gemeindetafeln), auf einer öffentlichen Internetseite der Gemeinde oder durch Mitteilung in einer Tageszeitung bekanntgegeben wird.
+(2) ¹Satzungen sind auszufertigen und im Amtsblatt der Gemeinde amtlich bekanntzumachen; das Amtsblatt der Verwaltungsgemeinschaft gilt als Amtsblatt der Gemeinde, wenn die Gemeinde, die einer Verwaltungsgemeinschaft angehört, kein eigenes Amtsblatt unterhält. ²Hat die Gemeinde kein Amtsblatt im Sinn des Satzes 1, so sind die Satzungen im Amtsblatt des Landkreises oder des Landratsamts, sonst in regelmäßig erscheinenden Druckwerken amtlich bekanntzumachen; die amtliche Bekanntmachung kann auch dadurch bewirkt werden, daß die Satzung in der Verwaltung der Gemeinde niedergelegt und die Niederlegung digital über das Internet, durch Anschlag oder Anzeige an den für öffentliche Bekanntmachungen allgemein bestimmten Stellen (Gemeindetafeln), auf einer öffentlichen Internetseite der Gemeinde oder durch Mitteilung in einer Tageszeitung bekanntgegeben wird. ³Art. 51 Abs. 4 LStVG gilt entsprechend.
 
 <!-- norm id="art27" -->
 #### Art. 27 Verwaltungsverfügungen; Zwangsmaßnahmen

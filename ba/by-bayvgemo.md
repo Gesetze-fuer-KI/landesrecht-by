@@ -3,14 +3,14 @@ land: BY
 abkuerzung: VGemO
 titel: Verwaltungsgemeinschaftsordnung für den Freistaat Bayern
 kurztitel: Verwaltungsgemeinschaftsordnung
-stand: Fassung gültig ab 01.01.2024
-gilt_ab: '2024-01-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayVGemO
 ---
 
 # Verwaltungsgemeinschaftsordnung für den Freistaat Bayern (VGemO)
 
-Stand: Fassung gültig ab 01.01.2024
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayVGemO>
 
@@ -112,7 +112,7 @@ Die Mitgliedsgemeinden sind verpflichtet, die Verwaltungsgemeinschaft bei der Du
 <!-- norm id="art10" -->
 ### Art. 10 Bekanntmachung; Anwendung des Gesetzes über die kommunale Zusammenarbeit
 
-(1) ¹Rechtsvorschriften der Verwaltungsgemeinschaft sind im Amtsblatt der Verwaltungsgemeinschaft amtlich bekanntzumachen. ²Unterhält die Verwaltungsgemeinschaft kein Amtsblatt, so sind die Rechtsvorschriften im Amtsblatt des Landkreises oder des Landratsamts, sonst in regelmäßig erscheinenden Druckwerken amtlich bekanntzumachen. ³Die amtliche Bekanntmachung kann auch dadurch bewirkt werden, dass die Rechtsvorschrift in der Geschäftsstelle der Verwaltungsgemeinschaft niedergelegt und die Niederlegung digital über das Internet, durch Anschlag oder Anzeige an den für öffentliche Bekanntmachungen allgemein bestimmten Stellen, auf einer öffentlichen Internetseite der Verwaltungsgemeinschaft oder durch Mitteilung in einer Tageszeitung bekanntgegeben wird; diese Form der Bekanntmachung ist nur zulässig, wenn sämtliche Mitgliedsgemeinden dieselbe Art der Bekanntmachung gewählt haben. ⁴Für die öffentliche Bekanntmachung von Verwaltungsakten, Ladungen und sonstigen Mitteilungen gilt Art. 27 Abs. 2 GO entsprechend.
+(1) ¹Rechtsvorschriften der Verwaltungsgemeinschaft sind im Amtsblatt der Verwaltungsgemeinschaft amtlich bekanntzumachen. ²Unterhält die Verwaltungsgemeinschaft kein Amtsblatt, so sind die Rechtsvorschriften im Amtsblatt des Landkreises oder des Landratsamts, sonst in regelmäßig erscheinenden Druckwerken amtlich bekanntzumachen. ³Die amtliche Bekanntmachung kann auch dadurch bewirkt werden, dass die Rechtsvorschrift in der Geschäftsstelle der Verwaltungsgemeinschaft niedergelegt und die Niederlegung digital über das Internet, durch Anschlag oder Anzeige an den für öffentliche Bekanntmachungen allgemein bestimmten Stellen, auf einer öffentlichen Internetseite der Verwaltungsgemeinschaft oder durch Mitteilung in einer Tageszeitung bekanntgegeben wird; diese Form der Bekanntmachung ist nur zulässig, wenn sämtliche Mitgliedsgemeinden dieselbe Art der Bekanntmachung gewählt haben. ⁴Art. 51 Abs. 4 des Landesstraf- und Verordnungsgesetzes (LStVG) gilt entsprechend. ⁵Für die öffentliche Bekanntmachung von Verwaltungsakten, Ladungen und sonstigen Mitteilungen gilt Art. 27 Abs. 2 GO entsprechend.
 
 (2) Soweit nichts anderes bestimmt ist, gelten für die Verwaltungsgemeinschaft die Bestimmungen des Gesetzes über die kommunale Zusammenarbeit entsprechend.
 

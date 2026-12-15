@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BaySÜG
 titel: Bayerisches Sicherheitsüberprüfungsgesetz
-stand: Fassung gültig ab 01.09.2020
-gilt_ab: '2020-09-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BaySichPruefG
 ---
 
 # Bayerisches Sicherheitsüberprüfungsgesetz (BaySÜG)
 
-Stand: Fassung gültig ab 01.09.2020
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BaySichPruefG>
 
@@ -64,7 +64,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das nach
 
 (4) Sicherheitsempfindliche Stelle ist die kleinste selbständig handelnde Organisationseinheit innerhalb einer lebens- oder verteidigungswichtigen Einrichtung, die vor unberechtigtem Zugang geschützt ist und von der im Fall der Beeinträchtigung eine erhebliche Gefahr für die in den Absätzen 2 und 3 genannten Schutzgüter ausgeht.
 
-(5) ¹Die lebens- oder verteidigungswichtigen Einrichtungen des Freistaates Bayern und die lebens- oder verteidigungswichtigen nicht-öffentlichen Einrichtungen, für die das Sicherheitsinteresse die Grenzen des Freistaates Bayern nicht überschreitet, werden durch Rechtsverordnung der Staatsregierung bestimmt. ²In der Rechtsverordnung kann festgelegt werden, dass bei bestimmten lebens- oder verteidigungswichtigen Einrichtungen die an den sicherheitsempfindlichen Stellen Beschäftigten erst dann einer Sicherheitsüberprüfung zu unterziehen sind, wenn auf Grund der allgemeinen Sicherheitslage eine Gefahr für Anschläge auf diese Einrichtungen besteht. ³Wann dies der Fall ist, stellt die Staatsregierung in einer Bekanntmachung fest; Art. 51 Abs. 3 Satz 1 des Landesstraf- und Verordnungsgesetzes gilt entsprechend. ⁴Die sicherheitsempfindlichen Stellen lebens- und verteidigungswichtiger Einrichtungen bestimmt die jeweilige oberste Staatsbehörde im Einvernehmen mit dem Staatsministerium des Innern, für Sport und Integration.
+(5) ¹Die lebens- oder verteidigungswichtigen Einrichtungen des Freistaates Bayern und die lebens- oder verteidigungswichtigen nicht-öffentlichen Einrichtungen, für die das Sicherheitsinteresse die Grenzen des Freistaates Bayern nicht überschreitet, werden durch Rechtsverordnung der Staatsregierung bestimmt. ²In der Rechtsverordnung kann festgelegt werden, dass bei bestimmten lebens- oder verteidigungswichtigen Einrichtungen die an den sicherheitsempfindlichen Stellen Beschäftigten erst dann einer Sicherheitsüberprüfung zu unterziehen sind, wenn auf Grund der allgemeinen Sicherheitslage eine Gefahr für Anschläge auf diese Einrichtungen besteht. ³Wann dies der Fall ist, stellt die Staatsregierung in einer Bekanntmachung fest; Art. 51 Abs. 3 und 4 des Landesstraf- und Verordnungsgesetzes (LStVG) gilt entsprechend. ⁴Die sicherheitsempfindlichen Stellen lebens- und verteidigungswichtiger Einrichtungen bestimmt die jeweilige oberste Staatsbehörde im Einvernehmen mit dem Staatsministerium des Innern, für Sport und Integration.
 
 <!-- norm id="art4" -->
 ### Art. 4 Betroffener Personenkreis

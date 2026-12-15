@@ -3,14 +3,14 @@ land: BY
 abkuerzung: MSO
 titel: Schulordnung für die Mittelschulen in Bayern
 kurztitel: Mittelschulordnung
-stand: Fassung gültig ab 01.08.2026
-gilt_ab: '2026-08-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayMSO
 ---
 
 # Schulordnung für die Mittelschulen in Bayern (MSO)
 
-Stand: Fassung gültig ab 01.08.2026
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayMSO>
 
@@ -442,7 +442,7 @@ zu zählen. ³Die aus der Berechnung nach den Sätzen 1 bis 3 erzielte Notensumm
 
 (4) ¹Dem Antrag sind beizufügen
 
-- 1\. der Geburtsschein oder die Geburtsurkunde in beglaubigter Abschrift,
+- 1\. die Geburtsurkunde oder ein gültiger amtlicher Lichtbildausweis in Abschrift,
 - 2\. ein Lebenslauf, der die Daten des Schulbesuchs enthalten muss,
 - 3\. das letzte Jahreszeugnis und gegebenenfalls eine Bescheinigung über den Schulbesuch der zuletzt besuchten Schule,
 - 4\. eine Erklärung, ob und gegebenenfalls wann und mit welchem Erfolg die Bewerberin oder der Bewerber schon einmal an der besonderen Leistungsfeststellung teilgenommen hat oder ob sich die Bewerberin oder der Bewerber zur gleichen oder einer entsprechenden Prüfung bereits an einer anderen Stelle gemeldet hat,
@@ -577,7 +577,7 @@ erreicht haben. ²Wird Notenausgleich gewährt, so wird in das Abschlusszeugnis 
 
 (3) Dem Antrag sind beizufügen
 
-- 1\. der Geburtsschein oder die Geburtsurkunde in beglaubigter Abschrift,
+- 1\. die Geburtsurkunde oder ein gültiger amtlicher Lichtbildausweis in Abschrift,
 - 2\. ein Lebenslauf, der die Daten des Schulbesuchs enthalten muss,
 - 3\. das letzte Jahreszeugnis und gegebenenfalls eine Bescheinigung über den Schulbesuch der zuletzt besuchten Schule,
 - 4\. eine Erklärung, ob und gegebenenfalls wann und mit welchem Erfolg die Bewerberin oder der Bewerber schon einmal die Prüfung zu einem mittleren Schulabschluss abgelegt hat oder ob sich die Bewerberin oder der Bewerber zur gleichen oder einer entsprechenden Prüfung bereits an einer anderen Stelle gemeldet hat,

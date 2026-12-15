@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayVwVfG
 titel: Bayerisches Verwaltungsverfahrensgesetz
-stand: Fassung gültig ab 01.01.2025
-gilt_ab: '2025-01-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayVwVfG
 ---
 
 # Bayerisches Verwaltungsverfahrensgesetz (BayVwVfG)
 
-Stand: Fassung gültig ab 01.01.2025
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayVwVfG>
 
@@ -214,7 +214,7 @@ Das Verwaltungsverfahren im Sinn dieses Gesetzes ist die nach außen wirkende T�
 <!-- norm id="art10" -->
 #### Art. 10 Nichtförmlichkeit des Verwaltungsverfahrens
 
-¹Das Verwaltungsverfahren ist an bestimmte Formen nicht gebunden, soweit keine besonderen Rechtsvorschriften für die Form des Verfahrens bestehen. ²Es ist einfach, zweckmäßig und zügig durchzuführen.
+¹Das Verwaltungsverfahren ist an bestimmte Formen nicht gebunden, soweit keine besonderen Rechtsvorschriften für die Form des Verfahrens bestehen. ²Es ist einfach, zweckmäßig und zügig durchzuführen. ³Die Durchführung von Verwaltungsverfahren mittels vollständig automatischer Einrichtungen und der Einsatz von Künstlicher Intelligenz sind vorbehaltlich anderer Vorgaben zulässig.
 
 <!-- norm id="art11" -->
 #### Art. 11 Beteiligungsfähigkeit
@@ -393,7 +393,7 @@ Fähig, am Verfahren beteiligt zu sein, sind
 <!-- norm id="art24" -->
 #### Art. 24 Untersuchungsgrundsatz
 
-(1) ¹Die Behörde ermittelt den Sachverhalt von Amts wegen. ²Sie bestimmt Art und Umfang der Ermittlungen; an das Vorbringen und an die Beweisanträge der Beteiligten ist sie nicht gebunden.
+(1) ¹Die Behörde ermittelt den Sachverhalt von Amts wegen. ²Sie bestimmt Art und Umfang der Ermittlungen; an das Vorbringen und an die Beweisanträge der Beteiligten ist sie nicht gebunden. ³Betrifft das Verfahren die Erteilung, Änderung oder Aufhebung einer Erlaubnis oder Genehmigung, kann die Behörde zu Einwendungen Dritter die Prüfung auf von dem Dritten hinreichend konkret vorgetragene Tatsachen beschränken.
 
 (2) Die Behörde hat alle für den Einzelfall bedeutsamen, auch die für die Beteiligten günstigen Umstände zu berücksichtigen.
 
@@ -413,12 +413,12 @@ Fähig, am Verfahren beteiligt zu sein, sind
 
 (2) Der Vorhabenträger soll die betroffene Öffentlichkeit über die Ziele des Vorhabens, die Mittel, es zu verwirklichen, und die voraussichtlichen Auswirkungen des Vorhabens unterrichten und Gelegenheit zur Äußerung und Erörterung geben.
 
-(3) ¹Der Vorhabenträger soll Inhalt und abschließendes Ergebnis der frühen Öffentlichkeitsbeteiligung
+(3) ¹Der Vorhabenträger soll den wesentlichen Inhalt und das abschließende Ergebnis der frühen Öffentlichkeitsbeteiligung
 
 - 1\. in einem verkehrsüblichen elektronischen Format unverzüglich, spätestens mit der Antragstellung, an die Behörde übermitteln und
 - 2\. der betroffenen Öffentlichkeit mitteilen.
 
-²Für die Übermittlung nach Satz 1 Nr. 1 soll auch ein maschinenlesbares Format verwendet werden, wenn auf Seiten des Vorhabenträgers und der Behörde die technischen Voraussetzungen vorliegen und kein unverhältnismäßig hoher Aufwand entsteht.
+²Für die Übermittlung nach Satz 1 Nr. 1 soll zudem ein maschinenlesbares Format verwendet werden, wenn auf Seiten des Vorhabenträgers und der Behörde die technischen Voraussetzungen vorliegen und kein unverhältnismäßig hoher Aufwand entsteht.
 
 <!-- norm id="art26" -->
 #### Art. 26 Beweismittel
@@ -631,7 +631,7 @@ Die Beteiligten haben Anspruch darauf, daß ihre Geheimnisse, insbesondere die z
 <!-- norm id="art35" -->
 #### Art. 35 Begriff des Verwaltungsakts
 
-¹Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme, die eine Behörde zur Regelung eines Einzelfalls auf dem Gebiet des öffentlichen Rechts trifft und die auf unmittelbare Rechtswirkung nach außen gerichtet ist. ²Allgemeinverfügung ist ein Verwaltungsakt, der sich an einen nach allgemeinen Merkmalen bestimmten oder bestimmbaren Personenkreis richtet oder die öffentlich-rechtliche Eigenschaft einer Sache oder ihre Benutzung durch die Allgemeinheit betrifft.
+¹Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme, die eine Behörde zur Regelung eines Einzelfalls auf dem Gebiet des öffentlichen Rechts trifft und die auf unmittelbare Rechtswirkung nach außen gerichtet ist. ²Allgemeinverfügung ist ein Verwaltungsakt, der sich an einen nach allgemeinen Merkmalen bestimmten oder bestimmbaren Personenkreis richtet oder die öffentlich-rechtliche Eigenschaft einer Sache oder ihre Benutzung durch die Allgemeinheit betrifft. ³Ein Verwaltungsakt kann vollständig durch automatische Einrichtungen erlassen werden.
 
 <!-- norm id="art36" -->
 #### Art. 36 Nebenbestimmungen zum Verwaltungsakt
@@ -717,6 +717,11 @@ Ist die Behörde ermächtigt, nach ihrem Ermessen zu handeln, hat sie ihr Ermess
 (2) ¹Die Frist nach Abs. 1 Satz 1 beträgt drei Monate, soweit durch Rechtsvorschrift nichts Abweichendes bestimmt ist. ²Die Frist beginnt mit Eingang der vollständigen Unterlagen. ³Sie kann einmal angemessen verlängert werden, wenn dies wegen der Schwierigkeit der Angelegenheit gerechtfertigt ist. ⁴Die Fristverlängerung ist zu begründen und rechtzeitig mitzuteilen.
 
 (3) Auf Verlangen ist demjenigen, dem der Verwaltungsakt nach Art. 41 Abs. 1 hätte bekannt gegeben werden müssen, der Eintritt der Genehmigungsfiktion schriftlich zu bescheinigen.
+
+<!-- norm id="art42b" -->
+#### Art. 42b Sicherungsbescheid
+
+¹Hat ein Antragsteller die für die Erteilung einer Genehmigung erforderlichen Unterlagen vollständig eingereicht, ordnet die Behörde auf seinen Antrag durch Verwaltungsakt an, dass für das Vorhaben die Sach- und Rechtslage und der Stand der Technik bei Erlass des Sicherungsbescheids maßgeblich bleiben. ²Die Bindungswirkung des Sicherungsbescheids entfällt, soweit eine an seiner Stelle erteilte Genehmigung widerrufen oder zurückgenommen werden könnte.
 
 <!-- gliederung id="dritterteil-abschnittii" ebene="2" -->
 ### Abschnitt II Bestandskraft des Verwaltungsakts
@@ -873,7 +878,9 @@ Art. 48 Abs. 1 Satz 2 und Abs. 2 bis 4 sowie Art. 49 Abs. 2 bis 3 und 5 gelten n
 <!-- norm id="art52" -->
 #### Art. 52 Rückgabe von Urkunden und Sachen
 
-¹Ist ein Verwaltungsakt unanfechtbar widerrufen oder zurückgenommen oder ist seine Wirksamkeit aus einem anderen Grund nicht oder nicht mehr gegeben, so kann die Behörde die auf Grund dieses Verwaltungsakts erteilten Urkunden oder Sachen, die zum Nachweis der Rechte aus dem Verwaltungsakt oder zu deren Ausübung bestimmt sind, zurückfordern. ²Der Inhaber und, sofern er nicht der Besitzer ist, auch der Besitzer dieser Urkunden oder Sachen sind zu ihrer Herausgabe verpflichtet. ³Der Inhaber oder der Besitzer kann jedoch verlangen, daß ihm die Urkunden oder Sachen wieder ausgehändigt werden, nachdem sie von der Behörde als ungültig gekennzeichnet sind; dies gilt nicht bei Sachen, bei denen eine solche Kennzeichnung nicht oder nicht mit der erforderlichen Offensichtlichkeit oder Dauerhaftigkeit möglich ist.
+(1) ¹Ist ein Verwaltungsakt unanfechtbar widerrufen oder zurückgenommen oder ist seine Wirksamkeit aus einem anderen Grund nicht oder nicht mehr gegeben, so kann die Behörde die auf Grund dieses Verwaltungsakts erteilten Urkunden oder Sachen, die zum Nachweis der Rechte aus dem Verwaltungsakt oder zu deren Ausübung bestimmt sind, zurückfordern. ²Der Inhaber und, sofern er nicht der Besitzer ist, auch der Besitzer dieser Urkunden oder Sachen sind zu ihrer Herausgabe verpflichtet. ³Der Inhaber oder der Besitzer kann jedoch verlangen, daß ihm die Urkunden oder Sachen wieder ausgehändigt werden, nachdem sie von der Behörde als ungültig gekennzeichnet sind; dies gilt nicht bei Sachen, bei denen eine solche Kennzeichnung nicht oder nicht mit der erforderlichen Offensichtlichkeit oder Dauerhaftigkeit möglich ist.
+
+(2) ¹Wurden die Urkunden elektronisch erteilt, kann deren Löschung auf sämtlichen Speichermedien angeordnet werden. ²Zuwiderhandlungen können mit Geldbuße geahndet werden.
 
 <!-- gliederung id="dritterteil-abschnittiii" ebene="2" -->
 ### Abschnitt III Einfluß des Verwaltungsakts auf Verjährung und Erlöschen
@@ -1124,7 +1131,7 @@ Vor Erhebung einer verwaltungsgerichtlichen Klage, die einen im förmlichen Verw
 <!-- norm id="art73" -->
 #### Art. 73 Anhörungsverfahren
 
-(1) ¹Der Träger des Vorhabens hat den Plan der Anhörungsbehörde zur Durchführung des Anhörungsverfahrens einzureichen. ²Der Plan besteht aus den Zeichnungen und Erläuterungen, die das Vorhaben, seinen Anlaß und die von dem Vorhaben betroffenen Grundstücke und Anlagen erkennen lassen.
+(1) ¹Der Träger des Vorhabens hat den Plan der Anhörungsbehörde zur Durchführung des Anhörungsverfahrens einzureichen. ²Der Plan besteht aus den Zeichnungen und Erläuterungen, die das Vorhaben, seinen Anlaß und die von dem Vorhaben betroffenen Grundstücke und Anlagen erkennen lassen. ³Für das Vorhaben bleiben die Rechtslage und der Stand der Technik zum Zeitpunkt der Einreichung des Plans maßgeblich, soweit nichts anderes durch Rechtsvorschrift bestimmt ist.
 
 (2) Innerhalb eines Monats nach Zugang des vollständigen Plans fordert die Anhörungsbehörde die Behörden, deren Aufgabenbereich durch das Vorhaben berührt wird, zur Stellungnahme auf und veranlaßt, daß der Plan in den Gemeinden, in denen sich das Vorhaben voraussichtlich auswirken wird, nach Art. 27b ausgelegt wird.
 
@@ -1146,7 +1153,7 @@ Vor Erhebung einer verwaltungsgerichtlichen Klage, die einen im förmlichen Verw
 
 ³Nicht ortsansässige Betroffene, deren Person und Aufenthalt bekannt sind oder sich innerhalb angemessener Frist ermitteln lassen, sollen auf Veranlassung der Anhörungsbehörde von der Auslegung mit dem Hinweis nach Satz 2 benachrichtigt werden.
 
-(6) ¹Nach Ablauf der Einwendungsfrist hat die Anhörungsbehörde die rechtzeitig gegen den Plan erhobenen Einwendungen, die rechtzeitig abgegebenen Stellungnahmen von Vereinigungen nach Abs. 4 Satz 5 sowie die Stellungnahmen der Behörden zu dem Plan mit dem Träger des Vorhabens, den Behörden, den Betroffenen sowie denjenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, zu erörtern. ²Der Erörterungstermin ist mindestens eine Woche vorher ortsüblich bekanntzumachen. ³Die Behörden, der Träger des Vorhabens und diejenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, sind von dem Erörterungstermin zu benachrichtigen. ⁴Sind außer der Benachrichtigung der Behörden und des Trägers des Vorhabens mehr als 50 Benachrichtigungen vorzunehmen, so können diese Benachrichtigungen durch öffentliche Bekanntmachung ersetzt werden. ⁵Die öffentliche Bekanntmachung wird dadurch bewirkt, daß abweichend von Satz 2 der Erörterungstermin im amtlichen Veröffentlichungsblatt der Anhörungsbehörde und außerdem in örtlichen Tageszeitungen bekanntgemacht wird, die in dem Bereich verbreitet sind, in dem sich das Vorhaben voraussichtlich auswirken wird; maßgebend für die Frist nach Satz 2 ist die Bekanntgabe im amtlichen Veröffentlichungsblatt. ⁶Im übrigen gelten für die Erörterung die Vorschriften über die mündliche Verhandlung im förmlichen Verwaltungsverfahren (Art. 67 Abs. 1 Satz 3, Abs. 2 Nrn. 1 und 4 und Abs. 3, Art. 68) entsprechend. ⁷Die Anhörungsbehörde schließt die Erörterung innerhalb von drei Monaten nach Ablauf der Einwendungsfrist ab.
+(6) ¹Nach Ablauf der Einwendungsfrist kann die Anhörungsbehörde die rechtzeitig gegen den Plan erhobenen Einwendungen, die rechtzeitig abgegebenen Stellungnahmen von Vereinigungen nach Abs. 4 Satz 5 sowie die Stellungnahmen der Behörden zu dem Plan mit dem Träger des Vorhabens, den Behörden, den Betroffenen sowie denjenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, erörtern. ²Der Erörterungstermin ist mindestens eine Woche vorher ortsüblich bekanntzumachen. ³Die Behörden, der Träger des Vorhabens und diejenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, sind von dem Erörterungstermin zu benachrichtigen. ⁴Sind außer der Benachrichtigung der Behörden und des Trägers des Vorhabens mehr als 50 Benachrichtigungen vorzunehmen, so können diese Benachrichtigungen durch öffentliche Bekanntmachung ersetzt werden. ⁵Die öffentliche Bekanntmachung wird dadurch bewirkt, daß abweichend von Satz 2 der Erörterungstermin im amtlichen Veröffentlichungsblatt der Anhörungsbehörde und außerdem in örtlichen Tageszeitungen bekanntgemacht wird, die in dem Bereich verbreitet sind, in dem sich das Vorhaben voraussichtlich auswirken wird; maßgebend für die Frist nach Satz 2 ist die Bekanntgabe im amtlichen Veröffentlichungsblatt. ⁶Im übrigen gelten für die Erörterung die Vorschriften über die mündliche Verhandlung im förmlichen Verwaltungsverfahren (Art. 67 Abs. 1 Satz 3, Abs. 2 Nrn. 1 und 4 und Abs. 3, Art. 68) entsprechend. ⁷Die Anhörungsbehörde schließt die Erörterung innerhalb von drei Monaten nach Ablauf der Einwendungsfrist ab.
 
 (7) Abweichend von den Vorschriften des Absatzes 6 Sätze 2 bis 5 kann der Erörterungstermin bereits in der Bekanntmachung nach Absatz 5 Satz 2 bestimmt werden.
 
@@ -1157,7 +1164,7 @@ Vor Erhebung einer verwaltungsgerichtlichen Klage, die einen im förmlichen Verw
 <!-- norm id="art74" -->
 #### Art. 74 Planfeststellungsbeschluß, Plangenehmigung
 
-(1) ¹Die Planfeststellungsbehörde stellt den Plan fest (Planfeststellungsbeschluß). ²Die Vorschriften über die Entscheidung und die Anfechtung der Entscheidung im förmlichen Verwaltungsverfahren (Art. 69 und 70) sind anzuwenden.
+(1) ¹Die Planfeststellungsbehörde stellt den Plan fest (Planfeststellungsbeschluß). ²Die Vorschriften über die Entscheidung und die Anfechtung der Entscheidung im förmlichen Verwaltungsverfahren (Art. 69 und 70) sind anzuwenden. ³Maßgeblich sind die Sach- und Rechtslage sowie der Stand der Technik zum Zeitpunkt der Einreichung des Plans, soweit nichts anderes durch Rechtsvorschrift bestimmt ist.
 
 (2) ¹Im Planfeststellungsbeschluß entscheidet die Planfeststellungsbehörde über die Einwendungen, über die bei der Erörterung vor der Anhörungsbehörde keine Einigung erzielt worden ist. ²Sie hat dem Träger des Vorhabens Vorkehrungen oder die Errichtung und Unterhaltung von Anlagen aufzuerlegen, die zum Wohl der Allgemeinheit oder zur Vermeidung nachteiliger Wirkungen auf Rechte anderer erforderlich sind. ³Sind solche Vorkehrungen oder Anlagen untunlich oder mit dem Vorhaben unvereinbar, so hat der Betroffene Anspruch auf angemessene Entschädigung in Geld.
 

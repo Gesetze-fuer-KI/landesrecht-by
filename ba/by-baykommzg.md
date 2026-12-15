@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: KommZG
 titel: Gesetz über die kommunale Zusammenarbeit
-stand: Fassung gültig ab 01.08.2026
-gilt_ab: '2026-08-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayKommZG
 ---
 
 # Gesetz über die kommunale Zusammenarbeit (KommZG)
 
-Stand: Fassung gültig ab 01.08.2026
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayKommZG>
 
@@ -262,7 +262,7 @@ soweit dieses Gesetz keine Vorschriften enthält oder die Regelung in der Verban
 <!-- norm id="art24" -->
 #### Art. 24 Amtliche Bekanntmachung von Satzungen und Verordnungen des Zweckverbands
 
-(1) ¹Der Zweckverband macht seine Satzungen und Verordnungen in seinem Amtsblatt amtlich bekannt. ²Unterhält er kein eigenes Amtsblatt, werden die Satzungen und Verordnungen im Amtsblatt des Landratsamts oder des Landkreises oder den Amtsblättern aller Beteiligten, wenn sich der räumliche Wirkungskreis des Zweckverbands über den Landkreis hinaus erstreckt, im Amtsblatt der Aufsichtsbehörde oder den Amtsblättern aller Beteiligten bekannt gemacht.
+(1) ¹Der Zweckverband macht seine Satzungen und Verordnungen in seinem Amtsblatt amtlich bekannt. ²Unterhält er kein eigenes Amtsblatt, werden die Satzungen und Verordnungen im Amtsblatt des Landratsamts oder des Landkreises oder den Amtsblättern aller Beteiligten, wenn sich der räumliche Wirkungskreis des Zweckverbands über den Landkreis hinaus erstreckt, im Amtsblatt der Aufsichtsbehörde oder den Amtsblättern aller Beteiligten bekannt gemacht. ³Art. 51 Abs. 4 des Landesstraf- und Verordnungsgesetzes (LStVG) gilt entsprechend.
 
 (2) Verbandsmitglieder, die Gebietskörperschaften sind, sollen in der für die Bekanntmachung ihrer Satzungen vorgesehenen Form auf die Veröffentlichung nach Absatz 1 hinweisen.
 

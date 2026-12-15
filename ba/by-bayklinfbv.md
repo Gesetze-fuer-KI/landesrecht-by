@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayKlinFbV
 titel: Verordnung zur Regelung der Mitgliedschaft der Leiter von klinischen Einrichtungen in den Fakultätsräten der medizinischen und tiermedizinischen Fakultäten
-stand: Fassung gültig ab 30.08.2014
-gilt_ab: '2014-08-30'
+stand: Fassung gültig ab 18.11.2026
+gilt_ab: '2026-11-18'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayKlinFbV
 ---
 
 # Verordnung zur Regelung der Mitgliedschaft der Leiter von klinischen Einrichtungen in den Fakultätsräten der medizinischen und tiermedizinischen Fakultäten (BayKlinFbV)
 
-Stand: Fassung gültig ab 30.08.2014
+Stand: Fassung gültig ab 18.11.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayKlinFbV>
 
@@ -38,10 +38,10 @@ Auf Grund des Art. 40 Abs. 2 Satz 5 des Bayerischen Hochschulgesetzes (BayHSchG)
 - 11\. Innere Medizin,
 - 12\. Kinderchirurgie,
 - 13\. Kinderheilkunde,
-- 14\. Kinder- und Jugendpsychiatrie und –psychotherapie,
+- 14\. Kinder- und Jugendpsychiatrie und -psychotherapie,
 - 15\. Laboratoriumsmedizin/klinische Chemie,
 - 16\. Mikrobiologie und Infektionsepidemiologie,
-- 17\. Mund- Kiefer- Gesichtschirurgie,
+- 17\. Mund-Kiefer-Gesichtschirurgie,
 - 18\. Neurochirurgie,
 - 19\. Neurologie,
 - 20\. Nuklearmedizin,
@@ -142,6 +142,30 @@ Leiter klinischer Einrichtungen im Sinn dieser Verordnung sind
 ## § 7 In-Kraft-Treten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
+
+<!-- norm id="par8" -->
+## § 8 (noch nicht in Kraft)
+
+<!-- norm id="par9" -->
+## § 9 (noch nicht belegt)
+
+<!-- norm id="par10" -->
+## § 10 (noch nicht belegt)
+
+<!-- norm id="par11" -->
+## § 11 (noch nicht belegt)
+
+<!-- norm id="par12" -->
+## § 12 (noch nicht belegt)
+
+<!-- norm id="par13" -->
+## § 13 (noch nicht belegt)
+
+<!-- norm id="par14" -->
+## § 14 (noch nicht belegt)
+
+<!-- norm id="par15" -->
+## § 15 (noch nicht belegt)
 
 <!-- norm id="schlussformel" -->
 ## Schlussformel

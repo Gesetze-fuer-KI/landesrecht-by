@@ -3,14 +3,14 @@ land: BY
 abkuerzung: GLPO
 titel: Prüfungsordnung für Gymnastiklehrer im freien Beruf
 kurztitel: Gymnastiklehrerprüfungsordnung
-stand: Fassung gültig ab 01.05.2023
-gilt_ab: '2023-05-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayPruefVOGymnL
 ---
 
 # Prüfungsordnung für Gymnastiklehrer im freien Beruf (GLPO)
 
-Stand: Fassung gültig ab 01.05.2023
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayPruefVOGymnL>
 
@@ -65,15 +65,17 @@ Auf Grund des *Art. 13 Abs. 3 des Gesetzes über das berufliche Schulwesen vom 1
 
 (1) Der Antrag auf Zulassung zur Prüfung ist über die Schulleitung an das vorsitzende Mitglied des Prüfungsausschusses (Prüfungsvorsitzender) bis spätestens drei Monate vor Prüfungsbeginn zu richten.
 
-(2) Dem Antrag auf Zulassung zum Ersten Prüfungsabschnitt sind beizufügen:
+(2) ¹Dem Antrag auf Zulassung zum Ersten Prüfungsabschnitt sind beizufügen:
 
-- 1\. Nachweis des mittleren Schulabschlusses in beglaubigter Abschrift;
+- 1\. Nachweis des mittleren Schulabschlusses;
 - 2\. Nachweis der gesundheitlichen Eignung gemäß § 2 Abs. 1 Nr. 2 durch ärztliches Attest (nicht älter als drei Monate);
 - 3\. Nachweis der Ausbildung in Erster Hilfe gemäß § 2 Abs. 1 Nr. 3;
 - 4\. Bescheinigung der Schule über die regelmäßige und erfolgreiche Teilnahme an der Ausbildung gemäß § 2 Abs. 1 Nr. 4 und über den erfolgreichen Abschluß der Ausbildungsteile nach § 2 Abs. 1 Nr. 5;
 - 5\. Nachweis über den Erwerb des Deutschen Rettungsschwimmabzeichens in Bronze;
 - 6\. Lichtbild (Name und Anschrift auf der Rückseite);
 - 7\. Amtliches Führungszeugnis (nicht älter als ein Jahr).
+
+²Bei berechtigten Zweifeln kann die Vorlage des Nachweises nach Satz 1 Nr. 1 im Original oder in beglaubigter Abschrift verlangt werden.
 
 (3) Dem Antrag auf Zulassung zum Zweiten Prüfungsabschnitt sind beizufügen:
 

@@ -3,14 +3,14 @@ land: BY
 abkuerzung: LPO I
 titel: Ordnung der Ersten Prüfung für ein Lehramt an öffentlichen Schulen
 kurztitel: Lehramtsprüfungsordnung I
-stand: Fassung gültig ab 18.03.2025
-gilt_ab: '2025-03-18'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayLPO_I
 ---
 
 # Ordnung der Ersten Prüfung für ein Lehramt an öffentlichen Schulen (LPO I)
 
-Stand: Fassung gültig ab 18.03.2025
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayLPO_I>
 
@@ -436,20 +436,22 @@ der für die einzelnen Lehrämter in Abs. 2 genannte Gesamtstudienumfang erhöht
 
 (3) ¹Der Meldung sind beizufügen:
 
-- 1\. die Geburtsurkunde oder ein beglaubigter Ausdruck aus dem Geburtenregister; bei Namensänderung durch Eheschließung eine Eheurkunde oder ein beglaubigter Ausdruck aus dem Eheregister,
+- 1\. ein gültiger amtlicher Lichtbildausweis in Abschrift,
 - 2\. gegebenenfalls der Nachweis, dass die Berechtigung zur Führung eines akademischen Grades besteht,
 - 3\. die Erklärung, ob und gegebenenfalls wann, wo und mit welchem Erfolg bereits früher eine staatliche Zwischenprüfung bzw. eine Lehramtsprüfung oder eine sonstige Prüfung, die zum Eintritt in den Vorbereitungsdienst für das angestrebte Lehramt berechtigt, abgelegt wurde,
 - 4\. Nachweise gemäß § 22 Abs. 1 bis 4 und 6 Satz 3,
 - 5\. eine Erklärung, ob ein Betreuer im Sinn des § 1896 BGB auf Grund einer psychischen Krankheit oder einer geistigen oder seelischen Behinderung bestellt ist und ob eine rechtskräftige Verurteilung zu einer Freiheitsstrafe von mindestens einem Jahr wegen einer vorsätzlich begangenen Straftat vorliegt,
 - 6\. gegebenenfalls eine Erklärung, welches Fach im Rahmen einer Erweiterung des Studiums nach Art. 14 bis 19 BayLBG gewählt worden ist.
 
-²Sofern die Unterlagen nach Satz 1 Nr. 1 oder Nr. 2 im Ausland ausgestellt wurden, kann das Prüfungsamt die Vorlage weiterer geeigneter Nachweise oder Übersetzungen in deutscher Sprache fordern. ³Können die geforderten Unterlagen nach Satz 1 Nr. 1 nicht oder nicht im Original beigebracht werden, kann das Prüfungsamt die Vorlage weiterer Nachweise fordern oder über einen Verzicht auf die Vorlage und dessen Bedingungen entscheiden. ⁴Die Vorlage der in Satz 1 Nr. 6 genannten Erklärung ist nicht erforderlich, wenn ausschließlich die vorgezogene Ablegung der Ersten Staatsprüfung im Fach Erziehungswissenschaften beantragt wird.
+²Sofern die Unterlagen nach Satz 1 Nr. 1 oder Nr. 2 im Ausland ausgestellt wurden, kann das Prüfungsamt die Vorlage weiterer geeigneter Nachweise oder Übersetzungen in deutscher Sprache fordern. ³Kann die nach Satz 1 Nr. 1 geforderte Unterlage nicht beigebracht werden, kann das Prüfungsamt die Vorlage weiterer Nachweise fordern oder über einen Verzicht auf die Vorlage und dessen Bedingungen entscheiden. ⁴Die Vorlage der in Satz 1 Nr. 6 genannten Erklärung ist nicht erforderlich, wenn ausschließlich die vorgezogene Ablegung der Ersten Staatsprüfung im Fach Erziehungswissenschaften beantragt wird.
 
-(4) Mit der Meldung zur Ersten Staatsprüfung lediglich in einem die Erweiterung begründenden Fach (Art. 14 bis 19 BayLBG) sind abweichend von Abs. 3 nur vorzulegen:
+(4) ¹Mit der Meldung zur Ersten Staatsprüfung lediglich in einem die Erweiterung begründenden Fach (Art. 14 bis 19 BayLBG) sind abweichend von Abs. 3 nur vorzulegen:
 
-- 1\. das Zeugnis (Original oder amtlich beglaubigte Abschrift) über die Erste Lehramtsprüfung oder einer Prüfung gemäß Art. 6 Abs. 1 Satz 5 BayLBG, bei einer nachträglichen Erweiterung gemäß Art. 23 BayLBG über die Zweite Staatsprüfung für ein Lehramt oder ein anderer Nachweis über das Vorliegen einer Lehramtsbefähigung,
+- 1\. eine Abschrift des Zeugnisses über die Erste Lehramtsprüfung oder einer Prüfung gemäß Art. 6 Abs. 1 Satz 5 BayLBG, bei einer nachträglichen Erweiterung gemäß Art. 23 BayLBG über die Zweite Staatsprüfung für ein Lehramt oder ein anderer Nachweis über das Vorliegen einer Lehramtsbefähigung,
 - 2\. Nachweise gemäß § 22 Abs. 4 Satz 6 bezüglich des die Erweiterung begründenden Fachs,
 - 3\. gegebenenfalls eine Bescheinigung über eine bereits früher ohne Erfolg abgelegte Prüfung im Rahmen eines lehramtsbezogenen Studiums in dem betreffenden Fach.
+
+²Bei berechtigten Zweifeln kann die Vorlage des Zeugnisses nach Satz 1 Nr. 1 in beglaubigter Abschrift verlangt werden.
 
 (5) ¹Änderungen der den Nachweisen zugrunde liegenden Verhältnisse sind unverzüglich unter Vorlage entsprechender neuer Nachweise anzuzeigen. ²Die zwischen Meldeschluss und Prüfung erworbenen Nachweise gemäß Abs. 3 Satz 1 Nr. 4 und Abs. 4 können bis zu einem vom Prüfungsamt festgelegten Termin, der in der Bekanntmachung nach § 21 zu nennen ist, nachgereicht werden. ³Werden diese Nachweise bis zum genannten Zeitpunkt nicht vorgelegt, so gilt die Zulassung zur Prüfung als versagt.
 

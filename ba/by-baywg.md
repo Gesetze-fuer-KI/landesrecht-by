@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayWG
 titel: Bayerisches Wassergesetz
-stand: Fassung gültig ab 01.01.2026
-gilt_ab: '2026-01-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayWG
 ---
 
 # Bayerisches Wassergesetz (BayWG)
 
-Stand: Fassung gültig ab 01.01.2026
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayWG>
 
@@ -746,13 +746,11 @@ hinwirken. ²Wasserspeicher sind so zu bewirtschaften, dass Hochwasser- und Dür
 <!-- norm id="art60" -->
 ### Art. 60 Technische Gewässeraufsicht bei Kleinkläranlagen
 
-(1) ¹Bei Kleineinleitungen im Sinn des § 8 in Verbindung mit § 9 Abs. 2 Satz 2 AbwAG haben die Betreiber von Abwasserbehandlungsanlagen mit einer Ausbaugröße bis zu 50 Einwohnerwerten (Kleinkläranlagen) deren Funktionstüchtigkeit einschließlich der Zu- und Ableitungen, die ordnungsgemäße Kontrolle durch den Betreiber, die fachgerecht durchgeführte Wartung sowie die ordnungsgemäße Beseitigung der festgestellten Mängel alle zwei Jahre durch entsprechend anerkannte private Sachverständige in der Wasserwirtschaft (Art. 65) prüfen und bescheinigen zu lassen. ²Die privaten Sachverständigen legen die Bescheinigung bei Kleinkläranlagen, aus denen unmittelbar in ein Gewässer eingeleitet wird, unverzüglich der Kreisverwaltungsbehörde und bei Kleinkläranlagen, aus denen in eine Abwasseranlage Dritter eingeleitet wird, zusätzlich auch der diese Abwasseranlage betreibenden Person vor. ³Wurde nach dem 9. Juni 2006 eine Bescheinigung mit der Gesamtbewertung „ohne Mängel“ ausgestellt, verlängert sich die Frist nach Satz 1 für die folgende Prüfung auf vier Jahre; dies gilt nicht für Bescheinigungen im Rahmen der Bauabnahme.
+(1) ¹Bei Kleineinleitungen im Sinn des § 8 in Verbindung mit § 9 Abs. 2 Satz 2 AbwAG haben die Betreiber von Abwasserbehandlungsanlagen mit einer Ausbaugröße bis zu 50 Einwohnerwerten (Kleinkläranlagen) deren Funktionstüchtigkeit einschließlich der Zu- und Ableitungen, die ordnungsgemäße Kontrolle durch den Betreiber, die fachgerecht durchgeführte Wartung sowie die ordnungsgemäße Beseitigung der festgestellten Mängel alle zwei Jahre durch entsprechend anerkannte private Sachverständige in der Wasserwirtschaft (Art. 65) prüfen und bescheinigen zu lassen. ²Nach einer Bauabnahme ist die erstmalige Bescheinigung nach drei Jahren vorzulegen. ³Die privaten Sachverständigen legen die Bescheinigung bei Kleinkläranlagen, aus denen unmittelbar in ein Gewässer eingeleitet wird, unverzüglich der Kreisverwaltungsbehörde und bei Kleinkläranlagen, aus denen in eine Abwasseranlage Dritter eingeleitet wird, zusätzlich auch der diese Abwasseranlage betreibenden Person vor. ⁴Wurde eine Bescheinigung mit der Gesamtbewertung „ohne Mängel“ ausgestellt, verlängert sich die Frist nach Satz 1 für die folgende Prüfung auf sechs Jahre. ⁵Bei einem Betreiberwechsel verkürzt sich eine nach Satz 4 verlängerte Prüffrist auf zwei Jahre ab dem Zeitpunkt des Wechsels, sofern die verbleibende Frist zu diesem Zeitpunkt mehr als zwei Jahre beträgt. ⁶Ein Betreiberwechsel ist gegenüber der zuständigen Behörde innerhalb von drei Monaten in Textform anzuzeigen.
 
 (2) ¹Die Betreiber haben die bei Prüfungen festgestellten Mängel unverzüglich zu beseitigen oder beseitigen zu lassen. ²Bei erheblichen Mängeln ist innerhalb von zwei Monaten nach Ausstellung der Bescheinigung eine Nachprüfung durchzuführen; Abs. 1 Sätze 1 und 2 gelten entsprechend.
 
 (3) Hinsichtlich Kleinkläranlagen, aus denen in eine öffentliche Abwasseranlage eingeleitet wird, kann der Träger der öffentlichen Abwasseranlage durch Satzung bestimmen, dass die Prüfung und Bescheinigung nach Abs. 1 und 2 durch geeignete Bedienstete des Trägers der öffentlichen Abwasseranlage vorgenommen wird.
-
-(4) Für bei Inkrafttreten dieses Gesetzes bereits bestehende Kleinkläranlagen beginnt die Frist nach Abs. 1 Satz 1 mit dem Tag der Vorlage einer Bescheinigung nach Anhang 2 Vierter Teil der Eigenüberwachungsverordnung in der bis zum Ablauf des 28. Februar 2010 geltenden Fassung bei der Kreisverwaltungsbehörde, im Übrigen mit dem Inkrafttreten dieses Gesetzes.
 
 <!-- norm id="art60a" -->
 ### Art. 60a Abwassersammelgruben (zu § 60 Abs. 7 WHG)
@@ -803,7 +801,7 @@ hinwirken. ²Wasserspeicher sind so zu bewirtschaften, dass Hochwasser- und Dür
 
 (3) ¹Das Staatsministerium ist unter Mitwirkung der nachgeordneten Fachbehörden für die Aufstellung, Überprüfung und Aktualisierung der Bewirtschaftungspläne und Maßnahmenprogramme sowie der Hochwasserrisikomanagementpläne in den Teilbereichen der Flussgebietseinheiten, die sich im Freistaat Bayern befinden, und für die Koordinierung und Steuerung der Maßnahmen und Verfahren zur Erreichung der Bewirtschaftungsziele zuständig. ²Soweit dabei die Bewirtschaftung und Nutzung land- und forstwirtschaftlich oder fischereilich genutzter Flächen betroffen ist, sind die jeweils zuständigen Fachbehörden zu beteiligen. ³Bewilligungsbehörden für den Geldausgleich nach Art. 21 Abs. 3 sind die Ämter für Ernährung, Landwirtschaft und Forsten.
 
-(4) ¹Entscheidungen nach Art. 94 Abs. 1 Nr. 4 Buchst. b in Verbindung mit § 163 AO bedürfen
+(4) Entscheidungen nach Art. 94 Abs. 1 Nr. 4 Buchst. b in Verbindung mit § 163 AO bedürfen
 
 - 1\. bei Beträgen von über 10 000 € bis 50 000 € des Einvernehmens der Regierung,
 - 2\. bei Beträgen von über 50 000 € bis 200 000 € des Einvernehmens des Staatsministeriums und
@@ -896,8 +894,8 @@ geregelt werden.
 
 - 1\. zur digitalen Einreichung von Anträgen, Anzeigen oder Erklärungen sowie zur Vornahme sonstiger Verfahrenshandlungen im jeweiligen wasserrechtlichen Verfahren,
 - 2\. zur Authentifizierung von
-  - a) Beteiligen, Bevollmächtigen, Beiständen, Empfangsbevollmächtigen sowie weiteren Personen, die in wasserrechtlichen Verfahren eine Funktion wahrnehmen,
-  - b) Behörden, Trägern öffentlicher Belange, Sachverständigen, Gebietskörperschaften und Körperschafen des öffentlichen Rechts,
+  - a) Beteiligten, Bevollmächtigten, Beiständen, Empfangsbevollmächtigten sowie weiteren Personen, die in wasserrechtlichen Verfahren eine Funktion wahrnehmen,
+  - b) Behörden, Trägern öffentlicher Belange, Sachverständigen, Gebietskörperschaften und Körperschaften des öffentlichen Rechts,
   - c) Verbänden, Vereinigungen und Organisationen und
   - d) Betroffenen, Einwendern und der Öffentlichkeit,
   jeweils entsprechend ihres jeweiligen Mitwirkungs- oder Beteiligungsrechts,
@@ -1008,9 +1006,7 @@ enthält. ²Im Gutachten ist durch den privaten Sachverständigen zu bescheinige
 (2) Wird der Gebührenbescheid gleichzeitig mit dem Erlaubnis- oder Bewilligungsbescheid erlassen, so soll er mit diesem verbunden werden.
 
 <!-- norm id="art77" -->
-#### Art. 77 Gebührenerhebung
-
-¹Die Nutzungsgebühr wird von der Dienststelle des Landesamts für Finanzen, in deren Zuständigkeitsbereich die Gewässerbenutzung stattfindet, erhoben. ²Die für die Gebührenerhebung zuständige Behörde entscheidet auch in den Fällen des Art. 95 Abs. 1. ³Die Zuständigkeiten der Finanzämter und der Behörden, die den Gebührenbescheid erlassen haben, zur Anordnung und Durchführung der Vollstreckung der Nutzungsgebühren nach dem Bayerischen Verwaltungszustellungs- und Vollstreckungsgesetz bleiben unberührt.
+#### Art. 77 (aufgehoben)
 
 <!-- gliederung id="teil7-abschnitt2" ebene="2" -->
 ### Abschnitt 2 Wasserentnahmeentgelt
@@ -1195,7 +1191,7 @@ Die Vorbelastung ist für die Zeit nach der Antragstellung (§ 4 Abs. 3 Satz 1 A
 - 4\. für den Bau von Modellanlagen zur Behandlung von Abwasser oder
 - 5\. für Abwasseranlagen, an die erheblich über dem Durchschnitt liegende Anforderungen gestellt werden.
 
-²Für Aufwendungen, die nach § 10 Abs. 3 und 4 AbwAG oder nach Art. 90 mit geschuldeter Abgabe verrechnet werden, dürfen keine staatlichen Zuwendungen gewährt werden. ³Werden Aufwendungen für Anlagen, die das Abwasser vorhandener Einleitungen einer Abwasserbehandlungsanlage zuführen (Zuführungsanlagen), ganz oder teilweise nach § 10 Abs. 4 AbwAG mit geschuldeter Abwasserabgabe verrechnet, dürfen für diese Zuführungsanlagen insgesamt keine staatlichen Zuwendungen zugesagt oder bewilligt werden, wenn die Verrechnung nach dem 1. Januar 2007 erklärt wird. ³Erteilte Zuwendungs- und Bewilligungsbescheide sind zu widerrufen.
+²Für Aufwendungen, die nach § 10 Abs. 3 und 4 AbwAG oder nach Art. 90 mit geschuldeter Abgabe verrechnet werden, dürfen keine staatlichen Zuwendungen gewährt werden. ³Werden Aufwendungen für Anlagen, die das Abwasser vorhandener Einleitungen einer Abwasserbehandlungsanlage zuführen (Zuführungsanlagen), ganz oder teilweise nach § 10 Abs. 4 AbwAG mit geschuldeter Abwasserabgabe verrechnet, dürfen für diese Zuführungsanlagen insgesamt keine staatlichen Zuwendungen zugesagt oder bewilligt werden, wenn die Verrechnung nach dem 1. Januar 2007 erklärt wird. ⁴Erteilte Zuwendungs- und Bewilligungsbescheide sind zu widerrufen.
 
 (2) ¹Aus dem Aufkommen der Abwasserabgabe wird der mit dem Vollzug des Abwasserabgabengesetzes und dieses Abschnittes entstehende Verwaltungsaufwand gedeckt. ²Das Nähere bestimmt der Haushaltsplan.
 

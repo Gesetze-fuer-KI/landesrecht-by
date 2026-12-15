@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayBetrlnichtbEisb
 titel: Verordnung über die Betriebsleiter nichtbundeseigener Eisenbahnen in Bayern
-stand: Fassung gültig ab 01.01.1999
-gilt_ab: '1999-01-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBetrlnichtbEisb
 ---
 
 # Verordnung über die Betriebsleiter nichtbundeseigener Eisenbahnen in Bayern (BayBetrlnichtbEisb)
 
-Stand: Fassung gültig ab 01.01.1999
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBetrlnichtbEisb>
 
@@ -39,12 +39,14 @@ Die Verordnung gilt für mit der Betriebsleitung betraute Personen (Betriebsleit
 
 (4) Liegen die Voraussetzungen des Absatzes 3 Nr. 1 und/oder Nr. 2 nicht vor, ist die Fachkunde in einem Fachgespräch bei der Aufsichtsbehörde oder beim Landesbevollmächtigten für Bahnaufsicht nachzuweisen.
 
-(5) Der Eisenbahnunternehmer hat auf eigene Kosten dem Antrag auf Bestätigung folgende Unterlagen über den bestellten Betriebsleiter beizufügen:
+(5) ¹Der Eisenbahnunternehmer hat auf eigene Kosten dem Antrag auf Bestätigung folgende Unterlagen über den bestellten Betriebsleiter beizufügen:
 
 - 1\. einen Lebenslauf mit Lichtbild, das nicht älter als ein Jahr ist;
 - 2\. ein aktuelles Führungszeugnis aus dem Bundeszentralregister;
-- 3\. beglaubigte Ablichtungen der Zeugnisse über abgelegte Prüfungen;
+- 3\. Abschriften der Zeugnisse über abgelegte Prüfungen;
 - 4\. den Nachweis über die Ingenieurtätigkeit nach Absatz 3 Nr. 2.
+
+²Bei berechtigten Zweifeln kann die Vorlage der Nachweise nach Satz 1 Nr. 3 in beglaubigter Abschrift verlangt werden.
 
 (6) Die Aufsichtsbehörde kann bei Vorliegen einfacher Betriebsverhältnisse oder wenn der Betrieb von einem anderen Eisenbahnverkehrsunternehmen geführt wird, Ausnahmen von den Vorschriften über die Bestellung von Betriebsleitern zulassen, wenn hierdurch Beeinträchtigungen der Betriebssicherheit nicht zu erwarten sind.
 

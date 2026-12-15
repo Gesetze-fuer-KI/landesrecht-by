@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BaySenG
 titel: Bayerisches Seniorenmitwirkungsgesetz
-stand: Fassung gültig ab 01.04.2024
-gilt_ab: '2024-04-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BaySenG_2023
 ---
 
 # Bayerisches Seniorenmitwirkungsgesetz (BaySenG)
 
-Stand: Fassung gültig ab 01.04.2024
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BaySenG_2023>
 
@@ -92,16 +92,9 @@ Das Nähere, insbesondere zur Wahl der Delegierten und der Mitglieder des Vorsta
 ## Art. 8a (außer Kraft)
 
 <!-- norm id="art9" -->
-## Art. 9 Berichtspflicht
+## Art. 9 Inkrafttreten
 
-Das Staatsministerium berichtet dem Landtag drei Jahre nach Inkrafttreten dieses Gesetzes über seine Umsetzung.
-
-<!-- norm id="art10" -->
-## Art. 10 Inkrafttreten, Außerkrafttreten
-
-(1) Dieses Gesetz tritt am 1. April 2023 in Kraft.
-
-(2) Art. 8a tritt mit Ablauf des 31. März 2024 außer Kraft.
+Dieses Gesetz tritt am 1. April 2023 in Kraft.
 
 <!-- norm id="schlussformel" -->
 ## Schlussformel

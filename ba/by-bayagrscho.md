@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayAgrSchO
 titel: Bayerische Agrarschulordnung
-stand: Fassung gültig ab 01.09.2026
-gilt_ab: '2026-09-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayAgrSchO
 ---
 
 # Bayerische Agrarschulordnung (BayAgrSchO)
 
-Stand: Fassung gültig ab 01.09.2026
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayAgrSchO>
 
@@ -101,7 +101,7 @@ Diese Schulordnung gilt für die staatlichen Landwirtschaftsschulen, die staatli
 <!-- norm id="par6" -->
 #### § 6 Anmeldung, Aufnahme in die Schule
 
-(1) ¹Aufnahmeanträge sind mit den jeweils erforderlichen Unterlagen und Nachweisen bis zu dem von der Schule bekannt gegebenen Termin bei der Schule zu stellen. ²Für die Anmeldung sind Aufnahmeanträge nach dem Muster des Staatsministeriums zu verwenden. ³Mit der Anmeldung sind die Nachweise über die berufliche und gegebenenfalls schulische Vorbildung im Original oder in beglaubigter Abschrift vorzulegen.
+(1) ¹Aufnahmeanträge sind mit den jeweils erforderlichen Unterlagen und Nachweisen bis zu dem von der Schule bekannt gegebenen Termin bei der Schule zu stellen. ²Für die Anmeldung sind Aufnahmeanträge nach dem Muster des Staatsministeriums zu verwenden. ³Mit der Anmeldung sind die Nachweise über die berufliche und gegebenenfalls schulische Vorbildung vorzulegen. ⁴Bei berechtigten Zweifeln kann die Vorlage des Nachweises nach Satz 3 im Original oder in beglaubigter Abschrift verlangt werden.
 
 (2) ¹Über die Aufnahme entscheidet die Schulleitung durch schriftlichen Bescheid; ablehnende Entscheidungen sind zu begründen und mit einer Rechtsbehelfsbelehrung zu versehen. ²Liegt eine rechtskräftige Verurteilung wegen einer Straftat im Sinne von Art. 44 Abs. 2 Satz 2 BayEUG vor, kann die Aufnahme versagt werden. ³In begründeten Fällen kann die Schulleitung im Rahmen verfügbarer Studienplätze von einzelnen Aufnahmevoraussetzungen befreien (Sonderzulassung). ⁴Abweichend von Satz 3 entscheidet bei den staatlichen Landwirtschaftsschulen (Landwirtschaftsschulen) und den staatlichen Fachschulen für Agrarwirtschaft, Fachrichtung ökologischer Landbau die Schulaufsichtsbehörde über die Sonderzulassung. ⁵Bei der Sonderzulassung zu den Fachschulen für Agrarwirtschaft ist die Befreiung vom Nachweis der erfolgreichen Abschlussprüfung ausgeschlossen.
 

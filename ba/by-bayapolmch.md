@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: APOLmCh
 titel: Verordnung über die Ausbildung und Prüfung der Staatlich geprüften Lebensmittelchemikerinnen und Lebensmittelchemiker
-stand: Fassung gültig ab 01.07.2021
-gilt_ab: '2021-07-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayAPOLmCh
 ---
 
 # Verordnung über die Ausbildung und Prüfung der Staatlich geprüften Lebensmittelchemikerinnen und Lebensmittelchemiker (APOLmCh)
 
-Stand: Fassung gültig ab 01.07.2021
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayAPOLmCh>
 
@@ -96,9 +96,9 @@ Auf Grund des Art. 34 Abs. 1 Nrn. 9 und 10 des Gesetzes über den öffentlichen 
 (2) ¹Die Bewerbung muss folgende Angaben und Unterlagen enthalten:
 
 - 1\. Lebenslauf unter Angabe der postalischen Adresse sowie der Telefonnummer der Bewerberin oder des Bewerbers,
-- 2\. Zeugnis über den erfolgreichen Abschluss des Zweiten Prüfungsabschnitts gemäß § 1 Abs. 2 Nr. 2 in amtlich beglaubigter Kopie oder eine nach § 22 Abs. 2 und 3 erteilte Befreiung vom Zweiten Prüfungsabschnitt.
+- 2\. Zeugnis über den erfolgreichen Abschluss des Zweiten Prüfungsabschnitts gemäß § 1 Abs. 2 Nr. 2 in Abschrift oder eine nach § 22 Abs. 2 und 3 erteilte Befreiung vom Zweiten Prüfungsabschnitt.
 
-²Ferner können beigefügt werden:
+²Bei berechtigten Zweifeln kann die Vorlage des Zeugnisses nach Satz 1 Nr. 2 im Original oder in beglaubigter Abschrift verlangt werden ³Ferner können beigefügt werden:
 
 - 1\. Angabe des Ortswunsches für die Projektarbeit, gegebenenfalls mit Nachweisen für soziale Gründe, und zwei Ortswünsche für die Hospitation nach § 3 Abs. 3 Satz 1 Nr. 3,
 - 2\. Antrag auf Anrechnung gemäß § 3 Abs. 5 mit Nachweisen.
@@ -106,14 +106,14 @@ Auf Grund des Art. 34 Abs. 1 Nrn. 9 und 10 des Gesetzes über den öffentlichen 
 (3) Erfolgt eine Bewerbung über das auf der Internetseite des LGL bereit gestellte Online-Portal, gilt:
 
 - 1\. Anzugeben ist ferner die E-Mail-Adresse der Bewerberin oder des Bewerbers,
-- 2\. das Zeugnis nach Abs. 2 Satz 1 Nr. 2 als amtlich beglaubigte Kopie und die nach Abs. 2 Satz 2 Nr. 2 erforderlichen Unterlagen sind erst im Falle einer Zusage zusammen mit den nach § 5 Abs. 4 Satz 2 zu übermittelnden Einstellungsunterlagen zu übermitteln.
+- 2\. die nach Abs. 2 Satz 2 Nr. 2 erforderlichen Unterlagen sind erst im Falle einer Zusage zusammen mit den nach § 5 Abs. 4 Satz 2 zu übermittelnden Einstellungsunterlagen zu übermitteln.
 
 <!-- norm id="par5" -->
 ### § 5 Auswahlverfahren
 
 (1) Übersteigt die Zahl der Bewerberinnen und Bewerber für die berufspraktische Ausbildung in der amtlichen Überwachung die gemäß Art. 28 Abs. 1 des Gesundheitsdienst- und Verbraucherschutzgesetzes festgelegten Kapazitäten der Ausbildungseinrichtungen, so werden die Plätze in einem Auswahlverfahren vergeben.
 
-(2) ¹Die Vergabe der Ausbildungsplätze richtet sich nach der Durchschnittsnote der Prüfungen des Zweiten Prüfungsabschnitts. ²Hierfür wird nach dem Bewerbungsstichtag anhand der Durchschnittsnoten eine Rangliste aller Bewerberinnen und Bewerber erstellt. ³Bei Notengleichheit entscheidet das Los über den Rangplatz. ⁴Nach § 4 Abs. 2 Satz 2 Nr. 1 mitgeteilte Ortswünsche werden soweit als möglich berücksichtigt, insbesondere, wenn soziale Gründe für den Ortswunsch nachgewiesen sind.
+(2) ¹Die Vergabe der Ausbildungsplätze richtet sich nach der Durchschnittsnote der Prüfungen des Zweiten Prüfungsabschnitts. ²Hierfür wird nach dem Bewerbungsstichtag anhand der Durchschnittsnoten eine Rangliste aller Bewerberinnen und Bewerber erstellt. ³Bei Notengleichheit entscheidet das Los über den Rangplatz. ⁴Nach § 4 Abs. 2 Satz 3 Nr. 1 mitgeteilte Ortswünsche werden soweit als möglich berücksichtigt, insbesondere, wenn soziale Gründe für den Ortswunsch nachgewiesen sind.
 
 (3) ¹Abweichend von Abs. 2 kann eine Berücksichtigung auf Antrag unabhängig vom Ranglistenplatz erfolgen, wenn die Nichtaufnahme eine besondere, unzumutbare Härte für die Bewerberin oder den Bewerber darstellt. ²Eine besondere, unzumutbare Härte im Sinne von Satz 1 kann insbesondere vorliegen bei Bewerberinnen oder Bewerbern, die im Sinne des Neunten Sozialgesetzbuches schwerbehindert oder schwerbehinderten Menschen gleichgestellt sind. ³Die antragsbegründenden Tatsachen sind spätestens zwei Monate vor dem Bewerbungsstichtag des laufenden Bewerbungsverfahrens nachzuweisen, es sei denn, sie treten erst zu einem späteren Zeitpunkt, spätestens jedoch zum Bewerbungsstichtag, ein. ⁴Die Entscheidung über den Antrag trifft der oder die Vorsitzende des Prüfungsausschusses für den Dritten Prüfungsabschnitt. ⁵Werden Bewerberinnen und Bewerber auf Grund einer Entscheidung nach diesem Absatz aufgenommen, verringert sich die Anzahl der Ausbildungsplätze, die nach Abs. 2 vergeben werden, für diesen Einstellungstermin entsprechend.
 

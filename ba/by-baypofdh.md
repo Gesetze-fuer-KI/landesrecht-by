@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: POFDH
 titel: Prüfungsordnung für die Fachschulen für Dorfhelferinnen und Dorfhelfer
-stand: Fassung gültig ab 01.08.2014
-gilt_ab: '2014-08-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayPOFDH
 ---
 
 # Prüfungsordnung für die Fachschulen für Dorfhelferinnen und Dorfhelfer (POFDH)
 
-Stand: Fassung gültig ab 01.08.2014
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayPOFDH>
 
@@ -163,11 +163,13 @@ Auf Grund von Art. 54 Abs. 2 und 3, Art. 89 Abs. 2 Nr. 12, Art. 93 Abs. 1 Satz 1
 - 2\. die Meisterprüfung in der Hauswirtschaft mit Bezug zur Landwirtschaft bestanden oder die staatliche Technikerschule für Agrarwirtschaft, Fachrichtung Hauswirtschaft und Ernährung bzw. Fachrichtung Ernährungs- und Versorgungsmanagement, oder die staatliche Fachakademie für Landwirtschaft, Fachrichtung Hauswirtschaft und Ernährung bzw. Fachrichtung Ernährungs- und Versorgungsmanagement, erfolgreich besucht hat oder
 - 3\. die Meisterprüfung in der Hauswirtschaft ohne Bezug zur Landwirtschaft bestanden hat oder wer die Abschlussprüfung nach der Fachakademieordnung Ernährungs- und Versorgungsmanagement bestanden hat und mindestens zwei Monate Praxis in einem landwirtschaftlichen Betriebshaushalt nachweist.
 
-(2) Dem Antrag auf Zulassung zur Prüfung sind beizufügen:
+(2) ¹Dem Antrag auf Zulassung zur Prüfung sind beizufügen:
 
 - 1\. ein Lebenslauf, der die Daten der Vorbildung und beruflichen Tätigkeiten lückenlos enthält,
 - 2\. die Nachweise über die nach Abs. 1 absolvierten Praktika und Lehrgänge,
-- 3\. beglaubigte Ablichtungen der Zeugnisse nach § 3 Abs. 1 Nr. 2.
+- 3\. Abschriften der Zeugnisse nach § 3 Abs. 1 Nr. 2.
+
+²Bei berechtigten Zweifeln kann die Vorlage der Nachweise nach Satz 1 Nr. 3 in beglaubigter Abschrift verlangt werden.
 
 (3) Die Fächer Haus- und Nutzgarten, Religion und Lebensfragen sind zu besuchen, werden jedoch in der Prüfung nicht abgeprüft.
 

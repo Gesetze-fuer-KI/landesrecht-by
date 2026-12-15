@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BezO
 titel: Bezirksordnung für den Freistaat Bayern
 kurztitel: Bezirksordnung
-stand: Fassung gültig ab 01.10.2026
-gilt_ab: '2026-10-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBezO
 ---
 
 # Bezirksordnung für den Freistaat Bayern (BezO)
 
-Stand: Fassung gültig ab 01.10.2026
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBezO>
 
@@ -208,7 +208,7 @@ zu erwarten sind.
 
 (1) ¹Satzungen treten eine Woche nach ihrer Bekanntmachung in Kraft. ²In der Satzung kann ein anderer Zeitpunkt bestimmt werden, in bewehrten Satzungen und anderen Satzungen, die nicht mit rückwirkender Kraft erlassen werden dürfen, jedoch frühestens der auf die Bekanntmachung folgende Tag.
 
-(2) Satzungen sind auszufertigen und im Amtsblatt des Bezirks oder der Regierung, sonst im Staatsanzeiger bekanntzumachen.
+(2) ¹Satzungen sind auszufertigen und im Amtsblatt des Bezirks oder der Regierung bekanntzumachen. ²Art. 51 Abs. 4 des Landesstraf- und Verordnungsgesetzes (LStVG) gilt entsprechend.
 
 <!-- norm id="art20" -->
 #### Art. 20 Verwaltungsverfügungen; Zwangsmaßnahmen

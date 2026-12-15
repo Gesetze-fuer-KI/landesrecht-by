@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BaySozBAG
 titel: Bayerisches Sozialberufe-Anerkennungsgesetz
-stand: Fassung gültig ab 01.12.2025
-gilt_ab: '2025-12-01'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BaySozKiPaedG
 ---
 
 # Bayerisches Sozialberufe-Anerkennungsgesetz (BaySozBAG)
 
-Stand: Fassung gültig ab 01.12.2025
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BaySozKiPaedG>
 
@@ -102,7 +102,7 @@ Nichtamtliche Fassung des Landesportals.
 <!-- norm id="art4" -->
 ## Art. 4 Ausländische Abschlüsse
 
-(1) Die Voraussetzung nach Art. 1 Abs. 1 Satz 1 Nr. 1 wird auf Antrag durch Bescheid ersetzt, wenn die Antragstellerin oder der Antragsteller
+(1) ¹Die Voraussetzung nach Art. 1 Abs. 1 Satz 1 Nr. 1 wird auf Antrag durch Bescheid ersetzt, wenn die Antragstellerin oder der Antragsteller
 
 - 1\. über einen ausländischen Studienabschluss verfügt, der nach Feststellung gemäß den Vorschriften des Bayerischen Berufsqualifikationsfeststellungsgesetzes (BayBQFG) einem Studiengang nach Art. 1 Abs. 2 gleichwertig ist,
 - 2\. eine beglaubigte Übersetzung des gesamten Zeugnisses vorlegt, aus der die absolvierte Fächerkombination und der Umfang des Fachpraktikums in Tagen hervorgehen,
@@ -111,7 +111,9 @@ Nichtamtliche Fassung des Landesportals.
   - b) Kenntnisse der bedeutsamen deutschen Rechtsgebiete und Kenntnisse für die Verwaltung
   verfügt.
 
-(2) Die Voraussetzung nach Art. 2 Abs. 1 Satz 1 Nr. 1 wird auf Antrag durch Bescheid ersetzt, wenn die Antragstellerin oder der Antragsteller
+²Die Vorlage einer beglaubigten Zeugnisübersetzung ist nicht erforderlich, wenn das Zeugnis in englischer Sprache verfasst ist.
+
+(2) ¹Die Voraussetzung nach Art. 2 Abs. 1 Satz 1 Nr. 1 wird auf Antrag durch Bescheid ersetzt, wenn die Antragstellerin oder der Antragsteller
 
 - 1\. über einen ausländischen Studienabschluss verfügt, der nach Feststellung gemäß den Vorschriften des Bayerischen Berufsqualifikationsfeststellungsgesetzes einem Studiengang nach Art. 2 Abs. 2 gleichwertig ist,
 - 2\. eine beglaubigte Übersetzung des gesamten Zeugnisses vorlegt, aus der die absolvierte Fächerkombination hervorgeht,
@@ -121,7 +123,9 @@ Nichtamtliche Fassung des Landesportals.
   - c) Kenntnisse der Rahmenbedingungen der Einrichtungen zur Kinderbetreuung in Bayern
   verfügt.
 
-(3) Die Voraussetzung nach Art. 3 Abs. 1 Satz 1 Nr. 1 wird auf Antrag durch Bescheid ersetzt, wenn die Antragstellerin oder der Antragsteller
+²Die Vorlage einer beglaubigten Zeugnisübersetzung ist nicht erforderlich, wenn das Zeugnis in englischer Sprache verfasst ist.
+
+(3) ¹Die Voraussetzung nach Art. 3 Abs. 1 Satz 1 Nr. 1 wird auf Antrag durch Bescheid ersetzt, wenn die Antragstellerin oder der Antragsteller
 
 - 1\. über einen ausländischen Studienabschluss verfügt, der nach Feststellung gemäß den Vorschriften des Bayerischen Berufsqualifikationsfeststellungsgesetzes einem Studiengang nach Art. 3 Abs. 2 gleichwertig ist,
 - 2\. eine beglaubigte Übersetzung des gesamten Zeugnisses vorlegt, aus der die absolvierte Fächerkombination und der Umfang des Fachpraktikums in Tagen hervorgehen,
@@ -129,6 +133,8 @@ Nichtamtliche Fassung des Landesportals.
   - a) die zur Berufsausübung erforderlichen Kenntnisse der deutschen Sprache sowie
   - b) Kenntnisse der bedeutsamen deutschen Rechtsgebiete und Kenntnisse der Verwaltung
   verfügt.
+
+²Die Vorlage einer beglaubigten Zeugnisübersetzung ist nicht erforderlich, wenn das Zeugnis in englischer Sprache verfasst ist.
 
 (4) Eine partielle Zulassung zu den in diesem Gesetz geregelten Berufen erfolgt nach Maßgabe des Art. 13c BayBQFG.
 

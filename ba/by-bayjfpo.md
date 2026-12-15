@@ -3,14 +3,14 @@ land: BY
 abkuerzung: JFPO
 titel: Verordnung über die Jäger- und Falknerprüfung
 kurztitel: Jäger- und Falknerprüfungsordnung
-stand: Fassung gültig ab 05.08.2024
-gilt_ab: '2024-08-05'
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayJFPO
 ---
 
 # Verordnung über die Jäger- und Falknerprüfung (JFPO)
 
-Stand: Fassung gültig ab 05.08.2024
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayJFPO>
 
@@ -102,10 +102,10 @@ sowie
     - – der Nachweis über die Teilnahme an einer jagdlichen Ausbildung nach § 7 Abs. 1 und 2 Satz 1, der sich auf die Vermittlung von Kenntnissen in den Sachgebieten des § 10 Nrn. 2 bis 6 beschränkt oder – bei Prüfungsvorbereitungen außerhalb Bayerns – über eine vergleichbare Ausbildung, wobei die Entscheidung über die Vergleichbarkeit der Prüfungsbehörde obliegt,
     - – die Abgabe der Erklärung, an der eingeschränkten Jägerprüfung teilnehmen zu wollen,
   - c) bei der Falknerprüfung
-    - – das Zeugnis oder eine amtlich beglaubigte Ablichtung über die bestandene Jägerprüfung oder die bestandene eingeschränkte Jägerprüfung,
+    - – der Nachweis über die bestandene Jägerprüfung oder die bestandene eingeschränkte Jägerprüfung,
     - – der Nachweis über die Teilnahme an einer falknereilichen Ausbildung nach § 18 Abs. 1 oder – bei Prüfungsvorbereitungen außerhalb Bayerns – an einer vergleichbaren Ausbildung, wobei die Entscheidung über die Vergleichbarkeit der Prüfungsbehörde obliegt.
 
-³Bei der Anmeldung zur Jägerprüfung nennen die Bewerber bis zu zwei Prüfungsstandorte, an denen die Ablegung der Prüfung erfolgen soll.
+³Bei berechtigten Zweifeln kann die Vorlage der Nachweise nach Satz 2 Nr. 4 Buchst. c im Original oder in beglaubigter Abschrift verlangt werden. ⁴Bei der Anmeldung zur Jägerprüfung nennen die Bewerber bis zu zwei Prüfungsstandorte, an denen die Ablegung der Prüfung erfolgen soll.
 
 (2) ¹Die Prüfungsbehörde entscheidet über die Zulassung zur Prüfung und berücksichtigt bei der Zuweisung an einen Prüfungsstandort nach Möglichkeit die von den Bewerbern genannten Orte. ²Bewerber für die Jägerprüfung, welche die jagdliche Ausbildung noch nicht abgeschlossen haben, können unter der Bedingung zugelassen werden, dass sie den Nachweis über die jagdliche Ausbildung nach § 7 Abs. 1 und 2 spätestens zu Beginn des schriftlichen Prüfungsteils und den Nachweis über die Anforderungen in der Schießausbildung nach § 7 Abs. 3 spätestens zu Beginn des praktischen Prüfungsteils vorzulegen haben. ³Bewerber für die Jägerprüfung, bei denen die Zulassungsvoraussetzungen nicht oder nicht vollständig vorliegen, sind zurückzuweisen.
 
@@ -245,7 +245,7 @@ Die Prüfung umfasst im schriftlichen und mündlichen Teil folgende Sachgebiete:
 <!-- norm id="par15" -->
 ### § 15 Wiederholung von Prüfungsteilen
 
-¹Innerhalb von zwei Jahren nach Bestehen des schriftlichen Teils können der mündliche und der praktische Teil der Prüfung jeweils zweimal wiederholt werden. ²Die Wiederholungsmöglichkeit besteht im Rahmen der landeseinheitlich festgesetzten Prüfungstermine. ³Die Prüfungsteile nach § 11 Abs. 1 Satz 1 müssen jeweils im gesamten Umfang wiederholt werden. ⁴§ 11 Abs. 1 Satz 2 gilt entsprechend. ⁵Für die Anmeldung gilt § 6 Abs. 1 Satz 1 und 3 und Abs. 2 entsprechend. ⁶Der Anmeldung ist der Nachweis über die Einzahlung der Wiederholungsgebühr (§ 3 Abs. 1 Satz 2 bis 4) beizufügen.
+¹Innerhalb von zwei Jahren nach Bestehen des schriftlichen Teils können der mündliche und der praktische Teil der Prüfung jeweils zweimal wiederholt werden. ²Die Wiederholungsmöglichkeit besteht im Rahmen der landeseinheitlich festgesetzten Prüfungstermine. ³Die Prüfungsteile nach § 11 Abs. 1 Satz 1 müssen jeweils im gesamten Umfang wiederholt werden. ⁴§ 11 Abs. 1 Satz 2 gilt entsprechend. ⁵Für die Anmeldung gilt § 6 Abs. 1 Satz 1 und 4 und Abs. 2 entsprechend. ⁶Der Anmeldung ist der Nachweis über die Einzahlung der Wiederholungsgebühr (§ 3 Abs. 1 Satz 2 bis 4) beizufügen.
 
 <!-- norm id="par16" -->
 ### § 16 Gleichgestellte Prüfungen

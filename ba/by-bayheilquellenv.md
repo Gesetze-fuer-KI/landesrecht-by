@@ -1,15 +1,16 @@
 ---
 land: BY
-abkuerzung: Heilquellen-V
+abkuerzung: HeilqV
 titel: Verordnung über das Verfahren für die staatliche Anerkennung von Heilquellen
-stand: Fassung gültig ab 01.12.2010
-gilt_ab: '2010-12-01'
+kurztitel: Heilquellen-Verordnung
+stand: Fassung gültig ab 15.12.2026
+gilt_ab: '2026-12-15'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayHeilquellenV
 ---
 
-# Verordnung über das Verfahren für die staatliche Anerkennung von Heilquellen (Heilquellen-V)
+# Verordnung über das Verfahren für die staatliche Anerkennung von Heilquellen (HeilqV)
 
-Stand: Fassung gültig ab 01.12.2010
+Stand: Fassung gültig ab 15.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayHeilquellenV>
 
@@ -27,7 +28,7 @@ Auf Grund des Art. 39 Absatz 3 des Bayerischen Wassergesetzes (BayWG)¹⁾ erlä
 <!-- norm id="par1" -->
 ## § 1 Vorzulegende Unterlagen
 
-Beantragt der Unternehmer einer Heilquelle die staatliche Anerkennung nach § 53 Abs. 2 Satz 1 des Wasserhaushaltsgesetzes (WHG), so hat er bei der Kreisverwaltungsbehörde zusammen mit dem Antrag folgende Unterlagen in fünffacher Fertigung einzureichen:
+Beantragt der Unternehmer einer Heilquelle die staatliche Anerkennung nach § 53 Abs. 2 Satz 1 des Wasserhaushaltsgesetzes (WHG), so hat er bei der Kreisverwaltungsbehörde zusammen mit dem Antrag folgende Unterlagen digital einzureichen:
 
 - 1\. Eine Beschreibung der Quelle, die Angaben darüber enthalten muß
   - a) welchen Heilzwecken sie dienen soll;
@@ -41,11 +42,12 @@ Beantragt der Unternehmer einer Heilquelle die staatliche Anerkennung nach § 53
 <!-- norm id="par2" -->
 ## § 2 Vorbehandlung des Antrags
 
-(1) ¹Die Kreisverwaltungsbehörde leitet je eine Fertigung des Antrags mit dessen Unterlagen
+(1) ¹Die Kreisverwaltungsbehörde leitet den Antrag mit dessen Unterlagen digital
 
-- a) dem Institut für Gesundheits- und Rehabilitations-Wissenschaften der Ludwig-Maximilians-Universität München und dem Institut für Wasserchemie und Chemische Balneologie der Technischen Universität München,
-- b) dem Wasserwirtschaftsamt,
-- c) wenn es sich um eine Quelle mit einem Kochsalzgehalt von mehr als 15 g/kg handelt, auch dem Bergamt,
+- a) einer wissenschaftlichen Einrichtung mit wasserchemischer und chemisch balneologischer Expertise,
+- b) einer wissenschaftlichen Einrichtung mit medizinisch-balneologischer Expertise,
+- c) dem Wasserwirtschaftsamt,
+- d) wenn es sich um eine Quelle mit einem Kochsalzgehalt von mehr als 15 g/kg handelt, auch dem Bergamt,
 
 als amtlichen Sachverständigen zur Stellungnahme zu. ²Die amtlichen Sachverständigen haben insbesondere die Auflagen vorzuschlagen, die zur Sicherung des Bestands und der Beschaffenheit der Heilquelle erforderlich sind (§ 53 Abs. 3 WHG). ³Im Fall des Art. 64 Abs. 1 BayWG ist das Bergamt zu beteiligen. ⁴Zum Antrag sind außerdem die Gemeinden zu hören, in deren Gebiet die Heilquelle erschlossen oder abgeleitet wird.
 
@@ -56,12 +58,12 @@ als amtlichen Sachverständigen zur Stellungnahme zu. ²Die amtlichen Sachverst�
 <!-- norm id="par3" -->
 ## § 3 Entscheidung über den Anerkennungsantrag
 
-¹Über den Anerkennungsantrag entscheidet die zuständige Behörde im Sinn von Art. 33 Satz 1 BayWG. ²Der Anerkennungsbescheid braucht nur dann begründet zu werden, wenn er beschwerende Auflagen enthält. ³Der Entscheidungssatz des Anerkennungsbescheids ist im Staatsanzeiger bekanntzumachen.
+¹Über den Anerkennungsantrag entscheidet die zuständige Behörde im Sinn von Art. 33 Satz 1 BayWG. ²Der Anerkennungsbescheid braucht nur dann begründet zu werden, wenn er beschwerende Auflagen enthält. ³Der Entscheidungssatz des Anerkennungsbescheids ist im Bayerischen Ministerialblatt bekanntzumachen.
 
 <!-- norm id="par4" -->
 ## § 4 Widerruf der Anerkennung
 
-(1) ¹Die staatliche Anerkennung wird durch die zuständige Behörde im Sinn von Art. 33 Satz 1 BayWG von Amts wegen oder auf Antrag widerrufen. ²Antragsberechtigt ist, wer behauptet, daß ein ihn beschwerendes Quellenschutzgebiet deswegen nicht hätte festgesetzt werden dürfen, weil die Voraussetzungen für die staatliche Anerkennung der Heilquelle nicht vorgelegen hätten, oder daß eine solche Festsetzung aufgehoben werden müsse, weil die Voraussetzungen für die Anerkennung entfallen seien. ³Der Widerruf ist bei der nach Satz 1 zuständigen Behörde zu beantragen. ⁴Der Entscheidungssatz des Widerrufsbescheids ist im Staatsanzeiger bekanntzumachen.
+(1) ¹Die staatliche Anerkennung wird durch die zuständige Behörde im Sinn von Art. 33 Satz 1 BayWG von Amts wegen oder auf Antrag widerrufen. ²Antragsberechtigt ist, wer behauptet, daß ein ihn beschwerendes Quellenschutzgebiet deswegen nicht hätte festgesetzt werden dürfen, weil die Voraussetzungen für die staatliche Anerkennung der Heilquelle nicht vorgelegen hätten, oder daß eine solche Festsetzung aufgehoben werden müsse, weil die Voraussetzungen für die Anerkennung entfallen seien. ³Der Widerruf ist bei der nach Satz 1 zuständigen Behörde zu beantragen. ⁴Der Entscheidungssatz des Widerrufsbescheids ist im Bayerischen Ministerialblatt bekanntzumachen.
 
 (2) Die Kreisverwaltungsbehörden überwachen unter Beteiligung der in § 2 Abs. 1 genannten amtlichen Sachverständigen die anerkannten Heilquellen daraufhin, ob die Voraussetzungen für die staatliche Anerkennung noch vorliegen.
 
