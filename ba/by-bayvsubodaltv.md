@@ -3,14 +3,14 @@ land: BY
 abkuerzung: VSU
 titel: Verordnung über Sachverständige und Untersuchungsstellen für den Bodenschutz und die Altlastenbehandlung in Bayern
 kurztitel: Sachverständigen- und Untersuchungsstellen-Verordnung
-stand: Fassung gültig ab 01.12.2017
-gilt_ab: '2017-12-01'
+stand: Fassung gültig ab 31.12.2026
+gilt_ab: '2026-12-31'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayVSUBodAltV
 ---
 
 # Verordnung über Sachverständige und Untersuchungsstellen für den Bodenschutz und die Altlastenbehandlung in Bayern (VSU)
 
-Stand: Fassung gültig ab 01.12.2017
+Stand: Fassung gültig ab 31.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayVSUBodAltV>
 
@@ -91,7 +91,7 @@ Die Zulassung eines Sachverständigen kann für eines oder mehrere der folgenden
 (4) ¹Sachverständige besitzen die erforderliche Zuverlässigkeit, wenn sie auf Grund ihrer persönlichen Eigenschaften, ihres Verhaltens und ihrer Fähigkeiten zur ordnungsgemäßen Erfüllung der ihnen obliegenden Aufgaben geeignet sind. ²Für die erforderliche Zuverlässigkeit bietet keine Gewähr, wer
 
 - 1\. die Fähigkeit, öffentliche Ämter zu bekleiden, nicht besitzt,
-- 2\. wegen Verletzung der Vorschriften des Strafrechts, des Umweltschutzrechts, des Gewerbe- oder Arbeitsschutzrechts rechtskräftig zu einer Strafe oder zu einer Geldbuße in Höhe von mehr als 1.000,-€ verurteilt worden ist und wenn sich aus dem der Verurteilung zugrunde liegenden Sachverhalt ergibt, dass er zur Erfüllung der Sachverständigenaufgaben nicht geeignet ist,
+- 2\. wegen Verletzung der Vorschriften des Strafrechts, des Umweltschutzrechts, des Gewerbe- oder Arbeitsschutzrechts rechtskräftig zu einer Strafe oder zu einer Geldbuße in Höhe von mehr als eintausend Euro verurteilt worden ist und wenn sich aus dem der Verurteilung zugrunde liegenden Sachverhalt ergibt, dass er zur Erfüllung der Sachverständigenaufgaben nicht geeignet ist,
 - 3\. durch gerichtliche Anordnung in der Verfügung über sein Vermögen beschränkt ist,
 - 4\. vorsätzlich falsche Angaben über Voraussetzungen der Zulassung einschließlich über die bei Referenzprojekten durchgeführten Leistungen macht.
 
@@ -108,13 +108,13 @@ Die Zulassung eines Sachverständigen kann für eines oder mehrere der folgenden
 - 4\. Referenzgutachten aus dem beantragten Sachgebiet, die nicht älter als fünf Jahre sein dürfen,
 - 5\. ein Führungszeugnis zur Vorlage bei einer Behörde nach § 30 Abs. 5 des Bundeszentralregistergesetzes (BZRG),
 - 6\. eine Erklärung, dass die gerätetechnische Ausstattung nach § 7 Abs. 3 zur Verfügung steht und
-- 7\. eine Erklärung, dass die persönlichen Voraussetzungen nach § 7 Abs. 2 Nrn. 1 und 2 und die Zuverlässigkeit nach § 7 Abs. 4 vorliegen.
+- 7\. eine Erklärung, dass die persönlichen Voraussetzungen nach § 7 Abs. 2 Nr. 1 und 2 und die Zuverlässigkeit nach § 7 Abs. 4 vorliegen.
 
 (3) Die Zulassungsstelle wird bei der Prüfung, ob der Antragsteller die Voraussetzungen nach § 7 erfüllt, von der Gesellschaft zur Altlastensanierung in Bayern mbH unterstützt.
 
-(4) ¹Zur Überprüfung der Sachkunde des Antragstellers nach § 7 Abs. 3 bedient sich die Zulassungsstelle eines von ihr berufenen Fachgremiums. ²In diesem Fachgremium müssen jeweils ein Mitglied der Zulassungsstelle und der Gesellschaft zur Altlastensanierung in Bayern mbH vertreten sein. ³Die weitere Zusammensetzung des Fachgremiums richtet sich im Einzelfall nach den im Antrag gemäß Absatz 1 angegebenen Sachgebieten, wobei für jedes beantragte Sachgebiet zwei Fachleute in das Fachgremium berufen werden, die mindestens einen Fachhochschulabschluss besitzen.
+(4) ¹Zur Überprüfung der Sachkunde des Antragstellers nach § 7 Abs. 3 bedient sich die Zulassungsstelle eines von ihr berufenen Fachgremiums. ²In diesem Fachgremium müssen jeweils ein Mitglied der Zulassungsstelle und der Gesellschaft zur Altlastensanierung in Bayern mbH vertreten sein. ³Die weitere Zusammensetzung des Fachgremiums richtet sich im Einzelfall nach den im Antrag gemäß Abs. 1 angegebenen Sachgebieten, wobei für jedes beantragte Sachgebiet zwei Fachleute in das Fachgremium berufen werden, die mindestens einen Fachhochschulabschluss besitzen.
 
-(5) ¹Eine öffentliche Bestellung als Sachverständiger für Altlasten nach § 36 der Gewerbeordnung ist bei der Prüfung, ob die Voraussetzungen nach § 7 erfüllt sind, zu berücksichtigen. ²Hinsichtlich der Überprüfung der erforderlichen Sachkunde des Antragstellers gelten § 36a Abs. 1 Satz 2 und Abs. 2 der Gewerbeordnung entsprechend; bei vorübergehender und nur gelegentlicher Tätigkeit eines Staatsangehörigen eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum gelten hinsichtlich der erforderlichen Sachkunde § 13a Abs. 2 Sätze 2 bis 5 und Abs. 3 der Gewerbeordnung entsprechend.
+(5) ¹Eine öffentliche Bestellung als Sachverständiger für Altlasten nach § 36 der Gewerbeordnung ist bei der Prüfung, ob die Voraussetzungen nach § 7 erfüllt sind, zu berücksichtigen. ²Hinsichtlich der Überprüfung der erforderlichen Sachkunde des Antragstellers gilt § 36a Abs. 1 Satz 2 und Abs. 2 der Gewerbeordnung entsprechend; bei vorübergehender und nur gelegentlicher Tätigkeit eines Staatsangehörigen eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum gelten hinsichtlich der erforderlichen Sachkunde § 13a Abs. 2 Satz 2 bis 5 und Abs. 3 der Gewerbeordnung entsprechend.
 
 (6) In dem Zulassungsbescheid sind die Sachgebiete nach § 6 zu bezeichnen, für die die Zulassung ausgesprochen wird.
 
@@ -124,9 +124,9 @@ Die Zulassung eines Sachverständigen kann für eines oder mehrere der folgenden
 - 2\. der Antragsteller nachweist, dass er regelmäßig an den Fortbildungen nach § 5 teilgenommen hat, und
 - 3\. keine Widerrufsgründe nach § 10 vorliegen.
 
-³Der Verlängerungsantrag ist sechs Monate vor Ablauf der Zulassung zu stellen. ⁴Dem Verlängerungsantrag sind die Unterlagen nach Absatz 2 Nr. 2, 5, 6 und 7 sowie eine Auflistung der Gutachten und Berichte, die im Zulassungszeitraum in den jeweils zugelassenen Sachgebieten erstellt wurden, beizufügen. ⁵Art. 48 und 49 des Bayerischen Verwaltungsverfahrensgesetzes bleiben unberührt.
+³Der Verlängerungsantrag ist sechs Monate vor Ablauf der Zulassung zu stellen. ⁴Dem Verlängerungsantrag sind die Unterlagen nach Abs. 2 Nr. 2, 5, 6 und 7 sowie eine Auflistung der Gutachten und Berichte, die im Zulassungszeitraum in den jeweils zugelassenen Sachgebieten erstellt wurden, beizufügen. ⁵Die Art. 48 und 49 des Bayerischen Verwaltungsverfahrensgesetzes (BayVwVfG) bleiben unberührt.
 
-(7a) ¹Die Feststellung der Gleichwertigkeit der Zulassung von Sachverständigen anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 2 Abs. 2 gilt für die Dauer der von den anderen Mitgliedstaaten der Europäischen Union oder anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ausgesprochenen Zulassung, längstens für fünf Jahre. ²Abs. 7 Sätze 2 bis 5 gelten entsprechend.
+(7a) ¹Die Feststellung der Gleichwertigkeit der Zulassung von Sachverständigen anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 2 Abs. 2 gilt für die Dauer der von den anderen Mitgliedstaaten der Europäischen Union oder anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ausgesprochenen Zulassung, längstens für fünf Jahre. ²Abs. 7 Satz 2 bis 5 gilt entsprechend.
 
 (8) Die Zulassungsstelle kann die Einzelheiten des Verfahrens festlegen.
 
@@ -148,16 +148,16 @@ Die Zulassung eines Sachverständigen kann für eines oder mehrere der folgenden
 
 (2) Zweifel an der erforderlichen Sachkunde bestehen auch dann, wenn der Sachverständige nicht an den nach § 5 vorgeschriebenen Fortbildungen teilnimmt.
 
-(3) ¹Stellt sich bei der Überprüfung nach Absatz 1 heraus, dass der Sachverständige nicht oder nicht mehr die erforderliche Sachkunde oder Zuverlässigkeit besitzt oder nicht mehr über die erforderliche gerätetechnische Ausstattung verfügt, oder entzieht er sich dieser Überprüfung, ist die Zulassung zu widerrufen. ²Der Widerruf kann sich auf einzelne Sachgebiete nach § 6 beschränken.
+(3) ¹Stellt sich bei der Überprüfung nach Abs. 1 heraus, dass der Sachverständige nicht oder nicht mehr die erforderliche Sachkunde oder Zuverlässigkeit besitzt oder nicht mehr über die erforderliche gerätetechnische Ausstattung verfügt, oder entzieht er sich dieser Überprüfung, ist die Zulassung zu widerrufen. ²Der Widerruf kann sich auf einzelne Sachgebiete nach § 6 beschränken.
 
-(4) Daneben kann unbeschadet von Art. 49 des Bayerischen Verwaltungsverfahrensgesetzes die Zulassung widerrufen werden, wenn der Sachverständige
+(4) Daneben kann unbeschadet von Art. 49 BayVwVfG die Zulassung widerrufen werden, wenn der Sachverständige
 
 - 1\. aus gesundheitlichen Gründen nicht nur vorübergehend unfähig ist, seine Tätigkeit ordnungsgemäß auszuüben,
 - 2\. seine Sachverständigenaufgaben wiederholt mangelhaft erfüllt oder durchgeführt hat,
 - 3\. gegen die ihm nach den §§ 4 und 5 obliegenden Pflichten wiederholt oder mindestens grob fahrlässig verstoßen hat oder
 - 4\. keine Gewähr dafür bietet, dass er neben der Sachverständigentätigkeit andere Tätigkeiten nur in dem Umfang ausübt, dass die ordnungsgemäße Erfüllung seiner Sachverständigentätigkeit gewährleistet ist.
 
-(5) Der Widerruf muss innerhalb der Jahresfrist gemäß Art. 49 Abs. 2 Satz 2 in Verbindung mit Art. 48 Abs. 4 des Bayerischen Verwaltungsverfahrensgesetzes erfolgen.
+(5) Der Widerruf muss innerhalb der Jahresfrist gemäß Art. 49 Abs. 2 Satz 2 in Verbindung mit Art. 48 Abs. 4 BayVwVfG erfolgen.
 
 (6) Der Widerruf der Zulassung ist auch entsprechend § 3 bekannt zu geben.
 
@@ -215,7 +215,7 @@ Die Zulassung einer Untersuchungsstelle kann für einen oder mehrere der folgend
 
 (1) Zugelassen werden nur Stellen, die die Pflichten nach den §§ 11 und 12 erfüllen, die erforderliche Sachkunde und Zuverlässigkeit besitzen und über die erforderliche personelle und gerätetechnische Ausstattung verfügen (Untersuchungsstellen).
 
-(2) ¹Eine Untersuchungsstelle besitzt die erforderliche Sachkunde und Zuverlässigkeit und verfügt über die erforderliche personelle und gerätetechnische Ausstattung, wenn sie die in Anlage 2 dieser Verordnung genannten allgemeinen und besonderen Anforderungen an die Kompetenz für den jeweiligen Teilbereich, für den die Zulassung beantragt wird, erfüllt. ²Hinsichtlich der Überprüfung der erforderlichen Sachkunde des Leiters der Untersuchungsstelle gelten § 36a Abs. 1 Satz 2 und Abs. 2 der Gewerbeordnung entsprechend; bei vorübergehender und nur gelegentlicher Tätigkeit eines Staatsangehörigen eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum gelten hinsichtlich der erforderlichen Sachkunde § 13a Abs. 2 Sätze 2 bis 5 und Abs. 3 der Gewerbeordnung entsprechend.
+(2) ¹Eine Untersuchungsstelle besitzt die erforderliche Sachkunde und Zuverlässigkeit und verfügt über die erforderliche personelle und gerätetechnische Ausstattung, wenn sie die in Anlage 2 dieser Verordnung genannten allgemeinen und besonderen Anforderungen an die Kompetenz für den jeweiligen Teilbereich, für den die Zulassung beantragt wird, erfüllt. ²Hinsichtlich der Überprüfung der erforderlichen Sachkunde des Leiters der Untersuchungsstelle gilt § 36a Abs. 1 Satz 2 und Abs. 2 der Gewerbeordnung entsprechend; bei vorübergehender und nur gelegentlicher Tätigkeit eines Staatsangehörigen eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum gelten hinsichtlich der erforderlichen Sachkunde § 13a Abs. 2 Satz 2 bis 5 und Abs. 3 der Gewerbeordnung entsprechend.
 
 (3) ¹Untersuchungsstellen müssen über eine ausreichende Haftpflichtversicherung mit einer Mindestdeckungssumme von 1,5 Millionen € pauschal für Personen-, Sach- und Vermögensschäden für jeden Einzelfall bei mindestens zweifacher Maximierung im Versicherungsjahr verfügen. ²Sie müssen die beauftragenden Behörden von der Haftung wegen jeglicher Fahrlässigkeit bei Durchführung der Untersuchung freistellen.
 
@@ -239,7 +239,7 @@ Die Zulassung einer Untersuchungsstelle kann für einen oder mehrere der folgend
 
 (5) In dem Zulassungsbescheid sind die Teilbereiche nach § 13 zu bezeichnen, für die die Zulassung ausgesprochen wird.
 
-(6) ¹Eine Untersuchungsstelle, die an mehreren Standorten in Bayern Einrichtungen unterhält, kann in einem einheitlichen Verfahren zugelassen werden. ²Für eine Untersuchungsstelle mit einem oder mehreren Standorten außerhalb Bayerns gilt dies nur, sofern diese eine gültige und für den jeweils beantragten Teilbereich ausreichende Akkreditierung besitzt. ³Der Untersuchungsumfang – Parameter und Verfahren – der einzelnen Standorte ist jeweils gesondert nachzuweisen und im Zulassungsbescheid standortbezogen zu dokumentieren.
+(6) ¹Eine Untersuchungsstelle, die an mehreren Standorten in Bayern Einrichtungen unterhält, kann in einem einheitlichen Verfahren zugelassen werden. ²Der Untersuchungsumfang – Parameter und Verfahren – der einzelnen Standorte ist jeweils gesondert nachzuweisen und im Zulassungsbescheid standortbezogen zu dokumentieren.
 
 (7) ¹Die Zulassung wird für fünf Jahre erteilt. ²Sie kann auf Antrag jeweils um fünf Jahre verlängert werden, wenn
 
@@ -247,9 +247,9 @@ Die Zulassung einer Untersuchungsstelle kann für einen oder mehrere der folgend
 - 2\. ein Wiederholaudit erfolgreich durchgeführt wurde und
 - 3\. keine Widerrufsgründe nach § 17 vorliegen.
 
-³Im Fall des Abs. 4 entspricht die Zulassungsdauer der Gültigkeitsdauer der anerkannten Akkreditierung, beträgt längstens jedoch fünf Jahre. ⁴Der Verlängerungsantrag ist sechs Monate vor Ablauf der Zulassung zu stellen. ⁵Art. 48 und 49 des Bayerischen Verwaltungsverfahrensgesetzes bleiben unberührt.
+³Im Fall des Abs. 4 entspricht die Zulassungsdauer der Gültigkeitsdauer der anerkannten Akkreditierung, beträgt längstens jedoch fünf Jahre. ⁴Der Verlängerungsantrag ist sechs Monate vor Ablauf der Zulassung zu stellen. ⁵Die Art. 48 und 49 BayVwVfG bleiben unberührt.
 
-(7a) ¹Die Feststellung der Gleichwertigkeit der Zulassung von Untersuchungsstellen anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 2 Abs. 2 gilt für die Dauer der von den anderen Mitgliedstaaten der Europäischen Union oder anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ausgesprochenen Zulassung, längstens für fünf Jahre. ²Abs. 7 Sätze 2 bis 5 gelten entsprechend.
+(7a) ¹Die Feststellung der Gleichwertigkeit der Zulassung von Untersuchungsstellen anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 2 Abs. 2 gilt für die Dauer der von den anderen Mitgliedstaaten der Europäischen Union oder anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ausgesprochenen Zulassung, längstens für fünf Jahre. ²Abs. 7 Satz 2 bis 5 gilt entsprechend.
 
 (8) Die Zulassungsstelle kann die Einzelheiten des Verfahrens festlegen.
 
@@ -266,7 +266,7 @@ Die Zulassung einer Untersuchungsstelle kann für einen oder mehrere der folgend
 <!-- norm id="par17" -->
 ### § 17 Widerruf der Zulassung
 
-(1) ¹Die Zulassung ist zu widerrufen, wenn die Untersuchungsstelle nicht mehr die erforderliche Sachkunde oder Zuverlässigkeit besitzt oder nicht mehr über die erforderliche personelle oder gerätetechnische Ausstattung verfügt. ²Daneben kann unbeschadet von Art. 49 des Bayerischen Verwaltungsverfahrensgesetzes die Zulassung bei Feststellung gravierender Mängel widerrufen werden, insbesondere bei
+(1) ¹Die Zulassung ist zu widerrufen, wenn die Untersuchungsstelle nicht mehr die erforderliche Sachkunde oder Zuverlässigkeit besitzt oder nicht mehr über die erforderliche personelle oder gerätetechnische Ausstattung verfügt. ²Daneben kann unbeschadet von Art. 49 BayVwVfG die Zulassung bei Feststellung gravierender Mängel widerrufen werden, insbesondere bei
 
 - 1\. wiederholtem oder mindestens grob fahrlässigem Verstoß gegen die allgemeinen Pflichten nach § 11,
 - 2\. mangelhafter Analytischer Qualitätssicherung nach § 12, insbesondere
@@ -277,19 +277,19 @@ Die Zulassung einer Untersuchungsstelle kann für einen oder mehrere der folgend
 
 ³Der Widerruf kann sich auf einzelne Teilbereiche nach § 13 beschränken.
 
-(2) Der Widerruf muss innerhalb der Jahresfrist gemäß Art. 49 Abs. 2 Satz 2 in Verbindung mit Art. 48 Abs. 4 des Bayerischen Verwaltungsverfahrensgesetzes erfolgen.
+(2) Der Widerruf muss innerhalb der Jahresfrist gemäß Art. 49 Abs. 2 Satz 2 in Verbindung mit Art. 48 Abs. 4 BayVwVfG erfolgen.
 
 (3) Der Widerruf der Zulassung ist auch entsprechend § 3 bekannt zu geben.
 
-(4) Erfolgt der Widerruf nach Absatz 1 Satz 2 Nr. 2 Buchst. c oder d, ist vor einer erneuten Zulassung eine erfolgreiche Teilnahme an einer bezüglich Matrix, Parameter und Konzentrationsbereich vergleichbaren externen Qualitätssicherungsmaßnahme aus dem betroffenen Teilbereich nachzuweisen.
+(4) Erfolgt der Widerruf nach Abs. 1 Satz 2 Nr. 2 Buchst. c oder Buchst. d, ist vor einer erneuten Zulassung eine erfolgreiche Teilnahme an einer bezüglich Matrix, Parameter und Konzentrationsbereich vergleichbaren externen Qualitätssicherungsmaßnahme aus dem betroffenen Teilbereich nachzuweisen.
 
 <!-- gliederung id="vierterteil" ebene="1" -->
 ## Vierter Teil Schlussvorschriften
 
 <!-- norm id="par18" -->
-### § 18 In-Kraft-Treten, Außer-Kraft-Treten
+### § 18 Inkrafttreten, Außerkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2002 in Kraft; sie tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
+Diese Verordnung tritt am 1. Januar 2002 in Kraft; sie tritt mit Ablauf des 31. Dezember 2036 außer Kraft.
 
 <!-- norm id="schlussformel" -->
 ### Schlussformel

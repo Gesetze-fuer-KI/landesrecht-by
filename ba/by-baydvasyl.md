@@ -3,14 +3,14 @@ land: BY
 abkuerzung: DVAsyl
 titel: Verordnung zur Durchführung des Asylgesetzes, des Asylbewerberleistungsgesetzes, des Aufnahmegesetzes und des § 12a des Aufenthaltsgesetzes
 kurztitel: Asyldurchführungsverordnung
-stand: Fassung gültig ab 01.08.2025
-gilt_ab: '2025-08-01'
+stand: Fassung gültig ab 31.12.2026
+gilt_ab: '2026-12-31'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayDVAsyl
 ---
 
 # Verordnung zur Durchführung des Asylgesetzes, des Asylbewerberleistungsgesetzes, des Aufnahmegesetzes und des § 12a des Aufenthaltsgesetzes (DVAsyl)
 
-Stand: Fassung gültig ab 01.08.2025
+Stand: Fassung gültig ab 31.12.2026
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayDVAsyl>
 
@@ -33,7 +33,7 @@ Es verordnen
 ## Teil 1 Allgemeine Vorschriften
 
 <!-- norm id="par1" -->
-### § 1 Anwendungsbereich
+### § 1 Anwendungsbereich und besondere Bedürfnisse bei der Aufnahme
 
 (1) Diese Verordnung findet Anwendung auf Ausländer, die
 
@@ -41,6 +41,8 @@ Es verordnen
 - 2\. der Verpflichtung nach § 12a des Aufenthaltsgesetzes (AufenthG) unterliegen.
 
 (2) Unabhängig von Abs. 1 findet Teil 5 der Verordnung Anwendung auf Personen, die Einrichtungen gemäß §§ 4 oder 5 in Anspruch nehmen.
+
+(3) ¹Bei der Ausführung dieser Verordnung sind die besonderen Bedürfnisse schutzbedürftiger Personen im Sinne des Art. 24 der Richtlinie (EU) 2024/1346 sowie des § 44 Abs. 2 des Asylgesetzes (AsylG) zu berücksichtigen. ²Die Beurteilung der besonderen Bedürfnisse erfolgt nach den in Art. 25 Abs. 1 Unterabs. 3 bis 6 sowie Abs. 2 der Richtlinie (EU) 2024/1346 geregelten Vorgaben. ³Bei Minderjährigen ist vorrangig das Kindeswohl zu berücksichtigen und den in Art. 26 Abs. 2 der Richtlinie (EU) 2024/1346 genannten Faktoren Rechnung zu tragen. ⁴Dabei ist Sorge dafür zu tragen, dass sie Gelegenheit zu Freizeitbeschäftigungen, einschließlich altersgerechter Spiel- und Erholungsmöglichkeiten, sowie zu Aktivitäten im Freien und erforderlichenfalls Zugang zu Schulmaterialien erhalten. ⁵Opfern von Folter und Gewalt im Sinne von Art. 28 Abs. 1 Unterabs. 1 Satz 1 der Richtlinie (EU) 2024/1346 ist unverzüglich Zugang zu einer Art. 28 Abs. 1 Unterabs. 1 der Richtlinie (EU) 2024/1346 entsprechenden Behandlung und Betreuung zu gewähren. ⁶Bei der Behandlung und Betreuung nach Satz 5 wird spezialisiertes, für diesen Zweck geschultes Personal eingesetzt, das sich angemessen fortbilden muss und im Sinne des Art. 28 Abs. 2 Satz 2 der Richtlinie (EU) 2024/1346 zur Verschwiegenheit verpflichtet ist.
 
 <!-- norm id="par2" -->
 ### § 2 Landesbeauftragter
@@ -52,128 +54,124 @@ Es verordnen
 
 (1) ¹Bei Entscheidungen nach Teil 2 und 3 dieser Verordnung sind folgende Quoten Maßstab bei der Verteilung auf die Regierungsbezirke:
 
-- [**Redaktioneller Hinweis:** Die Quoten wurden mWv 1.8.2025 auf der Grundlage von § 29 der Asyldurchführungsverordnung (DVAsyl) v. 16.8.20216 (GVBl. S. 258) fortgeschrieben, siehe Bek. v. 16.7.2025 (BayMBl. Nr. 310).
-
 |  |  |  |
 |---|---|---|
-| 1. | Oberbayern | 35,6 %, |
+| 1. | Oberbayern | 36,0 %, |
 | 2. | Niederbayern | 9,5 %, |
 | 3. | Oberpfalz | 8,5 %, |
-| 4. | Oberfranken | 8,3 %, |
+| 4. | Oberfranken | 8,0 %, |
 | 5. | Mittelfranken | 13,5 %, |
-| 6. | Unterfranken | 10,2 %, |
-| 7. | Schwaben | 14,4 %. |
+| 6. | Unterfranken | 9,9 %, |
+| 7. | Schwaben | 14,6 %. |
 
 ²Von der jeweiligen Quote nach Satz 1 kann um bis zu 10 % abgewichen werden, wenn dies zur ordnungsgemäßen oder wirtschaftlicheren Unterbringung oder Wohnsitzzuweisung oder aus Gründen der öffentlichen Sicherheit und Ordnung erforderlich ist.
 
 (2) ¹Maßstab für die Verteilung innerhalb der Regierungsbezirke sind folgende Quoten:
 
-- [**Redaktioneller Hinweis:** Die Quoten wurden mWv 1.8.2025 auf der Grundlage von § 29 der Asyldurchführungsverordnung (DVAsyl) v. 16.8.20216 (GVBl. S. 258) fortgeschrieben, siehe Bek. v. 16.7.2025 (BayMBl. Nr. 310).
-
 |  |  |  |  |
 |---|---|---|---|
-| 1. | Regierungsbezirk Oberbayern |  |  |
+| 1. | Oberbayern |  |  |
 |  | a) | Landeshauptstadt München | 31,6 %, |
-|  | b) | Kreisfreie Stadt Ingolstadt | 2,9 %, |
-|  | c) | Kreisfreie Stadt Rosenheim | 1,3 %, |
+|  | b) | Kreisfreie Stadt Ingolstadt | 3,0 %, |
+|  | c) | Kreisfreie Stadt Rosenheim | 1,4 %, |
 |  | d) | Landkreis Altötting | 2,4 %, |
-|  | e) | Landkreis Bad Tölz-Wolfratshausen | 3,2 %, |
-|  | f) | Landkreis Berchtesgadener Land | 2,3 %, |
-|  | g) | Landkreis Dachau | 2,7 %, |
+|  | e) | Landkreis Bad Tölz-Wolfratshausen | 2,7 %, |
+|  | f) | Landkreis Berchtesgadener Land | 2,2 %, |
+|  | g) | Landkreis Dachau | 3,2 %, |
 |  | h) | Landkreis Ebersberg | 3,0 %, |
-|  | i) | Landkreis Eichstätt | 2,8 %, |
+|  | i) | Landkreis Eichstätt | 2,9 %, |
 |  | j) | Landkreis Erding | 2,9 %, |
-|  | k) | Landkreis Freising | 3,8 %, |
-|  | l) | Landkreis Fürstenfeldbruck | 4,7 %, |
+|  | k) | Landkreis Freising | 3,9 %, |
+|  | l) | Landkreis Fürstenfeldbruck | 4,6 %, |
 |  | m) | Landkreis Garmisch-Partenkirchen | 1,9 %, |
 |  | n) | Landkreis Landsberg am Lech | 2,6 %, |
-|  | o) | Landkreis Miesbach | 2,1 %, |
-|  | p) | Landkreis Mühldorf a. Inn | 2,4 %, |
+|  | o) | Landkreis Miesbach | 2,0 %, |
+|  | p) | Landkreis Mühldorf a. Inn | 2,6 %, |
 |  | q) | Landkreis München | 7,4 %, |
 |  | r) | Landkreis Neuburg-Schrobenhausen | 2,1 %, |
 |  | s) | Landkreis Pfaffenhofen a.d. Ilm | 2,7 %, |
-|  | t) | Landkreis Rosenheim | 5,6 %, |
+|  | t) | Landkreis Rosenheim | 5,4 %, |
 |  | u) | Landkreis Starnberg | 2,9 %, |
-|  | v) | Landkreis Traunstein | 3,8 %, |
+|  | v) | Landkreis Traunstein | 3,7 %, |
 |  | w) | Landkreis Weilheim-Schongau | 2,9 %, |
-| 2. | Regierungsbezirk Niederbayern |  |  |
-|  | a) | Kreisfreie Stadt Landshut | 5,6 %, |
+| 2. | Niederbayern |  |  |
+|  | a) | Kreisfreie Stadt Landshut | 5,7 %, |
 |  | b) | Kreisfreie Stadt Passau | 4,2 %, |
-|  | c) | Kreisfreie Stadt Straubing | 3,8 %, |
+|  | c) | Kreisfreie Stadt Straubing | 3,9 %, |
 |  | d) | Landkreis Deggendorf | 9,7 %, |
-|  | e) | Landkreis Dingolfing-Landau | 7,8 %, |
-|  | f) | Landkreis Freyung-Grafenau | 6,5 %, |
-|  | g) | Landkreis Kelheim | 9,7 %, |
-|  | h) | Landkreis Landshut | 12,7 %, |
+|  | e) | Landkreis Dingolfing-Landau | 8,0 %, |
+|  | f) | Landkreis Freyung-Grafenau | 6,2 %, |
+|  | g) | Landkreis Kelheim | 10,0 %, |
+|  | h) | Landkreis Landshut | 12,9 %, |
 |  | i) | Landkreis Passau | 15,5 %, |
-|  | j) | Landkreis Regen | 6,4 %, |
-|  | k) | Landkreis Rottal-Inn | 9,9 %, |
+|  | j) | Landkreis Regen | 6,1 %, |
+|  | k) | Landkreis Rottal-Inn | 9,6 %, |
 |  | l) | Landkreis Straubing-Bogen | 8,2 %, |
-| 3. | Regierungsbezirk Oberpfalz |  |  |
+| 3. | Oberpfalz |  |  |
 |  | a) | Kreisfreie Stadt Amberg | 3,8 %, |
-|  | b) | Kreisfreie Stadt Regensburg | 13,1 %, |
-|  | c) | Kreisfreie Stadt Weiden i.d. OPf. | 3,9 %, |
-|  | d) | Landkreis Amberg-Sulzbach | 9,5 %, |
-|  | e) | Landkreis Cham | 11,6 %, |
-|  | f) | Landkreis Neumarkt i.d. OPf. | 11,9 %, |
-|  | g) | Landkreis Neustadt a.d. Waldnaab | 8,8 %, |
-|  | h) | Landkreis Regensburg | 17,3 %, |
+|  | b) | Kreisfreie Stadt Regensburg | 13,5 %, |
+|  | c) | Kreisfreie Stadt Weiden i.d. OPf. | 3,8 %, |
+|  | d) | Landkreis Amberg-Sulzbach | 9,3 %, |
+|  | e) | Landkreis Cham | 11,4 %, |
+|  | f) | Landkreis Neumarkt i.d. OPf. | 12,4 %, |
+|  | g) | Landkreis Neustadt a.d. Waldnaab | 8,6 %, |
+|  | h) | Landkreis Regensburg | 17,5 %, |
 |  | i) | Landkreis Schwandorf | 13,3 %, |
-|  | j) | Landkreis Tirschenreuth | 6,8 %, |
-| 4. | Regierungsbezirk Oberfranken |  |  |
-|  | a) | Kreisfreie Stadt Bamberg | 6,8 %, |
-|  | b) | Kreisfreie Stadt Bayreuth | 6,8 %, |
+|  | j) | Landkreis Tirschenreuth | 6,4 %, |
+| 4. | Oberfranken |  |  |
+|  | a) | Kreisfreie Stadt Bamberg | 7,3 %, |
+|  | b) | Kreisfreie Stadt Bayreuth | 6,9 %, |
 |  | c) | Kreisfreie Stadt Coburg | 3,9 %, |
-|  | d) | Kreisfreie Stadt Hof | 4,2 %, |
-|  | e) | Landkreis Bamberg | 13,7 %, |
-|  | f) | Landkreis Bayreuth | 9,9 %, |
-|  | g) | Landkreis Coburg | 8,2 %, |
-|  | h) | Landkreis Forchheim | 10,8 %, |
-|  | i) | Landkreis Hof | 9,1 %, |
-|  | j) | Landkreis Kronach | 6,4 %, |
-|  | k) | Landkreis Kulmbach | 6,9 %, |
-|  | l) | Landkreis Lichtenfels | 6,3 %, |
-|  | m) | Landkreis Wunsiedel i. Fichtelgebirge | 7,0 %, |
-| 5. | Regierungsbezirk Mittelfranken |  |  |
+|  | d) | Kreisfreie Stadt Hof | 4,4 %, |
+|  | e) | Landkreis Bamberg | 14,0 %, |
+|  | f) | Landkreis Bayreuth | 9,8 %, |
+|  | g) | Landkreis Coburg | 8,0 %, |
+|  | h) | Landkreis Forchheim | 11,0 %, |
+|  | i) | Landkreis Hof | 8,7 %, |
+|  | j) | Landkreis Kronach | 6,1 %, |
+|  | k) | Landkreis Kulmbach | 6,8 %, |
+|  | l) | Landkreis Lichtenfels | 6,4 %, |
+|  | m) | Landkreis Wunsiedel i. Fichtelgebirge | 6,7 %, |
+| 5. | Mittelfranken |  |  |
 |  | a) | Kreisfreie Stadt Ansbach | 2,3 %, |
-|  | b) | Kreisfreie Stadt Erlangen | 6,2 %, |
-|  | c) | Kreisfreie Stadt Fürth | 7,1 %, |
-|  | d) | Kreisfreie Stadt Nürnberg | 29,2 %, |
+|  | b) | Kreisfreie Stadt Erlangen | 6,5 %, |
+|  | c) | Kreisfreie Stadt Fürth | 7,3 %, |
+|  | d) | Kreisfreie Stadt Nürnberg | 29,5 %, |
 |  | e) | Kreisfreie Stadt Schwabach | 2,3 %, |
-|  | f) | Landkreis Ansbach | 10,5 %, |
+|  | f) | Landkreis Ansbach | 10,4 %, |
 |  | g) | Landkreis Erlangen-Höchstadt | 7,7 %, |
-|  | h) | Landkreis Fürth | 6,7 %, |
-|  | i) | Landkreis Neustadt a.d. Aisch-Bad Windsheim | 5,7 %, |
-|  | j) | Landkreis Nürnberger Land | 9,7 %, |
+|  | h) | Landkreis Fürth | 6,5 %, |
+|  | i) | Landkreis Neustadt a.d. Aisch-Bad Windsheim | 5,6 %, |
+|  | j) | Landkreis Nürnberger Land | 9,4 %, |
 |  | k) | Landkreis Roth | 7,2 %, |
-|  | l) | Landkreis Weißenburg-Gunzenhausen | 5,4 %, |
-| 6. | Regierungsbezirk Unterfranken |  |  |
-|  | a) | Kreisfreie Stadt Aschaffenburg | 5,2 %, |
-|  | b) | Kreisfreie Stadt Schweinfurt | 4,0 %, |
-|  | c) | Kreisfreie Stadt Würzburg | 9,6 %, |
-|  | d) | Landkreis Aschaffenburg | 13,3 %, |
+|  | l) | Landkreis Weißenburg-Gunzenhausen | 5,3 %, |
+| 6. | Unterfranken |  |  |
+|  | a) | Kreisfreie Stadt Aschaffenburg | 5,5 %, |
+|  | b) | Kreisfreie Stadt Schweinfurt | 4,1 %, |
+|  | c) | Kreisfreie Stadt Würzburg | 10,1 %, |
+|  | d) | Landkreis Aschaffenburg | 13,0 %, |
 |  | e) | Landkreis Bad Kissingen | 7,9 %, |
-|  | f) | Landkreis Hassberge | 6,5 %, |
-|  | g) | Landkreis Kitzingen | 6,8 %, |
-|  | h) | Landkreis Main-Spessart | 9,7 %, |
-|  | i) | Landkreis Miltenberg | 9,8 %, |
-|  | j) | Landkreis Rhön-Grabfeld | 6,1 %, |
-|  | k) | Landkreis Schweinfurt | 8,8 %, |
+|  | f) | Landkreis Haßberge | 6,4 %, |
+|  | g) | Landkreis Kitzingen | 6,9 %, |
+|  | h) | Landkreis Main-Spessart | 9,5 %, |
+|  | i) | Landkreis Miltenberg | 9,7 %, |
+|  | j) | Landkreis Rhön-Grabfeld | 6,0 %, |
+|  | k) | Landkreis Schweinfurt | 8,6 %, |
 |  | l) | Landkreis Würzburg | 12,3 %, |
-| 7. | Regierungsbezirk Schwaben |  |  |
-|  | a) | Kreisfreie Stadt Augsburg | 15,4 %, |
-|  | b) | Kreisfreie Stadt Kaufbeuren | 2,3 %, |
-|  | c) | Kreisfreie Stadt Kempten (Allgäu) | 3,6 %, |
+| 7. | Schwaben |  |  |
+|  | a) | Kreisfreie Stadt Augsburg | 15,6 %, |
+|  | b) | Kreisfreie Stadt Kaufbeuren | 2,4 %, |
+|  | c) | Kreisfreie Stadt Kempten (Allgäu) | 3,5 %, |
 |  | d) | Kreisfreie Stadt Memmingen | 2,3 %, |
 |  | e) | Landkreis Aichach-Friedberg | 7,1 %, |
-|  | f) | Landkreis Augsburg | 13,3 %, |
+|  | f) | Landkreis Augsburg | 13,6 %, |
 |  | g) | Landkreis Dillingen a.d. Donau | 5,1 %, |
-|  | h) | Landkreis Donau-Ries | 7,2 %, |
+|  | h) | Landkreis Donau-Ries | 7,0 %, |
 |  | i) | Landkreis Günzburg | 6,7 %, |
-|  | j) | Landkreis Lindau (Bodensee) | 4,4 %, |
-|  | k) | Landkreis Neu-Ulm | 9,2 %, |
-|  | l) | Landkreis Oberallgäu | 8,3 %, |
-|  | m) | Landkreis Ostallgäu | 7,5 %, |
+|  | j) | Landkreis Lindau (Bodensee) | 4,3 %, |
+|  | k) | Landkreis Neu-Ulm | 9,5 %, |
+|  | l) | Landkreis Oberallgäu | 8,0 %, |
+|  | m) | Landkreis Ostallgäu | 7,3 %, |
 |  | n) | Landkreis Unterallgäu | 7,6 %. |
 
 ²Von der jeweiligen Quote nach Satz 1 kann abgewichen werden, wenn
@@ -192,7 +190,7 @@ Es verordnen
 <!-- norm id="par4" -->
 #### § 4 Aufnahmeeinrichtungen und Transitunterkünfte
 
-(1) ¹Der Freistaat Bayern unterhält in jedem Regierungsbezirk je eine Aufnahmeeinrichtung im Sinne des § 44 des Asylgesetzes (AsylG) und des § 15a Abs. 4 AufenthG, in der Ankunft, Entscheidung und Rückführung gebündelt wird. ²Die Aufnahmeeinrichtungen, bei denen keine Außenstelle des Bundesamts für Migration und Flüchtlinge betrieben wird, nehmen die Aufgaben nach den §§ 44 bis 52 AsylG nicht wahr. ³Notaufnahmeeinrichtung im Sinne des § 46 Abs. 5 AsylG ist die Aufnahmeeinrichtung in Mittelfranken.
+(1) ¹Der Freistaat Bayern unterhält in jedem Regierungsbezirk je eine Aufnahmeeinrichtung im Sinne des § 44 AsylG und des § 15a Abs. 4 AufenthG, in der Ankunft, Entscheidung und Rückführung gebündelt wird. ²Die Aufnahmeeinrichtungen, bei denen keine Außenstelle des Bundesamts für Migration und Flüchtlinge betrieben wird, nehmen die Aufgaben nach den §§ 44 bis 52 AsylG nicht wahr. ³Notaufnahmeeinrichtung im Sinne des § 46 Abs. 5 AsylG ist die Aufnahmeeinrichtung in Mittelfranken.
 
 (2) ¹Der Freistaat Bayern unterhält besondere Aufnahmeeinrichtungen im Sinne von § 5 Abs. 5 und § 30a AsylG in den Regierungsbezirken Oberbayern, Niederbayern, Oberpfalz und Oberfranken. ²Sie sind Teil der Aufnahmeeinrichtungen im Sinne des Abs. 1 Satz 1.
 
