@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BayPfleG
 titel: Bayerisches Gesetz über die Berufsausübung und die Berufsvertretung der Angehörigen der Pflegeberufe
 kurztitel: Bayerisches Pflegendengesetz
-stand: Fassung gültig ab 01.06.2025
-gilt_ab: '2025-06-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayPfleVG
 ---
 
 # Bayerisches Gesetz über die Berufsausübung und die Berufsvertretung der Angehörigen der Pflegeberufe (BayPfleG)
 
-Stand: Fassung gültig ab 01.06.2025
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayPfleVG>
 
@@ -44,7 +44,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 - 3\. sich bei der Erarbeitung, Fortschreibung und Evaluation von Qualitätsrichtlinien für die Pflege unter Berücksichtigung des Stands der Wissenschaft zu beteiligen,
 - 4\. Erhebungen zum Arbeitskräftebedarf in der Pflege und zur Arbeitssituation von Angehörigen der Pflegeberufe durchzuführen,
 - 5\. Gerichten und Behörden auf Verlangen Gutachten zu erstatten oder geeignete Sachverständige zu benennen,
-- 6\. einen Entwurf einer Berufs- und Weiterbildungsordnung unter Beteiligung des Fachbeirats nach Art. 25 Abs. 3 des Pflege- und Wohnqualitätsgesetzes und Berücksichtigung des Stands der Wissenschaft zu erstellen,
+- 6\. einen Entwurf einer Berufs- und Weiterbildungsordnung unter Beteiligung des Fachbeirats nach Art. 44 Abs. 4 des Pflege- und Wohnqualitätsgesetzes und Berücksichtigung des Stands der Wissenschaft zu erstellen,
 - 7\. ihre Mitglieder in berufsrechtlichen, berufsethischen und fachlichen Belangen zu beraten sowie
 - 8\. an der öffentlichen Gesundheitspflege mitzuwirken.
 
@@ -91,7 +91,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 - 4\. die gesetzliche Vertretung und
 - 5\. die Erhebung von Gebühren für die Inanspruchnahme von Einrichtungen der Vereinigung der Pflegenden in Bayern und für Leistungen, die die Vereinigung der Pflegenden in Bayern erbringt.
 
-³Die Satzung bedarf der Genehmigung des Staatsministeriums und wird im Bayerischen Staatsanzeiger veröffentlicht.
+³Die Satzung bedarf der Genehmigung des Staatsministeriums und wird im Bayerischen Ministerialblatt veröffentlicht.
 
 <!-- norm id="art6" -->
 ### Art. 6 Finanzierung und Aufsicht

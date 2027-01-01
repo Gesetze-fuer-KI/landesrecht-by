@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: AVBayJG
 titel: Verordnung zur Ausführung des Bayerischen Jagdgesetzes
-stand: Fassung gültig ab 31.10.2026
-gilt_ab: '2026-10-31'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayAVJG
 ---
 
 # Verordnung zur Ausführung des Bayerischen Jagdgesetzes (AVBayJG)
 
-Stand: Fassung gültig ab 31.10.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayAVJG>
 
@@ -280,7 +280,19 @@ Für die Ausübung der Jagd in Wildparken gelten die einschlägigen Vorschriften
 (2) Die Rechts- und Fachaufsicht über die Kreisgruppen als Prüfstelle und die Entscheidung über Widersprüche gegen Verwaltungsakte der Kreisgruppen obliegen dem Landesjagdverband Bayern – Bayerischer Jagdverband e.V.
 
 <!-- norm id="par12g" -->
-### § 12g (noch nicht in Kraft)
+### § 12g Erlangung und Nachweis der erforderlichen Fachkenntnis zur Ausübung der Jagd mit Fallen
+
+(1) Der Nachweis der erforderlichen Fachkenntnis zur Ausübung der Jagd mit Fallen (Art. 29a Abs. 1 BayJG) gilt als erbracht, wenn die Jägerprüfung in Bayern nach dem 1. Januar 2027 erfolgreich abgelegt oder die Teilnahme an einem Lehrgang für die Fallenjagd nachgewiesen wird.
+
+(2) ¹Der Lehrgang muss sich auf folgende Ausbildungsinhalte erstrecken:
+
+- 1\. gesetzliche Grundlagen der Fallenjagd unter Berücksichtigung der einschlägigen Vorschriften des Tier-, Natur- und Artenschutzes, der Unfallverhütung, des Haftungsrechts sowie der öffentlichen Sicherheit und Ordnung,
+- 2\. Bauart und Funktionsweise der für den Lebend- und Totfang zulässigen Fallen,
+- 3\. Ausübung der Fallenjagd mit praktischer Einweisung in den Gebrauch der Fallen.
+
+²Über ihre Teilnahme erhalten Teilnehmer eine Bestätigung des Veranstalters des Lehrgangs.
+
+(3) ¹Die Leiter der Lehrgänge für die Fallenjagd werden von der Jagdbehörde bestätigt. ²Es dürfen nur geeignete, jagdpachtfähige Inhaber von Jahresjagdscheinen bestätigt werden, die über ausreichende praktische Erfahrungen in der Fallenjagd und über ausreichendes Anschauungsmaterial für die Einweisung in den Gebrauch der Fallen verfügen.
 
 <!-- gliederung id="zuart32abs7nr1und2sowieart32aabs5bayjg" ebene="1" -->
 ## Zu Art. 32 Abs. 7 Nr. 1 und 2 sowie Art. 32a Abs. 5 BayJG:

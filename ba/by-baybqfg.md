@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BayBQFG
 titel: Bayerisches Gesetz über die Feststellung der Gleichwertigkeit ausländischer Berufsqualifikationen
 kurztitel: Bayerisches Berufsqualifikationsfeststellungsgesetz
-stand: Fassung gültig ab 01.01.2021
-gilt_ab: '2021-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBQFG
 ---
 
 # Bayerisches Gesetz über die Feststellung der Gleichwertigkeit ausländischer Berufsqualifikationen (BayBQFG)
 
-Stand: Fassung gültig ab 01.01.2021
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBQFG>
 
@@ -31,7 +31,7 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 
 (2) ¹Dieses Gesetz findet auch Anwendung auf die Feststellung der Gleichwertigkeit mit Abschlüssen, für die die zuständigen Stellen auf Grund der §§ 9, 54, 66, 67 des Berufsbildungsgesetzes (BBiG) oder der §§ 41, 42f, 42r, 42s der Handwerksordnung Regelungen über Aus- und Fortbildungsprüfungen erlassen haben. ²Eine Feststellung der Gleichwertigkeit mit Aus- und Fortbildungsregelungen nach §§ 66, 67 BBiG und §§ 42r, 42s der Handwerksordnung ist nur im persönlichen Anwendungsbereich des § 2 Abs. 1 Satz 1 des Neunten Buches Sozialgesetzbuch eröffnet; maßgebend hierfür ist der Zeitpunkt der Antragstellung.
 
-(3) Dieses Gesetz ist auf alle Personen anwendbar, die im Ausland einen Ausbildungsnachweis erworben haben und darlegen, in Bayern eine ihrer Berufsqualifikation entsprechende Erwerbstätigkeit ausüben zu wollen.
+(3) Dieses Gesetz ist auf alle Personen anwendbar, die im Ausland einen Ausbildungsnachweis erworben haben und darlegen, in Bayern eine ihrer Berufsqualifikation entsprechende oder eine andere Erwerbstätigkeit ausüben zu wollen.
 
 (4) Dieses Gesetz findet vorbehaltlich anderweitiger rechtlicher Regelungen keine Anwendung
 
@@ -80,24 +80,32 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 <!-- norm id="art5" -->
 #### Art. 5 Vorzulegende Unterlagen
 
-(1) Dem Antrag sind folgende Unterlagen beizufügen:
+(1) ¹Dem Antrag sind folgende Unterlagen beizufügen:
 
-- 1\. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten in deutscher Sprache,
+- 1\. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten,
 - 2\. ein Identitätsnachweis,
 - 3\. im Ausland erworbene Ausbildungsnachweise,
 - 4\. Nachweise über einschlägige Berufserfahrung oder sonstige Befähigungsnachweise, sofern diese zur Feststellung der Gleichwertigkeit erforderlich sind,
 - 5\. eine Erklärung, ob und bei welcher Stelle bereits ein Antrag auf Feststellung der Gleichwertigkeit gestellt wurde, sowie
 - 6\. gegebenenfalls ein erteilter Bescheid eines anderen Landes.
 
-(2) ¹Die Unterlagen nach Abs. 1 sind der zuständigen Stelle in Form von Kopien vorzulegen oder elektronisch zu übermitteln. ²Von den Unterlagen nach Abs. 1 Nrn. 3 und 4 sind Übersetzungen in deutscher Sprache vorzulegen. ³Darüber hinaus kann die zuständige Stelle von den Unterlagen nach Abs. 1 Nr. 2 und allen nachgereichten Unterlagen Übersetzungen in deutscher Sprache verlangen. ⁴Die Übersetzungen sind von einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
+²Die Unterlagen sind der zuständigen Stelle in Form von Kopien vorzulegen oder elektronisch zu übermitteln.
 
-(3) Die zuständige Stelle kann abweichend von Abs. 2 Satz 2 auf die Vorlage von Übersetzungen der Unterlagen in deutscher Sprache verzichten oder abweichend von Abs. 2 Satz 4 eine andere Art der Übersetzung zulassen.
+(2) ¹Die Antragstellerin oder der Antragsteller muss von den Unterlagen nach Abs. 1 Übersetzungen wahlweise in deutscher oder englischer Sprache beifügen, soweit sie nicht in deutscher oder englischer Sprache ausgestellt wurden. ²In begründeten Ausnahmefällen kann die zuständige Stelle die Antragstellerin oder den Antragsteller auffordern, innerhalb einer angemessenen Frist Übersetzungen von Unterlagen nach Abs. 1 aus der Ausgangssprache in die deutsche Sprache vorzulegen. ³Übersetzungen müssen von einer Person erstellt sein, die in Deutschland oder im Ausland zum Dolmetschen oder Übersetzen öffentlich bestellt oder beeidigt ist. ⁴Die zuständige Stelle kann auf die Vorlage von Übersetzungen nach Satz 1 verzichten, die Entscheidung ist dabei aktenmäßig zu dokumentieren und zu begründen.
 
-(4) Die zuständige Stelle kann die Antragstellerin oder den Antragsteller auffordern, innerhalb einer angemessenen Frist Informationen zu Inhalt und Dauer der im Ausland absolvierten Berufsbildung sowie zu sonstigen Berufsqualifikationen vorzulegen, soweit dies zur Feststellung der Gleichwertigkeit erforderlich ist.
+(3) ¹Die zuständige Stelle kann abweichend von Abs. 2 Satz 3 eine andere Art der Übersetzung zulassen. ²Abs. 2 Satz 4 gilt entsprechend.
+
+(4) ¹Die zuständige Stelle kann die Antragstellerin oder den Antragsteller auffordern, innerhalb einer angemessenen Frist Informationen zu Inhalt und Dauer der im Ausland absolvierten Berufsbildung sowie zu sonstigen Berufsqualifikationen vorzulegen, soweit dies zur Feststellung der Gleichwertigkeit erforderlich ist. ²Die Abs. 2 und 3 gelten bei nachgeforderten Unterlagen entsprechend.
 
 (5) Bestehen begründete Zweifel an der Echtheit oder der inhaltlichen Richtigkeit der vorgelegten Unterlagen, kann die zuständige Stelle die Antragstellerin oder den Antragsteller auffordern, innerhalb einer angemessenen Frist Originale, beglaubigte Kopien oder weitere geeignete Unterlagen vorzulegen.
 
-(6) ¹Die Antragstellerin oder der Antragsteller hat durch geeignete Unterlagen darzulegen, im Freistaat Bayern eine den Berufsqualifikationen entsprechende Erwerbstätigkeit ausüben zu wollen. ²Geeignete Unterlagen können beispielsweise der Nachweis der Beantragung eines Einreisevisums zur Erwerbstätigkeit, der Nachweis einer Kontaktaufnahme mit potenziellen Arbeitgebern oder ein Geschäftskonzept sein. ³Für Antragstellerinnen oder Antragsteller mit Wohnsitz in einem Mitgliedstaat der Europäischen Union, einem weiteren Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in einem durch Abkommen gleichgestellten Staat (Mitglieds- oder Vertragsstaat) sowie für Staatsangehörige dieser Staaten ist diese Darlegung entbehrlich, sofern keine besonderen Gründe gegen eine entsprechende Absicht sprechen.
+(6) ¹Die Antragstellerin oder der Antragsteller hat durch geeignete Unterlagen darzulegen, im Freistaat Bayern eine den Berufsqualifikationen entsprechende oder eine andere Erwerbstätigkeit ausüben zu wollen. ²Geeignete Unterlagen sind beispielsweise
+
+- 1\. der Nachweis einer Kontaktaufnahme mit potenziellen Arbeitgebern,
+- 2\. ein Geschäftskonzept oder
+- 3\. der Vermerk über eine Standortberatung der Zentralen Servicestelle Berufsanerkennung.
+
+³Für Antragstellerinnen oder Antragsteller mit Wohnsitz in einem Mitgliedstaat der Europäischen Union, einem weiteren Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in einem durch Abkommen gleichgestellten Staat (Mitglieds- oder Vertragsstaat) sowie für Staatsangehörige dieser Staaten ist diese Darlegung entbehrlich, sofern keine besonderen Gründe gegen eine entsprechende Absicht sprechen.
 
 <!-- norm id="art6" -->
 #### Art. 6 Verfahren
@@ -108,7 +116,7 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 
 (3) ¹Die zuständige Stelle muss innerhalb von drei Monaten über die Gleichwertigkeit entscheiden. ²Die Frist beginnt mit Eingang der vollständigen Unterlagen. ³Sie kann einmal angemessen verlängert werden, wenn dies wegen der Besonderheiten der Angelegenheit gerechtfertigt ist. ⁴Die Fristverlängerung ist zu begründen und rechtzeitig mitzuteilen.
 
-(4) ¹In den Fällen von Art. 5 Abs. 4 und 5 ist der Lauf der Frist nach Abs. 3 bis zum Ablauf der von der zuständigen Stelle festgelegten Frist gehemmt. ²Im Fall des Art. 14 ist der Lauf der Frist nach Abs. 3 bis zur Beendigung des sonstigen geeigneten Verfahrens gehemmt.
+(4) ¹In den Fällen von Art. 5 Abs. 2 Satz 2, Abs. 4 und 5 ist der Lauf der Frist nach Abs. 3 bis zum Ablauf der von der zuständigen Stelle festgelegten Frist gehemmt. ²Im Fall des Art. 14 ist der Lauf der Frist nach Abs. 3 bis zur Beendigung des sonstigen geeigneten Verfahrens gehemmt.
 
 (5) Der Antrag soll abgelehnt werden, soweit die Gleichwertigkeit im Rahmen anderer Verfahren oder durch Rechtsvorschrift bereits festgestellt ist.
 
@@ -178,9 +186,9 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 <!-- norm id="art12" -->
 #### Art. 12 Vorzulegende Unterlagen
 
-(1) Zur Bewertung der Gleichwertigkeit sind Anträgen nach Art. 9 folgende Unterlagen beizufügen:
+(1) ¹Zur Bewertung der Gleichwertigkeit sind Anträgen nach Art. 9 folgende Unterlagen beizufügen:
 
-- 1\. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten in deutscher Sprache,
+- 1\. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten,
 - 2\. ein Identitätsnachweis,
 - 3\. im Ausland erworbene Ausbildungsnachweise,
 - 4\. Nachweise über einschlägige Berufserfahrungen und sonstige Befähigungsnachweise, sofern diese zur Feststellung der Gleichwertigkeit erforderlich sind,
@@ -188,15 +196,23 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 - 6\. eine Erklärung, ob und bei welcher Stelle bereits ein Antrag auf Feststellung der Gleichwertigkeit gestellt wurde, sowie
 - 7\. gegebenenfalls ein erteilter Bescheid eines anderen Landes.
 
-(2) ¹Die Unterlagen nach Abs. 1 sind der zuständigen Stelle in Form von Kopien vorzulegen oder elektronisch zu übermitteln. ²Von den Unterlagen nach Abs. 1 Nr. 3 bis 5 sind Übersetzungen in deutscher Sprache vorzulegen. ³Darüber hinaus kann die zuständige Stelle von den Unterlagen nach Abs. 1 Nr. 2 und allen nachgereichten Unterlagen Übersetzungen in deutscher Sprache verlangen. ⁴Die Übersetzungen sind von einer öffentlich bestellten oder beeidigten Übersetzerin oder einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
+²Die Unterlagen sind der zuständigen Stelle in Form von Kopien vorzulegen oder elektronisch zu übermitteln.
 
-(3) Die zuständige Stelle kann abweichend von Abs. 2 Satz 2 auf die Vorlage von Übersetzungen der Unterlagen in deutscher Sprache verzichten oder abweichend von Abs. 2 Satz 4 eine andere Art der Übersetzung zulassen.
+(2) ¹Die Antragstellerin oder der Antragsteller muss von den Unterlagen nach Abs. 1 Übersetzungen wahlweise in deutscher oder englischer Sprache beifügen, soweit sie nicht in deutscher oder englischer Sprache ausgestellt wurden. ²In begründeten Ausnahmefällen kann die zuständige Stelle die Antragstellerin oder den Antragsteller auffordern, innerhalb einer angemessenen Frist Übersetzungen von Unterlagen nach Abs. 1 aus der Ausgangssprache in die deutsche Sprache vorzulegen. ³Übersetzungen müssen von einer Person erstellt sein, die in Deutschland oder im Ausland zum Dolmetschen oder Übersetzen öffentlich bestellt oder beeidigt ist. ⁴Die zuständige Stelle kann auf die Vorlage von Übersetzungen nach Satz 1 verzichten, die Entscheidung ist dabei aktenmäßig zu dokumentieren und zu begründen.
 
-(4) ¹Die zuständige Stelle kann die Antragstellerin oder den Antragsteller auffordern, innerhalb einer angemessenen Frist Informationen zu Inhalt und Dauer der im Ausland absolvierten Berufsbildung sowie zu sonstigen Berufsqualifikationen vorzulegen, soweit dies zur Bewertung der Gleichwertigkeit erforderlich ist. ²Soweit die Berufsbildung in einem Mitglieds- oder Vertragsstaat absolviert wurde, kann sich die zuständige Stelle an die zuständige Stelle des Ausbildungsstaates wenden.
+(3) ¹Die zuständige Stelle kann abweichend von Abs. 2 Satz 3 eine andere Art der Übersetzung zulassen. ²Abs. 2 Satz 4 gilt entsprechend.
+
+(4) ¹Die zuständige Stelle kann die Antragstellerin oder den Antragsteller auffordern, innerhalb einer angemessenen Frist Informationen zu Inhalt und Dauer der im Ausland absolvierten Berufsbildung sowie zu sonstigen Berufsqualifikationen vorzulegen, soweit dies zur Bewertung der Gleichwertigkeit erforderlich ist. ²Soweit die Berufsbildung in einem Mitglieds- oder Vertragsstaat absolviert wurde, kann sich die zuständige Stelle an die zuständige Stelle des Ausbildungsstaates wenden. ³Die Abs. 2 und 3 gelten bei nachgeforderten Unterlagen entsprechend.
 
 (5) ¹Bestehen begründete Zweifel an der Echtheit oder der inhaltlichen Richtigkeit der vorgelegten Unterlagen, kann die zuständige Stelle die Antragstellerin oder den Antragsteller auffordern, innerhalb einer angemessenen Frist Originale, beglaubigte Kopien oder weitere geeignete Unterlagen vorzulegen. ²Bei Unterlagen, die in einem Mitglieds- oder Vertragsstaat ausgestellt oder anerkannt wurden, kann sich die zuständige Stelle im Fall begründeter Zweifel an der Echtheit der Unterlagen an die zuständige Stelle des Ausbildungs- oder Anerkennungsstaats wenden. ³Im Fall begründeter Zweifel und soweit unbedingt geboten, kann die zuständige Stelle daneben die Antragstellerin oder den Antragsteller auch auffordern, beglaubigte Kopien vorzulegen. ⁴Eine Aufforderung nach Satz 3 hemmt nicht den Fristlauf nach Art. 13 Abs. 2.
 
-(6) ¹Die Antragstellerin oder der Antragsteller hat durch geeignete Unterlagen darzulegen, im Freistaat Bayern eine ihren Berufsqualifikationen entsprechende Erwerbstätigkeit ausüben zu wollen. ²Geeignete Unterlagen können beispielsweise der Nachweis der Beantragung eines Einreisevisums zur Erwerbstätigkeit, der Nachweis einer Kontaktaufnahme mit potenziellen Arbeitgebern oder ein Geschäftskonzept sein. ³Für Antragstellerinnen oder Antragsteller mit Wohnsitz in einem Mitglieds- oder Vertragsstaat sowie für Staatsangehörige dieser Staaten ist diese Darlegung entbehrlich, sofern keine besonderen Gründe gegen eine entsprechende Absicht sprechen.
+(6) ¹Die Antragstellerin oder der Antragsteller hat durch geeignete Unterlagen darzulegen, im Freistaat Bayern eine ihren Berufsqualifikationen entsprechende oder eine andere Erwerbstätigkeit ausüben zu wollen. ²Geeignete Unterlagen sind beispielsweise
+
+- 1\. der Nachweis einer Kontaktaufnahme mit potenziellen Arbeitgebern,
+- 2\. ein Geschäftskonzept oder
+- 3\. der Vermerk über eine Standortberatung der Zentralen Servicestelle Berufsanerkennung.
+
+³Für Antragstellerinnen oder Antragsteller mit Wohnsitz in einem Mitglieds- oder Vertragsstaat sowie für Staatsangehörige dieser Staaten ist diese Darlegung entbehrlich, sofern keine besonderen Gründe gegen eine entsprechende Absicht sprechen.
 
 <!-- norm id="art13" -->
 #### Art. 13 Verfahren
@@ -205,7 +221,7 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 
 (2) ¹Die zuständige Stelle muss innerhalb von drei Monaten über die Gleichwertigkeit entscheiden. ²Die Frist beginnt mit Eingang der vollständigen Unterlagen. ³Sie kann einmal angemessen verlängert werden, wenn dies wegen der Besonderheiten der Angelegenheit gerechtfertigt ist. ⁴Für Antragsteller, die ihren Ausbildungsnachweis in einem Mitglieds- oder Vertragsstaat erworben haben oder deren Ausbildungsnachweise in einem dieser genannten Staaten anerkannt wurden, kann die Fristverlängerung nach Satz 3 höchstens einen Monat betragen. ⁵Die Fristverlängerung ist zu begründen und rechtzeitig mitzuteilen.
 
-(3) ¹In den Fällen von Art. 12 Abs. 4 und 5 Satz 1 ist der Lauf der Frist nach Abs. 2 bis zum Ablauf der von der zuständigen Stelle festgelegten Frist gehemmt. ²Im Fall des Art. 14 ist der Lauf der Frist nach Abs. 2 bis zur Beendigung des sonstigen geeigneten Verfahrens gehemmt.
+(3) ¹In den Fällen von Art. 12 Abs. 2 Satz 2, Abs. 4 und 5 Satz 1 ist der Lauf der Frist nach Abs. 2 bis zum Ablauf der von der zuständigen Stelle festgelegten Frist gehemmt. ²Im Fall des Art. 14 ist der Lauf der Frist nach Abs. 2 bis zur Beendigung des sonstigen geeigneten Verfahrens gehemmt.
 
 (4) ¹Die zuständige Stelle richtet sich nach dem jeweiligen Fachrecht. ²In den Geschäftsbereichen der Staatsministerien für Unterricht und Kultus und für Wissenschaft und Kunst ist zuständige Stelle im Sinn dieses Abschnitts, soweit nicht durch das jeweilige Fachrecht bestimmt, für Fachsportlehrerinnen und Fachsportlehrer im freien Beruf mit staatlicher Prüfung die Technische Universität München, für schulische Berufsaus- und Fortbildungsabschlüsse die jeweilige Regierung.
 
@@ -231,9 +247,17 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 <!-- norm id="art13c" -->
 #### Art. 13c Partieller Zugang
 
-(1) Liegen sämtliche Voraussetzungen des Art. 4f der Richtlinie 2005/36/EG vor, so gewährt die zuständige Stelle gemäß den Vorgaben dieses Artikels auf Antrag und auf Einzelfallbasis einen partiellen Zugang zu einer reglementierten Berufstätigkeit.
+(1) ¹Im Verfahren nach Art. 13 gewährt die zuständige Stelle auf Antrag einen partiellen Zugang zu einer im Freistaat Bayern reglementierten beruflichen Tätigkeit, wenn
 
-(2) ¹Die Berufsbezeichnung ist in deutscher Sprache zu führen. ²Gegenüber dem Empfänger der Dienstleistung ist der Umfang der beruflichen Tätigkeit eindeutig anzugeben.
+- 1\. die Antragstellerin oder der Antragsteller ohne Einschränkung qualifiziert und berechtigt ist, diese berufliche Tätigkeit in einem Mitglieds- oder Vertragsstaat auszuüben,
+- 2\. die wesentlichen Unterschiede zwischen der beruflichen Tätigkeit nach Nr. 1 und demjenigen in Bayern reglementierten Beruf, unter den diese Tätigkeit fällt, so umfangreich sind, dass die Anwendung von Ausgleichsmaßnahmen nach Art. 11 der Anforderung an die Antragstellerin oder den Antragsteller gleichkäme, die vollständige Berufsausbildung zu dem im Freistaat Bayern reglementierten Beruf zu durchlaufen, und
+- 3\. sich die berufliche Tätigkeit nach Nr. 1 objektiv von anderen Tätigkeiten trennen lässt, die unter den in Nr. 2 genannten Beruf fallen; dabei berücksichtigt die zuständige Stelle, ob diese berufliche Tätigkeit im Herkunftsmitgliedstaat eigenständig ausgeübt werden kann.
+
+²Über diese Möglichkeit informiert die zuständige Stelle die Antragstellerin oder den Antragsteller.
+
+(2) Die zuständige Stelle kann den partiellen Zugang verweigern, wenn dies durch zwingende Gründe des Allgemeininteresses gerechtfertigt und geeignet ist, die Erreichung des mit der Verweigerung verfolgten Ziels zu gewährleisten, und nicht über das hinausgeht, was zur Erreichung dieses Ziels erforderlich ist.
+
+(3) ¹Die berufliche Tätigkeit wird unter der Berufsbezeichnung des Staates ausgeübt, in dem die Qualifikation nach Abs. 1 Satz 1 Nr. 1 erworben wurde. ²Die Berufsbezeichnung ist zu ergänzen um den Namen dieses Staates sowie die eindeutige Bezeichnung der Tätigkeit, auf die die Erlaubnis zur partiellen Berufsausübung beschränkt ist.
 
 <!-- gliederung id="teil2-abschnitt3" ebene="2" -->
 ### Abschnitt 3 Gemeinsame Vorschriften

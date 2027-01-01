@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: AGSG
 titel: Gesetz zur Ausführung der Sozialgesetze
-stand: Fassung gültig ab 01.08.2026
-gilt_ab: '2026-08-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayAGSG
 ---
 
 # Gesetz zur Ausführung der Sozialgesetze (AGSG)
 
-Stand: Fassung gültig ab 01.08.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayAGSG>
 
@@ -147,14 +147,12 @@ Das für den Sitz des Unternehmens zuständige Oberversicherungsamt entscheidet 
 ### Abschnitt 1 Allgemeine Bestimmungen
 
 <!-- norm id="art12" -->
-#### Art. 12 Geltungsbereich
-
-Die Vorschriften des Teils 7 gelten nicht für Kindertageseinrichtungen im Sinn des Bayerischen Kinderbildungs- und -betreuungsgesetzes (BayKiBiG) und Kindertagespflege mit Ausnahme der Art. 24, 40, 42, 45 Abs. 2, Art. 45a, 45b, 46, 47, 53, 64 und 66 sowie der Bestimmungen über die Träger der öffentlichen Jugendhilfe.
+#### Art. 12 (aufgehoben)
 
 <!-- norm id="art13" -->
 #### Art. 13 Vorrang der freien Jugendhilfe
 
-¹Die Träger der öffentlichen Jugendhilfe haben zur Erfüllung der ihnen nach § 2 Abs. 2 des Achten Buches Sozialgesetzbuch (SGB VIII) obliegenden Leistungen darauf hinzuwirken, dass die Träger der freien Jugendhilfe die erforderlichen Einrichtungen, Dienste und Veranstaltungen bereitstellen und betreiben. ²Soweit Träger der freien Jugendhilfe dazu auch mit öffentlicher Förderung nach § 74 SGB VIII nicht bereit oder nicht in der Lage sind, haben die Träger der öffentlichen Jugendhilfe dafür selbst Sorge zu tragen.
+¹Die Träger der öffentlichen Jugendhilfe haben zur Erfüllung der ihnen nach § 2 Abs. 2 des Achten Buches Sozialgesetzbuch (SGB VIII) obliegenden Leistungen mit Ausnahme der Leistungen nach § 2 Abs. 2 Nr. 3 SGB VIII darauf hinzuwirken, dass die Träger der freien Jugendhilfe die erforderlichen Einrichtungen, Dienste und Veranstaltungen bereitstellen und betreiben. ²Soweit Träger der freien Jugendhilfe dazu auch mit öffentlicher Förderung nach § 74 SGB VIII nicht bereit oder nicht in der Lage sind, haben die Träger der öffentlichen Jugendhilfe dafür selbst Sorge zu tragen.
 
 <!-- norm id="art14" -->
 #### Art. 14 Aufsicht und Eingaben
@@ -277,7 +275,7 @@ Die Vorschriften des Teils 7 gelten nicht für Kindertageseinrichtungen im Sinn 
 <!-- norm id="art24" -->
 ##### Art. 24 Überörtlicher Träger
 
-(1) ¹Überörtlicher Träger der Jugendhilfe im Sinn des § 69 Abs. 1 SGB VIII ist der Freistaat Bayern. ²Die Aufgaben des überörtlichen Trägers werden durch das Landesjugendamt wahrgenommen, soweit dieses Gesetz nichts anderes bestimmt. ³Abweichend von Satz 2 nehmen Kreisverwaltungsbehörden für den Bereich der Kindertageseinrichtungen im Sinn des Bayerischen Kinderbildungs- und -betreuungsgesetzes die Aufgaben nach den §§ 45 bis 48a SGB VIII wahr, im Fall der Trägerschaft der kreisfreien Gemeinden und der Landkreise die Regierungen.
+(1) ¹Überörtlicher Träger der Jugendhilfe im Sinn des § 69 Abs. 1 SGB VIII ist der Freistaat Bayern. ²Die Aufgaben des überörtlichen Trägers werden durch das Landesjugendamt wahrgenommen, soweit dieses Gesetz nichts anderes bestimmt.
 
 (2) ¹Der überörtliche Träger ist auch zuständig für die Förderung der überregionalen Tätigkeiten der Jugendorganisationen der politischen Parteien auf dem Gebiet der Jugendarbeit sowie für die Wahrnehmung der Aufgaben nach § 9a SGB VIII. ²In Abweichung von § 85 SGB VIII ist auch der überörtliche Träger sachlich zuständig für die Gewährung von Leistungen nach § 16 SGB VIII, soweit ein landesweites Angebot in Form von Elternbriefen über das Internet zur Verfügung gestellt wird. ³Die sachliche Zuständigkeit der örtlichen Träger bleibt unberührt.
 
@@ -425,7 +423,7 @@ zu fördern, soweit dies zur Sicherung eines bedarfsgerechten Angebots für die 
 
 (1) ¹Die Pflegeerlaubnis nach § 44 Abs. 1 SGB VIII ist schriftlich oder zur Niederschrift beim Jugendamt zu beantragen. ²Sie ist schriftlich zu erteilen und gilt nur für die in ihr bezeichneten Kinder und Jugendlichen.
 
-(2) ¹Die Pflegeerlaubnis soll bei gleich geeigneten Personen vorzugsweise Eheleuten, sie kann auch Einzelpersonen erteilt werden. ²Der Altersunterschied zwischen Pflegepersonen und dem Kind oder dem oder der Jugendlichen soll einem Eltern-Kind-Verhältnis entsprechen.
+(2) ¹Die Pflegeerlaubnis soll bei gleich geeigneten Personen vorzugsweise Eheleuten oder Lebenspartnern nach dem Lebenspartnerschaftsgesetz (LPartG) erteilt werden, sie kann auch Einzelpersonen erteilt werden. ²Der Altersunterschied zwischen Pflegepersonen und dem Kind oder dem oder der Jugendlichen soll einem Eltern-Kind-Verhältnis entsprechen.
 
 <!-- norm id="art35" -->
 ##### Art. 35 Versagungsgründe
@@ -456,7 +454,7 @@ zu fördern, soweit dies zur Sicherung eines bedarfsgerechten Angebots für die 
 
 (1) Eine Pflegeperson, die der Erlaubnis nach § 44 Abs. 1 SGB VIII bedarf, ist insbesondere verpflichtet, dem für den gewöhnlichen Aufenthalt der Pflegeperson zuständigen Jugendamt jeden Wohnungswechsel sowie das Auftreten ansteckender oder sonstiger Krankheiten, die das Wohl des Kindes oder des oder der Jugendlichen nicht nur unerheblich gefährden können, unverzüglich mitzuteilen.
 
-(2) ¹Ist einer verheirateten Pflegeperson die Pflegeerlaubnis erteilt, hat sie dem Jugendamt unverzüglich mitzuteilen, wenn ein Ehepartner oder eine Ehepartnerin Klage auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe erhebt. ²Stirbt ein Ehepartner oder eine Ehepartnerin, so hat der überlebende Ehegatte oder die überlebende Ehegattin dies dem Jugendamt unverzüglich mitzuteilen.
+(2) ¹Ist einer verheirateten Pflegeperson die Pflegeerlaubnis erteilt, hat sie dem Jugendamt unverzüglich mitzuteilen, wenn ein Ehepartner oder eine Ehepartnerin Klage auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe erhebt. ²Stirbt ein Ehepartner oder eine Ehepartnerin, so hat der überlebende Ehegatte oder die überlebende Ehegattin dies dem Jugendamt unverzüglich mitzuteilen. ³Die Sätze 1 und 2 gelten entsprechend für Lebenspartnerschaften nach dem Lebenspartnerschaftsgesetz (LPartG).
 
 (3) ¹Abs. 1 und 2 gelten auch für erlaubnisfreie Pflegeverhältnisse, wenn Hilfe zur Erziehung nach § 32 Satz 2 oder § 33 oder Eingliederungshilfe nach § 35a Abs. 2 Nr. 3 SGB VIII geleistet wird. ²Die Mitteilung ist in diesen Fällen gegenüber dem für die Leistungsgewährung zuständigen Jugendamt abzugeben. ³Hat auf Grund einer Vereinbarung mit dem zuständigen Jugendamt ein anerkannter Träger der freien Jugendhilfe eine Kindertagespflegestelle vermittelt, so ist die Mitteilung abweichend von Satz 2 gegenüber diesem Träger der freien Jugendhilfe abzugeben. ⁴Ergeben sich auf Grund der Mitteilung Anhaltspunkte für eine Gefährdung des Wohls des in der Tagespflegestelle betreuten Kindes, die vom anerkannten Träger der freien Jugendhilfe nicht abgewendet werden kann, so hat dieser das Jugendamt unverzüglich zu unterrichten.
 
@@ -478,7 +476,7 @@ Das Jugendamt hat ungeeigneten Personen und Vereinigungen die Vermittlung von Pf
 ¹Das Jugendamt kann einer ungeeigneten Person, die nach § 43 Abs. 1 SGB VIII oder § 44 Abs. 1 Satz 2 SGB VIII keiner Erlaubnis bedarf, untersagen, ein Kind oder einen Jugendlichen oder eine Jugendliche in ihrer Familie regelmäßig zu betreuen oder ihm oder ihr Unterkunft zu gewähren. ²Das gleiche gilt, wenn eine Pflegeerlaubnis wegen eines Versagungsgrundes nach Art. 35 verweigert werden müsste.
 
 <!-- gliederung id="teil7-abschnitt3-unterabschnitt2" ebene="3" -->
-#### Unterabschnitt 2 Pflegevereinbarung
+#### Unterabschnitt 2 Pflegevereinbarung und Pflegegeld bei Vollzeitpflege
 
 <!-- norm id="art41" -->
 ##### Art. 41 Pflegevereinbarung
@@ -490,90 +488,91 @@ Das Jugendamt hat ungeeigneten Personen und Vereinigungen die Vermittlung von Pf
 (3) ¹Auf Verlangen soll das Jugendamt die Personensorgeberechtigten und die Pflegeperson auch beraten und beim Abschluss einer Pflegevereinbarung unterstützen, wenn ein Pflegeverhältnis weder im Rahmen von Hilfe zur Erziehung noch im Rahmen von Eingliederungshilfe für junge Menschen mit einer seelischen Behinderung begründet wird. ²Über die Regelungen nach Abs. 2 Satz 1 hinaus soll die Pflegevereinbarung Regelungen enthalten über die Sicherstellung des Lebensbedarfs des Kindes oder des oder der Jugendlichen während der Pflege, die Kosten der Erziehung und eventuell gesondert zu ersetzende Aufwendungen.
 
 <!-- norm id="art41a" -->
-##### Art. 41a Pflegegeld bei Vollzeitpflege (noch nicht in Kraft)
+##### Art. 41a Pflegegeld bei Vollzeitpflege
 
-<!-- gliederung id="teil7-abschnitt3-unterabschnitt3" ebene="3" -->
-#### Unterabschnitt 3 Finanzielle Leistungen, Zuständigkeiten
+Zuständige Behörden für die Festsetzung der Pauschalbeträge nach § 39 Abs. 5 Satz 1 und nach § 41 Abs. 2 in Verbindung mit § 39 Abs. 5 Satz 1 SGB VIII sind die Jugendämter.
+
+<!-- gliederung id="teil7-abschnitt4" ebene="2" -->
+### Abschnitt 4 Schutz und Förderung von Kindern in Kindertagespflege
 
 <!-- norm id="art42" -->
-##### Art. 42 Kindertagespflege
+#### Art. 42 Pflegeerlaubnis, Großtagespflege
+
+¹Im Rahmen der Kindertagespflege nach § 22 Abs. 1 Satz 2 bis 5 SGB VIII ist ein Zusammenschluss von bis zu drei Kindertagespflegepersonen (Großtagespflege) möglich, wenn nicht mehr als zehn Kinder gleichzeitig anwesend sind. ²Sofern eine der Voraussetzungen nach Satz 1 überschritten wird, finden die Vorgaben für Kindertageseinrichtungen Anwendung.
+
+<!-- norm id="art43" -->
+#### Art. 43 Vermittlung, laufende Geldleistung
 
 (1) Als Vermittlung im Sinn des § 23 Abs. 1 SGB VIII gilt auch eine Vermittlung durch einen anerkannten Träger der freien Jugendhilfe, der auf Grund einer Vereinbarung mit dem Träger der öffentlichen Jugendhilfe eine Stelle zur Vermittlung von Kindertagespflege eingerichtet hat.
 
-(2) Die laufende Geldleistung nach § 23 Abs. 1 und 2 SGB VIII soll in einem monatlichen Pauschalbetrag gewährt werden.
+(2) Für die Festsetzung der laufenden Geldleistung nach § 23 SGB VIII sind die Jugendämter zuständig.
 
-(3) Zuständige Behörden für die Festsetzung der Pauschalbeträge für Kindertagespflege sind die Jugendämter.
-
-(4) Die Staatsregierung wird ermächtigt, durch Rechtsverordnung Mindestsätze für die Pauschalbeträge nach Abs. 2 festzulegen; dabei können bei Bedarf örtliche Unterschiede berücksichtigt werden.
-
-<!-- norm id="art43" -->
-##### Art. 43 Vollzeitpflege
-
-(1) Zuständige Behörden für die Festsetzung der Pauschalbeträge nach § 39 Abs. 5 Satz 1 und nach § 41 Abs. 2 in Verbindung mit § 39 Abs. 5 Satz 1 SGB VIII sind die Jugendämter.
-
-(2) Art. 42 Abs. 4 gilt entsprechend.
-
-<!-- gliederung id="teil7-abschnitt4" ebene="2" -->
-### Abschnitt 4 Schutz und Förderung von Kindern und Jugendlichen in Einrichtungen
+<!-- gliederung id="teil7-abschnitt5" ebene="2" -->
+### Abschnitt 5 Schutz und Förderung von Kindern und Jugendlichen in Einrichtungen
 
 <!-- norm id="art44" -->
-#### Art. 44 Rechtsverordnung
+#### Art. 44 Erweiterung der Betriebserlaubnispflicht bei Einrichtungen ohne Gebäudebezug
 
-Die Staatsregierung kann durch Rechtsverordnung die Mindestvoraussetzungen festlegen, die erfüllt sein müssen, damit das Wohl von Kindern und Jugendlichen in nach § 45 SGB VIII erlaubnispflichtigen Einrichtungen oder in sonstigen Wohnformen im Sinn des § 48a SGB VIII gewährleistet ist.
+¹Kindertageseinrichtungen im Sinn des Bayerischen Kinderbildungs- und -betreuungsgesetzes (BayKiBiG) und Einrichtungen nach § 45a SGB VIII ohne Gebäudebezug bedürfen einer Betriebserlaubnis. ²Die §§ 45 bis 48 SGB VIII sowie § 90 Abs. 3 SGB VIII gelten entsprechend.
 
 <!-- norm id="art45" -->
-#### Art. 45 Zuständigkeit für die Aufsicht
+#### Art. 45 Zuständigkeit
 
 (1) ¹Zuständige Behörden für die Aufgaben nach §§ 45 bis 48a SGB VIII sind die Regierungen. ²Die Aufgaben des überörtlichen Trägers der Jugendhilfe nach § 85 Abs. 2 Nr. 2 bis 5 und 7 SGB VIII werden, soweit sie sich auf die Anregung, Planung und den Betrieb einzelner erlaubnispflichtiger Einrichtungen und die damit zusammenhängenden Beratungsaufgaben beziehen, von den Regierungen wahrgenommen.
 
-(2) Für Kindertageseinrichtungen im Sinn des Bayerischen Kinderbildungs- und -betreuungsgesetzes und des § 45 SGB VIII nehmen die nach Art. 29 Abs. 1 Satz 2 BayKiBiG zuständigen Behörden die Meldungen nach § 47 SGB VIII entgegen.
+(2) Abweichend hiervon nehmen die Kreisverwaltungsbehörden für den Bereich der Kindertageseinrichtungen im Sinn des Art. 44 Satz 1 und nach § 45a SGB VIII die Aufgaben nach den §§ 45 bis 48 SGB VIII wahr, soweit diese nicht in der Trägerschaft der kreisfreien Gemeinden und der Landkreise sind.
+
+(3) Das Staatsministerium kann durch Rechtsverordnung die Mindestvoraussetzungen festlegen, die erfüllt sein müssen, damit das Wohl von Kindern und Jugendlichen in nach § 45 SGB VIII und nach Art. 44 Satz 1 erlaubnispflichtigen Einrichtungen oder in sonstigen Wohnformen im Sinn des § 48a SGB VIII gewährleistet ist.
 
 <!-- norm id="art45a" -->
-#### Art. 45a Geltendmachung des Rechtsanspruchs auf Förderung in einer Tageseinrichtung oder in Kindertagespflege bis zum Schuleintritt
+#### Art. 45a (aufgehoben)
+
+<!-- norm id="art45b" -->
+#### Art. 45b (aufgehoben)
+
+<!-- norm id="art46" -->
+#### Art. 46 Untersagung des Betriebs einer Einrichtung
+
+Wird eine Einrichtung im Sinn des § 45a SGB VIII, des Art. 44 Satz 1 oder eine sonstige Wohnform im Sinn des § 48a Abs. 1 SGB VIII ohne die erforderliche Erlaubnis betrieben, so kann die für die Erteilung der Erlaubnis zuständige Behörde den weiteren Betrieb der Einrichtung oder der sonstigen Wohnform ganz oder teilweise untersagen.
+
+<!-- norm id="art47" -->
+#### Art. 47 Erteilung von Auskünften
+
+Der Träger einer Einrichtung im Sinn des § 45a SGB VIII, des Art. 44 Satz 1 oder einer sonstigen Wohnform im Sinn des § 48a Abs. 1 SGB VIII und deren Leiter oder Leiterin sind verpflichtet, der nach Art. 45 zuständigen Behörde auf Verlangen die für den Vollzug der §§ 45 bis 48a SGB VIII erforderlichen Auskünfte zu erteilen.
+
+<!-- norm id="art48" -->
+#### Art. 48 Antragstellung, Mitwirkung des Jugendamts
+
+(1) ¹Das Jugendamt, in dessen Bereich die nach § 45 Abs. 1 Satz 1 SGB VIII erlaubnispflichtige Einrichtung oder die sonstige Wohnform im Sinn des § 48a Abs. 1 SGB VIII gelegen ist, hat die für die Erteilung der Betriebserlaubnis zuständige Behörde bei ihren Aufgaben nach den §§ 45 bis 48a SGB VIII zu unterstützen und insbesondere auf deren Aufforderung fachliche Stellungnahmen abzugeben. ²Art. 47 gilt entsprechend.
+
+(2) ¹Anträge auf Erteilung einer Erlaubnis nach § 45 Abs. 1 Satz 1 SGB VIII sind an die für die Erteilung der Erlaubnis zuständige Behörde zu richten. ²Dem Jugendamt, in dessen Landkreis oder in dessen kreisfreier Gemeinde die betriebserlaubnispflichtige Einrichtung oder die sonstige Wohnform im Sinn des § 48a Abs. 1 SGB VIII gelegen ist, sind die Antragsunterlagen hierbei ebenfalls nachrichtlich zu übermitteln, soweit die Trägerschaft für die Einrichtung nicht bei dem Landkreis oder der kreisfreien Gemeinde liegt. ³Die Übermittlung an das Jugendamt kann bei Bereitschaft der nach Art. 45 zuständigen Behörde auch über diese erfolgen. ⁴Das Jugendamt gibt, sofern aus eigener Sicht erforderlich, seine Stellungnahme innerhalb von acht Wochen nach Antragseingang gegenüber der für die Betriebserlaubnis zuständigen Behörde ab. ⁵Erfolgt in dieser Frist keine Stellungnahme des Jugendamts, ist davon auszugehen, dass eine solche aus Sicht des Jugendamts nicht erforderlich ist.
+
+(3) ¹Der Träger einer erlaubnispflichtigen Einrichtung oder einer sonstigen Wohnform im Sinn des § 48a Abs. 1 SGB VIII hat die Meldungen nach § 47 SGB VIII gegenüber der für die Erteilung der Betriebserlaubnis zuständigen Behörde und dem Jugendamt abzugeben, in dessen Bereich die Einrichtung oder die sonstige Wohnform gelegen ist. ²Bei Trägerschaft der kreisfreien Gemeinde oder des Landkreises hat die Meldung an die für die Erteilung der Betriebserlaubnis zuständige Behörde zu erfolgen.
+
+(4) Die Abs. 1 bis 3 gelten nicht für den Bereich der Kindertageseinrichtungen im Sinn des Art. 44 Satz 1 und nach § 45a SGB VIII.
+
+<!-- norm id="art49" -->
+#### Art. 49 Festsetzung des Barbetrags
+
+Zuständige Behörde im Sinn des § 39 Abs. 2 Satz 3 und des § 41 Abs. 2 in Verbindung mit § 39 Abs. 2 Satz 3 SGB VIII ist das Staatsministerium.
+
+<!-- gliederung id="teil7-abschnitt6" ebene="2" -->
+### Abschnitt 6 Rechtsanspruch
+
+<!-- norm id="art49a" -->
+#### Art. 49a Geltendmachung des Rechtsanspruchs auf Förderung in einer Tageseinrichtung oder in Kindertagespflege bis zum Schuleintritt
 
 Der Anspruch nach § 24 Abs. 2 und 3 SGB VIII ist beim örtlichen Träger der öffentlichen Jugendhilfe grundsätzlich mindestens drei Monate vor der beabsichtigten Inanspruchnahme der Leistung nach § 24 Abs. 2 und 3 SGB VIII geltend zu machen.
 
-<!-- norm id="art45b" -->
-#### Art. 45b Geltendmachung des Rechtsanspruchs auf ganztägige Bildung und Betreuung von Kindern im Grundschulalter
+<!-- norm id="art49b" -->
+#### Art. 49b Geltendmachung des Rechtsanspruchs auf ganztägige Bildung und Betreuung von Kindern im Grundschulalter
 
 (1) ¹Der Anspruch nach § 24 Abs. 4 SGB VIII ist beim örtlichen Träger der öffentlichen Jugendhilfe grundsätzlich spätestens bis zum 30. April eines Kalenderjahres geltend zu machen. ²Hierbei ist von den Erziehungsberechtigten anzugeben, welche Schule das Kind besuchen wird und in welchem Umfang die Inanspruchnahme während der Schultage und in den Ferien im Zeitraum ab dem ersten Schultag des kommenden Schuljahres bis zum letzten Werktag vor dem ersten Schultag des darauffolgenden Schuljahres beabsichtigt ist. ³Die Bestimmungen zur Schulpflicht gemäß dem Zweiten Teil Abschnitt IV des Bayerischen Gesetzes über das Erziehungs- und Unterrichtswesen (BayEUG) bleiben unberührt.
 
 (2) ¹Der Anspruch besteht ganzjährig, mit Ausnahme von zwanzig Werktagen im Sinne des § 7 Abs. 4 SGB VIII in den Ferien. ²Die förderrechtlichen Bestimmungen zu Schließzeiten nach dem Bayerischen Kinderbildungs- und -betreuungsgesetz und der Kinderbildungsverordnung (AVBayKiBiG) bleiben hiervon unberührt.
 
-<!-- norm id="art46" -->
-#### Art. 46 Untersagung des Betriebs einer Einrichtung
-
-Wird eine Einrichtung im Sinn des § 45a SGB VIII sowie eine Einrichtung nach Art. 9 BayKiBiG oder eine sonstige Wohnform im Sinn des § 48a Abs. 1 SGB VIII ohne die erforderliche Erlaubnis betrieben, so kann die für die Erteilung der Erlaubnis zuständige Behörde den weiteren Betrieb der Einrichtung oder der sonstigen Wohnform ganz oder teilweise untersagen.
-
-<!-- norm id="art47" -->
-#### Art. 47 Erteilung von Auskünften
-
-Der Träger einer Einrichtung im Sinn des § 45a SGB VIII oder des Art. 9 BayKiBiG oder einer sonstigen Wohnform im Sinn des § 48a Abs. 1 SGB VIII und deren Leiter oder Leiterin sind verpflichtet, der nach Art. 45 zuständigen Behörde auf Verlangen die für den Vollzug der §§ 45 bis 48a SGB VIII erforderlichen Auskünfte zu erteilen.
-
-<!-- norm id="art48" -->
-#### Art. 48 Mitwirkung des Jugendamts
-
-(1) ¹Das Jugendamt, in dessen Bereich die nach § 45 Abs. 1 Satz 1 SGB VIII erlaubnispflichtige Einrichtung oder die sonstige Wohnform im Sinn des § 48a Abs. 1 SGB VIII gelegen ist, hat die nach Art. 45 zuständige Behörde bei ihren Aufgaben nach den §§ 45 bis 48a SGB VIII zu unterstützen. ²Art. 47 gilt entsprechend.
-
-(2) ¹Anträge auf Erteilung einer Erlaubnis nach § 45 Abs. 1 Satz 1 SGB VIII sind bei dem Jugendamt einzureichen, in dessen Bereich die Einrichtung oder die sonstige Wohnform im Sinn des § 48a Abs. 1 SGB VIII gelegen ist. ²Das Jugendamt legt die Anträge mit seiner Stellungnahme der nach Art. 45 zuständigen Behörde vor.
-
-(3) ¹Der Träger einer erlaubnispflichtigen Einrichtung oder einer sonstigen Wohnform im Sinn des § 48a Abs. 1 SGB VIII hat die Meldungen nach § 47 SGB VIII gegenüber dem Jugendamt abzugeben, in dessen Bereich die Einrichtung oder die sonstige Wohnform gelegen ist. ²Das Jugendamt leitet die Meldungen unverzüglich an die nach Art. 45 zuständige Behörde weiter.
-
-(4) Abs. 1 bis 3 sind nicht anzuwenden, wenn der örtliche Träger der öffentlichen Jugendhilfe selbst Träger der Einrichtung oder der sonstigen Wohnform im Sinn des § 48a Abs. 1 SGB VIII ist.
-
-<!-- norm id="art49" -->
-#### Art. 49 Festsetzung des Barbetrags
-
-¹Zuständige Behörde im Sinn des § 39 Abs. 2 Satz 3 und des § 41 Abs. 2 in Verbindung mit § 39 Abs. 2 Satz 3 SGB VIII ist das Staatsministerium. ²Es setzt die Barbeträge fest.
-
-<!-- norm id="art49a" -->
-#### Art. 49a Geltendmachung des Rechtsanspruchs auf Förderung in einer Tageseinrichtung oder in Kindertagespflege bis zum Schuleintritt (noch nicht in Kraft)
-
-<!-- norm id="art49b" -->
-#### Art. 49b Geltendmachung des Rechtsanspruchs auf ganztägige Bildung und Betreuung von Kindern im Grundschulalter (noch nicht in Kraft)
-
-<!-- gliederung id="teil7-abschnitt5" ebene="2" -->
-### Abschnitt 5 Kosten, Kostenerstattung
+<!-- gliederung id="teil7-abschnitt7" ebene="2" -->
+### Abschnitt 7 Kosten, Kostenerstattung
 
 <!-- norm id="art50" -->
 #### Art. 50 Geltendmachung des Kostenbeitrags
@@ -615,8 +614,8 @@ Der Träger einer Einrichtung im Sinn des § 45a SGB VIII oder des Art. 9 BayKiB
 
 (3) ¹Der Umfang des Erstattungsanspruchs richtet sich nach den für den vorleistenden Träger geltenden Vorschriften. ²Dabei gelten die Grundsätze des Hilfe leistenden Trägers für die Gewährung von Eingliederungshilfe nach den §§ 90 ff. SGB IX oder Jugendhilfe zur Zeit der Hilfegewährung.
 
-<!-- gliederung id="teil7-abschnitt6" ebene="2" -->
-### Abschnitt 6 Jugendschutzbestimmungen
+<!-- gliederung id="teil7-abschnitt8" ebene="2" -->
+### Abschnitt 8 Jugendschutzbestimmungen
 
 <!-- norm id="art54" -->
 #### Art. 54 Mitteilungspflicht
@@ -652,8 +651,8 @@ Die Dienststellen des Staates und der Körperschaften und Anstalten des öffentl
 
 Für den Vollzug des § 4 Abs. 4, des § 5 Abs. 3 und des § 7 JuSchG sind die Jugendämter zuständig.
 
-<!-- gliederung id="teil7-abschnitt7" ebene="2" -->
-### Abschnitt 7 Aufsicht, Zuständigkeiten
+<!-- gliederung id="teil7-abschnitt9" ebene="2" -->
+### Abschnitt 9 Aufsicht, Zuständigkeiten
 
 <!-- norm id="art58" -->
 #### Art. 58 Fachliche Anforderungen an Urkundspersonen
@@ -700,12 +699,12 @@ Einem rechtsfähigen Verein, der die Voraussetzungen nach § 54 Abs. 2 SGB VIII 
 
 (1) Die Staatsregierung wird ermächtigt, durch Rechtsverordnung die Verteilung von unbegleiteten ausländischen Kindern und Jugendlichen einschließlich des dafür nötigen Verfahrens näher zu regeln.
 
-(2) Die Staatsregierung kann die Ermächtigungen nach Art. 23 Abs. 3 Satz 2, Art. 26 Abs. 2 Satz 1, Art. 42 Abs. 4, Art. 43 Abs. 2, Art. 44, Art. 58 und Art. 59 Satz 2 durch Rechtsverordnung auf bestimmte Staatsministerien übertragen.
+(2) Die Staatsregierung kann die Ermächtigungen nach Art. 23 Abs. 3 Satz 2, Art. 26 Abs. 2 Satz 1, Art. 58 und Art. 59 Satz 2 durch Rechtsverordnung auf bestimmte Staatsministerien übertragen.
 
 (3) Das Staatsministerium wird ermächtigt, die Einzelheiten zur Ausgestaltung von Aufgaben und Leistungen gemäß § 13 SGB VIII zielgruppenspezifisch durch Rechtsverordnung festzulegen.
 
-<!-- gliederung id="teil7-abschnitt8" ebene="2" -->
-### Abschnitt 8 Ordnungswidrigkeiten
+<!-- gliederung id="teil7-abschnitt10" ebene="2" -->
+### Abschnitt 10 Ordnungswidrigkeiten
 
 <!-- norm id="art66" -->
 #### Art. 66 Ordnungswidrigkeiten
@@ -1178,17 +1177,7 @@ festzulegen.
 ## Teil 16 Einmalige Integrations-, Asyl- und Digitalisierungspauschale für Kommunen
 
 <!-- norm id="art118" -->
-### Art. 118 Integrationspauschale
-
-(1) ¹Der Freistaat Bayern gewährt den Landkreisen und kreisfreien Gemeinden eine einmalige Integrations-, Asyl- und Digitalisierungspauschale (Integrationspauschale) gemäß der Aufstellung in der Anlage. ²Zuständig für den Vollzug sind die Regierungen.
-
-(2) ¹Die Integrationspauschale ist zu jeweils 15 % für Ausgaben in den Bereichen
-
-- 1\. Integration,
-- 2\. Asyl und
-- 3\. Digitalisierung der unteren Ausländerbehörden
-
-zu verwenden. ²Den verbleibenden Teil ordnen die Landkreise und kreisfreien Gemeinden ihrem Bedarf entsprechend einem oder mehreren der Bereiche zu.
+### Art. 118 (außer Kraft)
 
 <!-- gliederung id="teil17" ebene="1" -->
 ## Teil 17 Vorschriften für den Bereich des Gewalthilfegesetzes
@@ -1208,7 +1197,7 @@ Die finanzielle Ausstattung von Einrichtungen, die von einem nach § 7 GewHG ane
 
 ¹Das Staatsministerium wird ermächtigt, durch Rechtsverordnung zu regeln:
 
-- 1\. Einzelheiten zum Verfahren, zur Verteilung und zum Umfang der staatlichen Finanzierung nach Art. 120,
+- 1\. Einzelheiten zum Verfahren, zur Verteilung und zum Umfang der staatlichen Finanzierung nach Art. 120 und § 5 Abs. 3 GewHG,
 - 2\. Einzelheiten zur Überprüfung der Dauer des Aufenthalts der gewaltbetroffenen Frau durch die Frauenschutzeinrichtung gemäß den Vorgaben des § 4 Abs. 2 GewHG,
 - 3\. Bestimmung der zuständigen Stelle sowie zum Verfahren nach § 4 Abs. 3 GewHG,
 - 4\. Einzelheiten zu den Vorgaben und Aufgaben der Einrichtungen nach § 6 Abs. 6 GewHG,
@@ -1243,124 +1232,4 @@ München, den 8. Dezember 2006
 Dr. Edmund Stoiber
 
 <!-- norm id="anlage" -->
-### Anlage (zu Art. 118 Abs. 1 Satz 1) Auszahlungsbeträge an kreisfreie Städte und Landkreise
-
-| **Nr.** | **Regierungsbezirk / Kreisfreie Stadt / Landkreis** | **Auszahlungsbetrag** |
-|---|---|---|
-| **1.** | **Regierungsbezirk Oberbayern** |  |
-| **1.1** | **Kreisfreie Städte** |  |
-| 1.1.1 | Ingolstadt | 1 702 223,23 € |
-| 1.1.2 | München | 11 429 653,18 € |
-| 1.1.3 | Rosenheim | 592 563,12 € |
-| **1.2** | **Landkreise** |  |
-| 1.2.1 | Altötting | 1 023 798,14 € |
-| 1.2.2 | Bad Tölz-Wolfratshausen | 1 160 869,27 € |
-| 1.2.3 | Berchtesgadener Land | 954 492,51 € |
-| 1.2.4 | Dachau | 1 136 612,30 € |
-| 1.2.5 | Ebersberg | 1 176 270,52 € |
-| 1.2.6 | Eichstätt | 1 276 763,68 € |
-| 1.2.7 | Erding | 1 054 985,67 € |
-| 1.2.8 | Freising | 1 625 216,98 € |
-| 1.2.9 | Fürstenfeldbruck | 2 045 671,13 € |
-| 1.2.10 | Garmisch-Partenkirchen | 1 043 819,77 € |
-| 1.2.11 | Landsberg am Lech | 1 067 691,71 € |
-| 1.2.12 | Miesbach | 839 368,16 € |
-| 1.2.13 | Mühldorf a.Inn | 1 100 804,39 € |
-| 1.2.14 | München | 2 913 531,60 € |
-| 1.2.15 | Neuburg-Schrobenhausen | 921 379,82 € |
-| 1.2.16 | Pfaffenhofen a.d.Ilm | 1 224 399,43 € |
-| 1.2.17 | Rosenheim | 1 836 599,15 € |
-| 1.2.18 | Starnberg | 1 252 506,71 € |
-| 1.2.19 | Traunstein | 1 490 841,07 € |
-| 1.2.20 | Weilheim-Schongau | 1 178 580,71 € |
-| **2.** | **Regierungsbezirk Niederbayern** |  |
-| **2.1** | **Kreisfreie Städte** |  |
-| 2.1.1 | Landshut | 969 893,76 € |
-| 2.1.2 | Passau | 690 746,09 € |
-| 2.1.3 | Straubing | 499 770,59 € |
-| **2.2** | **Landkreise** |  |
-| 2.2.1 | Deggendorf | 1 194 752,02 € |
-| 2.2.2 | Dingolfing-Landau | 778 148,19 € |
-| 2.2.3 | Freyung-Grafenau | 692 671,25 € |
-| 2.2.4 | Kelheim | 948 717,04 € |
-| 2.2.5 | Landshut | 994 920,80 € |
-| 2.2.6 | Passau | 1 690 287,27 € |
-| 2.2.7 | Regen | 635 301,59 € |
-| 2.2.8 | Rottal-Inn | 1 048 825,17 € |
-| 2.2.9 | Straubing-Bogen | 603 729,03 € |
-| **3.** | **Regierungsbezirk Oberpfalz** |  |
-| **3.1** | **Kreisfreie Städte** |  |
-| 3.1.1 | Amberg | 539 813,84 € |
-| 3.1.2 | Regensburg | 2 346 380,55 € |
-| 3.1.3 | Weiden i.d.OPf. | 636 456,69 € |
-| **3.2** | **Landkreise** |  |
-| 3.2.1 | Amberg-Sulzbach | 940 631,39 € |
-| 3.2.2 | Cham | 1 106 194,83 € |
-| 3.2.3 | Neumarkt i.d.OPf. | 1 143 542,87 € |
-| 3.2.4 | Neustadt a.d.Waldnaab | 849 764,01 € |
-| 3.2.5 | Regensburg | 1 705 688,52 € |
-| 3.2.6 | Schwandorf | 1 467 354,16 € |
-| 3.2.7 | Tirschenreuth | 729 249,22 € |
-| **4.** | **Regierungsbezirk Oberfranken** |  |
-| **4.1** | **Kreisfreie Städte** |  |
-| 4.1.1 | Bamberg | 1 723 784,99 € |
-| 4.1.2 | Bayreuth | 836 287,91 € |
-| 4.1.3 | Coburg | 612 969,78 € |
-| 4.1.4 | Hof | 969 123,70 € |
-| **4.2** | **Landkreise** |  |
-| 4.2.1 | Bamberg | 1 136 612,30 € |
-| 4.2.2 | Bayreuth | 698 446,72 € |
-| 4.2.3 | Coburg | 648 007,62 € |
-| 4.2.4 | Forchheim | 1 066 536,61 € |
-| 4.2.5 | Hof | 893 657,57 € |
-| 4.2.6 | Kronach | 524 027,56 € |
-| 4.2.7 | Kulmbach | 679 965,22 € |
-| 4.2.8 | Lichtenfels | 714 233,00 € |
-| 4.2.9 | Wunsiedel i.Fichtelgebirge | 773 527,82 € |
-| **5.** | **Regierungsbezirk Mittelfranken** |  |
-| **5.1** | **Kreisfreie Städte** |  |
-| 5.1.1 | Ansbach | 565 610,93 € |
-| 5.1.2 | Erlangen | 1 109 275,08 € |
-| 5.1.3 | Fürth | 1 279 843,93 € |
-| 5.1.4 | Nürnberg | 6 804 657,59 € |
-| 5.1.5 | Schwabach | 383 876,17 € |
-| **5.2** | **Landkreise** |  |
-| 5.2.1 | Ansbach | 1 358 775,34 € |
-| 5.2.2 | Erlangen-Höchstadt | 951 027,23 € |
-| 5.2.3 | Fürth | 741 185,19 € |
-| 5.2.4 | Neustadt a.d.Aisch-Bad Windsheim | 775 067,94 € |
-| 5.2.5 | Nürnberger Land | 1 282 539,15 € |
-| 5.2.6 | Roth | 957 187,73 € |
-| 5.2.7 | Weißenburg-Gunzenhausen | 879 026,38 € |
-| **6.** | **Regierungsbezirk Unterfranken** |  |
-| **6.1** | **Kreisfreie Städte** |  |
-| 6.1.1 | Aschaffenburg | 957 572,76 € |
-| 6.1.2 | Schweinfurt | 717 313,25 € |
-| 6.1.3 | Würzburg | 1 289 854,75 € |
-| **6.2** | **Landkreise** |  |
-| 6.2.1 | Aschaffenburg | 1 293 705,06 € |
-| 6.2.2 | Bad Kissingen | 882 876,70 € |
-| 6.2.3 | Haßberge | 699 986,84 € |
-| 6.2.4 | Kitzingen | 785 848,82 € |
-| 6.2.5 | Main-Spessart | 1 058 450,96 € |
-| 6.2.6 | Miltenberg | 1 145 468,02 € |
-| 6.2.7 | Rhön-Grabfeld | 703 837,16 € |
-| 6.2.8 | Schweinfurt | 1 100 419,36 € |
-| 6.2.9 | Würzburg | 1 254 046,84 € |
-| **7.** | **Regierungsbezirk Schwaben** |  |
-| **7.1** | **Kreisfreie Städte** |  |
-| 7.1.1 | Augsburg | 3 394 820,69 € |
-| 7.1.2 | Kaufbeuren | 457 417,15 € |
-| 7.1.3 | Kempten (Allgäu) | 684 970,63 € |
-| 7.1.4 | Memmingen | 516 326,93 € |
-| **7.2** | **Landkreise** |  |
-| 7.2.1 | Aichach-Friedberg | 1 207 843,09 € |
-| 7.2.2 | Augsburg | 2 060 302,31 € |
-| 7.2.3 | Dillingen a.d. Donau | 952 567,36 € |
-| 7.2.4 | Donau-Ries | 1 241 725,84 € |
-| 7.2.5 | Günzburg | 1 139 692,55 € |
-| 7.2.6 | Lindau (Bodensee) | 776 223,04 € |
-| 7.2.7 | Neu-Ulm | 1 566 307,20 € |
-| 7.2.8 | Oberallgäu | 1 153 553,68 € |
-| 7.2.9 | Ostallgäu | 1 146 238,08 € |
-| 7.2.10 | Unterallgäu | 1 185 896,30 € |
+### Anlage (zu Art. 118 Abs. 1 Satz 1)

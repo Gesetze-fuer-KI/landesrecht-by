@@ -3,14 +3,14 @@ land: BY
 abkuerzung: FakO
 titel: Schulordnung für die Fachakademien
 kurztitel: Fachakademieordnung
-stand: Fassung gültig ab 01.08.2026
-gilt_ab: '2026-08-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayFakO
 ---
 
 # Schulordnung für die Fachakademien (FakO)
 
-Stand: Fassung gültig ab 01.08.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayFakO>
 
@@ -106,7 +106,7 @@ verordnet das Bayerische Staatsministerium für Bildung und Kultus, Wissenschaft
 
 (1) ¹Die Aufnahme erfolgt durch die Fachakademie jeweils zu Beginn des Studienjahres. ²Eine nachträgliche Aufnahme kann nur bei Vorliegen eines wichtigen Grundes und längstens binnen sechs Wochen nach Unterrichtsbeginn gewährt werden. ³Mit der Anmeldung sind bei der Fachakademie vorzulegen:
 
-- 1\. die Nachweise über die schulische Vorbildung im Original oder in beglaubigter Abschrift und
+- 1\. die Nachweise über die schulische Vorbildung und
 - 2\. ein gültiger amtlicher Lichtbildausweis.
 
 ⁴Die Fachakademie kann im Einzelfall weitere Nachweise zum schulischen und beruflichen Werdegang fordern. ⁵Weitere Regelungen zum Anmelde- und Aufnahmeverfahren trifft die Fachakademie.
@@ -911,7 +911,7 @@ Die schriftliche Abschlussprüfung erstreckt sich auf den gesamten Unterrichtsst
 (2) Dem Antrag sind beizufügen:
 
 - 1\. Lebenslauf, der die Daten des Schulbesuchs und der beruflichen Vorbildung lückenlos enthalten muss,
-- 2\. Nachweise über die nach § 5 erforderliche schulische und berufliche Vorbildung im Original oder in beglaubigter Abschrift,
+- 2\. Nachweise über die nach § 5 erforderliche schulische und berufliche Vorbildung,
 - 3\. Erklärung, aus der hervorgeht, wie sich die Bewerberin oder der Bewerber in den einzelnen Fächern vorbereitet hat.
 
 (3) ¹Die Zulassung kann versagt werden, wenn die Bewerberin oder der Bewerber die Zulassung nicht fristgerecht beantragt oder die notwendigen Unterlagen und Erklärungen nicht rechtzeitig vorlegt. ²Die Zulassung ist zu versagen, wenn die Bewerberin oder der Bewerber die Nachweise nach Abs. 2 Nr. 2 nicht erbringt oder sich der Abschlussprüfung schon zweimal ohne Erfolg unterzogen hat.
@@ -1129,7 +1129,7 @@ durch den Prüfungsausschuss festgesetzt und der oder dem Studierenden vor dem C
 (3) Dem Antrag sind beizufügen:
 
 - 1\. Lebenslauf, der die Daten des Schulbesuchs und der beruflichen Vorbildung lückenlos enthalten muss,
-- 2\. Nachweise über die nach § 6 Abs. 1 erforderliche schulische und berufliche Vorbildung im Original oder in beglaubigter Abschrift,
+- 2\. Nachweise über die nach § 6 Abs. 1 erforderliche schulische und berufliche Vorbildung,
 - 3\. Erklärung, aus der hervorgeht, wie sich die Bewerberin oder der Bewerber in den einzelnen Fächern vorbereitet hat.
 
 (4) ¹Die Zulassung kann versagt werden, wenn die Bewerberin oder der Bewerber die Zulassung nicht fristgerecht beantragt oder die notwendigen Unterlagen und Erklärungen nicht rechtzeitig vorlegt. ²Die Zulassung ist zu versagen, wenn die Bewerberin oder der Bewerber die Nachweise nach Abs. 3 Nr. 2 nicht erbringt oder der erste Prüfungsabschnitt schon zweimal ohne Erfolg abgelegt wurde.
@@ -1332,7 +1332,7 @@ erzielt hat. ³Mit dem Ausschluss von der mündlichen Prüfung gilt die Überset
 (4) Dem Antrag sind beizufügen:
 
 - 1\. Lebenslauf, der die Daten des Schulbesuchs und der beruflichen Vorbildung lückenlos enthalten muss,
-- 2\. Nachweise über die nach § 7 Abs. 1 erforderliche schulische und berufliche Vorbildung und die Sprachkompetenz im Original oder in beglaubigter Abschrift,
+- 2\. Nachweise über die nach § 7 Abs. 1 erforderliche schulische und berufliche Vorbildung und die Sprachkompetenz,
 - 3\. Erklärung, aus der hervorgeht, wie sich die Bewerberin oder der Bewerber in den einzelnen Fächern vorbereitet hat und ob und gegebenenfalls mit welchem Ergebnis sich die Bewerberin oder der Bewerber schon einmal der Abschlussprüfung an einer Fachakademie unterzogen hat.
 
 (5) ¹Die Zulassung kann versagt werden, wenn die Bewerberin oder der Bewerber die Zulassung nicht fristgerecht beantragt oder die notwendigen Unterlagen und Erklärungen nicht rechtzeitig vorlegt. ²Die Zulassung ist zu versagen, wenn die Bewerberin oder der Bewerber die Nachweise nach Abs. 4 Nr. 2 nicht erbringt oder sich der Abschlussprüfung schon zweimal ohne Erfolg unterzogen hat.
@@ -1508,7 +1508,7 @@ erzielt wurde. ⁴Pflichtfächer, die in einem früheren Studienjahr abgeschloss
 (2) Dem Antrag sind beizufügen:
 
 - 1\. Lebenslauf, der die Daten des Schulbesuchs und der beruflichen Vorbildung lückenlos enthalten muss,
-- 2\. Nachweise über die nach § 8 Abs. 1 erforderliche schulische und berufliche Vorbildung im Original oder in beglaubigter Abschrift,
+- 2\. Nachweise über die nach § 8 Abs. 1 erforderliche schulische und berufliche Vorbildung,
 - 3\. Erklärung, aus der hervorgeht, wie sich die Bewerberin oder der Bewerber in den einzelnen Fächern vorbereitet hat und ob und gegebenenfalls mit welchem Ergebnis sich die Bewerberin oder der Bewerber schon einmal der Abschlussprüfung an einer Fachakademie für Ernährungs- und Versorgungsmanagement unterzogen hat.
 
 (3) ¹Die Zulassung kann versagt werden, wenn die Bewerberin oder der Bewerber die Zulassung nicht fristgerecht beantragt oder die notwendigen Unterlagen und Erklärungen nicht rechtzeitig vorlegt. ²Die Zulassung ist zu versagen, wenn die Bewerberin oder der Bewerber die Nachweise nach Abs. 2 Nr. 2 nicht erbringt oder der erste Prüfungsabschnitt schon zweimal ohne Erfolg abgelegt wurde.
@@ -1731,7 +1731,7 @@ Dr. Ludwig Spaenle, Staatsminister
 
 ¹Als Praktikumsstellen sind Förderschulen und folgende Einrichtungen geeignet, wenn die Anleitung der Praktikantin oder des Praktikanten durch eine Fachkraft sichergestellt ist:
 
-- a) Kindertageseinrichtungen nach Art. 2 Abs. 1 des Bayerischen Kinderbildungs- und -betreuungsgesetzes (BayKiBiG), die die Fördervoraussetzungen nach Art. 19 BayKiBiG erfüllen,
+- a) Kindertageseinrichtungen nach Art. 2 Abs. 1 des Bayerischen Kinderbildungs- und -betreuungsgesetzes (BayKiBiG), die die Fördervoraussetzungen nach Art. 17 BayKiBiG erfüllen,
 - b) Heime, die eine Betriebserlaubnis nach § 45 des Achten Buches Sozialgesetzbuch (SGB VIII) besitzen oder dieser nach § 45 Abs. 1 Satz 2 SGB VIII nicht bedürfen; als Heime kommen für die Ableistung des Praktikums in Frage:
   - aa) Tagesstätten für Kinder mit heil- und sonderpädagogischem Förderbedarf,
   - bb) Heime für Kinder bis zur Beendigung der Vollzeitschulpflicht,
@@ -1748,7 +1748,7 @@ Dr. Ludwig Spaenle, Staatsminister
 
 **3. Fachliche Betreuung an der Praktikumsstelle**
 
-¹Die Anleitung und Betreuung der Praktikantinnen und Praktikanten ist von der Praktikumsstelle für die Dauer des Praktikantenverhältnisses einem entsprechend geeigneten Praxisanleiter (§ 16 Abs. 4 Satz 2) zu übertragen. ²Als Praxisanleiter kann eingesetzt werden, wer entweder nach § 16 Abs. 2 und 6 der Kinderbildungsverordnung oder nach den Bestimmungen im Vollzug des SGB VIII als pädagogische Fachkraft anerkannt ist – insbesondere Staatlich anerkannte Erzieherinnen oder Staatlich anerkannte Erzieher – und über eine mehrjährige Berufserfahrung verfügt. ³Während des gesamten Berufspraktikums sind regelmäßig Anleitungsgespräche durchzuführen. ⁴Der Praxisanleiter erstellt in Absprache mit der Leitung der Praktikumsstelle zu den von der Fachakademie festgesetzten Terminen je eine Zwischen- und Abschlussbeurteilung über die Tätigkeiten, die fachlichen Leistungen und das Verhalten der Praktikantin oder des Praktikanten.
+¹Die Anleitung und Betreuung der Praktikantinnen und Praktikanten ist von der Praktikumsstelle für die Dauer des Praktikantenverhältnisses einem entsprechend geeigneten Praxisanleiter (§ 16 Abs. 4 Satz 2) zu übertragen. ²Als Praxisanleiter kann eingesetzt werden, wer entweder nach § 16 Abs. 2 und 4 der Kinderbildungsverordnung (AVBayKiBiG) oder nach den Bestimmungen im Vollzug des SGB VIII als pädagogische Fachkraft anerkannt ist – insbesondere Staatlich anerkannte Erzieherinnen oder Staatlich anerkannte Erzieher – und über eine mehrjährige Berufserfahrung verfügt. ³Während des gesamten Berufspraktikums sind regelmäßig Anleitungsgespräche durchzuführen. ⁴Der Praxisanleiter erstellt in Absprache mit der Leitung der Praktikumsstelle zu den von der Fachakademie festgesetzten Terminen je eine Zwischen- und Abschlussbeurteilung über die Tätigkeiten, die fachlichen Leistungen und das Verhalten der Praktikantin oder des Praktikanten.
 
 **4. Fachliche Betreuung durch die Fachakademie für Sozialpädagogik**
 

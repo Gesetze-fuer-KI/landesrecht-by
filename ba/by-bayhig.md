@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayHIG
 titel: Bayerisches Hochschulinnovationsgesetz
-stand: Fassung gültig ab 16.05.2026
-gilt_ab: '2026-05-16'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayHIG
 ---
 
 # Bayerisches Hochschulinnovationsgesetz (BayHIG)
 
-Stand: Fassung gültig ab 16.05.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayHIG>
 
@@ -1769,7 +1769,7 @@ Das Staatsministerium führt die Rechtsaufsicht über die nichtstaatlichen Hochs
 <!-- norm id="art112" -->
 ### Art. 112 Bayerische Akademie der Wissenschaften und sonstige Einrichtungen
 
-(1) ¹Mit der Präsidentin oder dem Präsidenten sowie der Generalsekretärin oder dem Generalsekretär der Bayerischen Akademie der Wissenschaften kann ein privatrechtliches Dienstverhältnis begründet werden. ²Die Dienstverträge schließt das Staatsministerium im Namen des Freistaates Bayern.
+(1) ¹Die Bayerische Akademie der Wissenschaften ist eine staatliche Einrichtung und daneben eine rechtsfähige Körperschaft des öffentlichen Rechts. ²Aufgabe der Bayerischen Akademie der Wissenschaften ist es, Wissenschaft zu betreiben und zu fördern. ³Art. 4 Abs. 2, 3 und 5 bis 7 mit Ausnahme von Art. 4 Abs. 5 Satz 2 Nr. 4 und 5, die Art. 9 bis 12 mit Ausnahme von Art. 9 Satz 3 bis 5 und Art. 11 Abs. 1 Satz 5 und 6 und Abs. 4, Art. 15 sowie Art. 53 Abs. 1 bis 4 und 7 gelten entsprechend. ⁴Mit der Präsidentin oder dem Präsidenten sowie der Generalsekretärin oder dem Generalsekretär der Bayerischen Akademie der Wissenschaften kann ein privatrechtliches Dienstverhältnis begründet werden. ⁵Die Dienstverträge schließt das Staatsministerium im Namen des Freistaates Bayern. ⁶Durch Rechtsverordnung kann das Staatsministerium die Aufgaben und die Organisation der Bayerischen Akademie der Wissenschaften näher bestimmen.
 
 (2) ¹Niederlassungen staatlicher oder staatlich anerkannter Hochschulen eines anderen Lands der Bundesrepublik Deutschland, eines Mitgliedstaats der Europäischen Union oder eines Staats, mit dem aufgrund eines Abkommens Dienstleistungs- oder Niederlassungsfreiheit im Hochschulbereich besteht, dürfen im Freistaat Bayern betrieben werden, wenn
 
@@ -1779,6 +1779,8 @@ Das Staatsministerium führt die Rechtsaufsicht über die nichtstaatlichen Hochs
 - 4\. die Qualitätskontrolle durch das Sitzland gesichert ist.
 
 ²Für Bildungseinrichtungen, die im Freistaat Bayern aufgrund von Kooperationen mit Hochschulen nach Satz 1 im jeweiligen Sitzland anerkannte und zugelassene Hochschulstudiengänge durchführen und entsprechende Hochschulqualifikationen und akademische Grade verleihen wollen, gilt Satz 1 entsprechend. ³Der Betrieb von Niederlassungen und Bildungseinrichtungen darf erst aufgenommen werden, wenn die Voraussetzungen nach Satz 1 durch das Staatsministerium festgestellt wurden. ⁴Für Ausweitungen oder wesentliche Änderungen des Studienangebots nach Betriebsaufnahme gilt Satz 1 entsprechend. ⁵Sie sind dem Staatsministerium unverzüglich anzuzeigen. ⁶Art. 105 Abs. 3 und 4, Art. 106 sowie Art. 111 gelten entsprechend.
+
+(3) ¹Die zur Bayerischen Akademie der Wissenschaften am 31. Dezember 2026 bestehenden Arbeitsverhältnisse der Arbeitnehmerinnen und Arbeitnehmer sowie die Ausbildungsverhältnisse der Auszubildenden gehen mit Wirkung zum 1. Januar 2027 auf den Freistaat Bayern über. ²Der Freistaat Bayern tritt zum 1. Januar 2027 in die Rechte und Pflichten als Arbeitgeber und Ausbildender ein. ³Die Arbeitnehmerinnen, Arbeitnehmer und Auszubildenden bleiben der Bayerischen Akademie der Wissenschaften zugeordnet. ⁴Ihre beim Übergang bestehenden arbeitsvertraglichen Rechte bleiben unberührt. ⁵Die bei der Bayerischen Akademie der Wissenschaften zurückgelegten Beschäftigungszeiten werden so angerechnet, wie wenn sie beim Freistaat Bayern zurückgelegt worden wären. ⁶Betriebsbedingte Kündigungen im Zusammenhang mit dem Übergang der Arbeitsverhältnisse sind ausgeschlossen.
 
 <!-- norm id="art113" -->
 ### Art. 113 Untersagung, Ordnungswidrigkeiten

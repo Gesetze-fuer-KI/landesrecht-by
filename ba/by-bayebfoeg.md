@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BayEbFöG
 titel: Bayerisches Gesetz zur Förderung der Erwachsenenbildung
 kurztitel: Bayerisches Erwachsenenbildungsförderungsgesetz
-stand: Fassung gültig ab 01.04.2026
-gilt_ab: '2026-04-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayEbFoeG
 ---
 
 # Bayerisches Gesetz zur Förderung der Erwachsenenbildung (BayEbFöG)
 
-Stand: Fassung gültig ab 01.04.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayEbFoeG>
 
@@ -127,40 +127,42 @@ im gesamten Staatsgebiet.
 <!-- norm id="art5" -->
 ### Art. 5 Allgemeine Zuwendungsvoraussetzungen
 
-¹Alle Zuwendungen werden nur nach Maßgabe der im Staatshaushalt hierfür jeweils zur Verfügung gestellten Mittel gewährt. ²Die Mittel für Zuwendungen nach den Art. 6 und 7 sind dabei getrennt auszuweisen. ³Es gelten die allgemeinen haushalts- und zuwendungsrechtlichen Vorschriften.
+¹Alle Zuwendungen werden nur nach Maßgabe der im Staatshaushalt hierfür jeweils zur Verfügung gestellten Mittel gewährt. ²Es gelten die allgemeinen haushalts- und zuwendungsrechtlichen Vorschriften.
 
 <!-- norm id="art6" -->
-### Art. 6 Zuwendungen als institutionelle Förderung
+### Art. 6 Zuwendungen
 
-(1) ¹Staatliche Zuwendungen zum Betrieb von Einrichtungen werden ausschließlich über die Förderempfänger ausgereicht und von diesen auf Grund ihrer Entscheidung an die einzelnen Träger verteilt, die sie ihrerseits an ihre Einrichtungen weiterreichen. ²Dabei sollen die Träger einen dem Umfang ihrer Bildungsarbeit, der Höhe ihrer Aufwendungen und ihrer wirtschaftlichen Lage angemessenen Anteil erhalten. ³Einrichtungen in Gebieten, in denen das Bildungsangebot für Erwachsene wesentlich hinter dem Durchschnitt zurückbleibt, können dabei von den Förderempfängern besonders gefördert werden.
+(1) ¹Staatliche Zuwendungen zum Betrieb von Einrichtungen werden ausschließlich über die Förderempfänger ausgereicht und von diesen aufgrund ihrer Entscheidung an die einzelnen Träger verteilt, die sie ihrerseits an ihre Einrichtungen weiterreichen. ²Dabei sollen die Träger einen dem Umfang ihrer Bildungsarbeit, der Höhe ihrer Aufwendungen und ihrer wirtschaftlichen Lage angemessenen Anteil erhalten. ³Einrichtungen in Gebieten, in denen das Bildungsangebot für Erwachsene wesentlich hinter dem Durchschnitt zurückbleibt, können dabei von den Förderempfängern besonders gefördert werden.
 
-(2) ¹Jeder Förderempfänger erhält für das jeweilige Haushaltsjahr einen Sockelbetrag von 100 000 €. ²Stehen für das jeweilige Haushaltsjahr Haushaltsmittel nicht in der dafür erforderlichen Höhe zur Verfügung, wird der Sockelbetrag für jeden Förderempfänger anteilig vermindert. ³Von den nach der Bemessung des Sockelbetrags verbleibenden Haushaltsmitteln werden nach den für das zweite Kalenderjahr vor Beginn des jeweils maßgeblichen Haushaltsjahres ermittelten Werten verteilt:
+(2) ¹Jeder Förderempfänger erhält für das jeweilige Haushaltsjahr einen Sockelbetrag von 100 000 €. ²Stehen für das jeweilige Haushaltsjahr Haushaltsmittel nicht in der dafür erforderlichen Höhe zur Verfügung, wird der Sockelbetrag für jeden Förderempfänger anteilig vermindert. ³Die nach der Bemessung des Sockelbetrags verbleibenden Haushaltsmittel werden nach den folgenden für das zweite Kalenderjahr vor Beginn des jeweils maßgeblichen Haushaltsjahres ermittelten Werten verteilt:
 
 - 1\. 40 % nach den Anteilen an den geleisteten Doppelstunden,
 - 2\. 30 % nach den Anteilen an der Zahl der Teilnehmer,
 - 3\. 30 % nach den Anteilen an der Zahl der Veranstaltungen.
 
-⁴Dabei werden auch die Doppelstunden, Teilnehmer und Veranstaltungen berücksichtigt, die auf Lehrangebote entfallen, die nach Art. 7 gefördert werden.
+⁴Dabei werden auch die Doppelstunden, Teilnehmer und Veranstaltungen berücksichtigt, die auf Lehrangebote entfallen, die nach Art. 7 gefördert werden. ⁵Aus dem Sockelbetrag und dem nach Satz 3 ermittelten Anteil ergibt sich der jeweilige Gesamtförderanteil der einzelnen Förderempfänger.
 
-(3) Die auf die einzelnen Förderempfänger entfallenden Anteile werden vom Staatsministerium festgestellt und den Förderempfängern zugewiesen.
+(3) ¹Der nach Abs. 2 Satz 5 ermittelte Anteil an der Gesamtförderung ist in einem zweiten Schritt nach den Bestimmungen der Sätze 2 bis 4 anzupassen. ²Der Anteil jedes Förderempfängers an der Gesamtförderung darf gegenüber dem Vorjahresanteil um höchstens 1 % seines Vorjahresanteils sinken (Stabilisierungskomponente). ³Soweit der jeweilige Anteil um mehr als 1 % seines Vorjahresanteils sinkt, werden die darüber hinausgehenden Abweichungen mit den Anteilen derjenigen Förderempfänger ausgeglichen, deren Gesamtförderanteile im Vergleich zum Vorjahr gestiegen sind. ⁴Der Ausgleich erfolgt im Verhältnis der Höhe der Zuwächse.
 
-(4) ¹Die Förderempfänger können einen angemessenen Anteil der ihnen zugewiesenen Mittel für ihre zentralen Aufgaben nach Art. 2 Abs. 3 verwenden (Förderempfängeranteil). ²Über die Höhe des Förderempfängeranteils entscheidet das Staatsministerium im Rahmen der Zuweisung nach Abs. 3.
+(4) ¹In den Jahren, in denen ein Förderempfänger zum ersten Mal Fördermittel im Sinne von Abs. 2 Satz 1 oder Abs. 2 Satz 3 erhält (neuer Förderempfänger), werden die Gesamtförderanteile nach den Bestimmungen der Sätze 2 bis 6 berechnet. ²Der Gesamtförderanteil des neuen Förderempfängers wird nach Maßgabe von Abs. 2 bestimmt. ³Abs. 3 findet auf den neuen Förderempfänger keine Anwendung. ⁴Die Gesamtförderanteile der anderen Förderempfänger werden in einem ersten Schritt nach Maßgabe der Abs. 2 und 3 bestimmt, bei der Berechnung bleibt der neue Förderempfänger außer Betracht. ⁵Diese Anteile sind in einem zweiten Schritt insgesamt um den Gesamtförderanteil des neuen Förderempfängers zu reduzieren. ⁶Dabei tragen die anderen Förderempfänger den Gesamtförderanteil des neuen Förderempfängers im Verhältnis ihrer nach Satz 4 berechneten Anteile.
 
-(5) ¹Die Träger, die als gemeinnützig im Sinne des § 52 der Abgabenordnung anerkannt sind, dürfen Rücklagen bilden. ²Förderempfänger dürfen Rücklagen bis zu einer Höhe von 3 % der jeweiligen Gesamteinnahmen bilden.
+(5) Die auf die einzelnen Förderempfänger entfallenden Anteile werden vom Staatsministerium festgestellt und den Förderempfängern zugewiesen.
+
+(6) ¹Die Förderempfänger können einen angemessenen Anteil der ihnen zugewiesenen Mittel für ihre zentralen Aufgaben nach Art. 2 Abs. 3 verwenden (Förderempfängeranteil). ²Über die Höhe des Förderempfängeranteils entscheidet das Staatsministerium im Rahmen der Zuweisung nach Abs. 5.
+
+(7) ¹Die Träger, die als gemeinnützig im Sinne des § 52 der Abgabenordnung (AO) anerkannt sind, dürfen Rücklagen bilden. ²Förderempfänger dürfen Rücklagen bis zu einer Höhe von 3 % der jeweiligen Gesamteinnahmen bilden.
 
 <!-- norm id="art7" -->
-### Art. 7 Zuwendungen als Projektförderung
+### Art. 7 Besondere Leistungen
 
-(1) ¹Das Staatsministerium kann Bereiche von hoher gesellschaftlicher Bedeutung durch ein- oder mehrjährige Vorhaben fördern. ²Welche Bereiche diese Bedeutung haben, entscheidet der für Bildung zuständige Ausschuss des Landtags.
+(1) ¹Das Staatsministerium kann für Bereiche von hoher gesellschaftlicher Bedeutung nach Maßgabe des Haushalts zusätzliche Mittel zuweisen. ²Welche Bereiche diese Bedeutung haben, entscheidet der für Bildung zuständige Ausschuss des Landtags. ³Die einzelnen Förderempfänger erhalten die hierfür vorgesehenen Mittel im jeweiligen Haushaltsjahr als Zuschlag zu den nach Art. 6 auszureichenden Mitteln.
 
-(2) Förderfähig sind nur Vorhaben von Trägern, die Mitglied einer staatlich anerkannten Landesorganisation oder die selbst staatlich anerkannter Träger auf Landesebene sind.
-
-(3) Die Auswahl der Vorhaben und die Vergabe der Zuwendungen erfolgt durch das Staatsministerium nach den allgemein geltenden haushalts- und zuwendungsrechtlichen Vorschriften für Förderungen von Vorhaben sowie anhand der Förderziele nach Art. 1 Abs. 3.
+(2) ¹Das Staatsministerium kann für Maßnahmen, die der Teilhabe von Menschen mit Behinderungen dienen, nach Maßgabe des Haushalts zusätzliche Mittel zuweisen. ²Die einzelnen Förderempfänger erhalten die hierfür vorgesehenen Mittel im jeweiligen Haushaltsjahr als Zuschlag zu den nach Art. 6 auszureichenden Mitteln.
 
 <!-- norm id="art8" -->
 ### Art. 8 Bereitstellung von Räumen
 
-¹Staat, staatliche Hochschulen, Gemeinden und Gemeindeverbände sollen für die Lehrangebote der Erwachsenenbildung geeignete Räume sowie vorhandene Lehr- und Arbeitsmittel zur Mitbenutzung gegen angemessenes Entgelt überlassen, soweit das im Rahmen ihrer Möglichkeiten ohne Beeinträchtigung des Betriebs erfolgen kann. ²Bei Planung und Bau von Schul- und Bildungszentren sollen sie die Möglichkeit zur Mitbenutzung durch Einrichtungen der Erwachsenenbildung berücksichtigen.
+¹Staat, staatliche Hochschulen, Gemeinden und Gemeindeverbände sollen für die Lehrangebote der Erwachsenenbildung geeignete Räume sowie vorhandene Lehr- und Arbeitsmittel zur Mitbenutzung nach den allgemein geltenden Vorschriften des staatlichen Haushalts- oder Kommunalrechts überlassen, soweit das im Rahmen ihrer Möglichkeiten ohne Beeinträchtigung des Betriebs erfolgen kann. ²Bei Planung und Bau von Schul- und Bildungszentren sollen sie die Möglichkeit zur Mitbenutzung durch Einrichtungen der Erwachsenenbildung berücksichtigen.
 
 <!-- gliederung id="teil2" ebene="1" -->
 ## Teil 2 Landesbeirat für Erwachsenenbildung
@@ -248,11 +250,7 @@ im gesamten Staatsgebiet.
 Die Staatsregierung wird ermächtigt, die nach diesem Gesetz dem Staatsministerium übertragenen Zuständigkeiten durch Rechtsverordnung auf eine andere Behörde zu übertragen.
 
 <!-- norm id="art14a" -->
-### Art. 14a Übergangsbestimmungen
-
-(1) *(außer Kraft)*
-
-(2) ¹Abweichend von Art. 6 Abs. 2 Satz 1 sind für die Bemessung der staatlichen Zuwendungen für die institutionelle Förderung an die einzelnen Förderempfänger in den Haushaltsjahren 2023, 2024 und 2025 die Sätze 2 bis 4 maßgeblich. ²Jeder Förderempfänger erhält für das jeweilige Haushaltsjahr einen Sockelbetrag von 300 000 €. ³Stehen für das jeweilige Haushaltsjahr Haushaltsmittel nicht in der dafür erforderlichen Höhe zur Verfügung, wird der Sockelbetrag für jeden Förderempfänger anteilig vermindert. ⁴Von den nach der Bemessung des Sockelbetrags verbleibenden Haushaltsmitteln werden 60 % nach den Anteilen an den im Kalenderjahr 2019 geleisteten Teilnehmerdoppelstunden und die verbleibenden 40 % nach den Anteilen an den im zweiten Kalenderjahr vor Beginn des jeweils maßgeblichen Haushaltsjahres geleisteten Teilnehmerdoppelstunden an die Förderempfänger verteilt.
+### Art. 14a (außer Kraft)
 
 <!-- norm id="art15" -->
 ### Art. 15 Inkrafttreten, Außerkrafttreten

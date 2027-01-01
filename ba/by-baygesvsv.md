@@ -3,14 +3,14 @@ land: BY
 abkuerzung: GesVSV
 titel: Verordnung über den gesundheitlichen Verbraucherschutz
 kurztitel: Gesundheitlicher Verbraucherschutz-Verordnung
-stand: Fassung gültig ab 01.02.2025
-gilt_ab: '2025-02-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayGesVSV
 ---
 
 # Verordnung über den gesundheitlichen Verbraucherschutz (GesVSV)
 
-Stand: Fassung gültig ab 01.02.2025
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayGesVSV>
 
@@ -91,8 +91,9 @@ Es verordnen
 
 - 1\. im Sinne von § 2 der Versuchstiermeldeverordnung,
 - 2\. im Sinne von § 43 Satz 1 der Tierschutz-Versuchstierverordnung,
-- 3\. für die Anerkennung von Lehrgängen gemäß § 17 Abs. 2 der Tierschutz-Nutztierhaltungsverordnung und
-- 4\. im Sinne von Art. 13 Abs. 2 Buchst. a, Abs. 3 und 4 sowie von Art. 21 Abs. 1 Buchst. a und c und Abs. 2 der Verordnung (EG) Nr. 1099/2009.
+- 3\. für die Anerkennung von Lehrgängen gemäß § 17 Abs. 2 der Tierschutz- Nutztierhaltungsverordnung (TierSchNutztV),
+- 4\. im Sinne von Art. 13 Abs. 2 Buchst. a sowie Abs. 3 und 4 der Verordnung (EG) Nr. 1099/2009 und
+- 5\. für die Anerkennung von Prüfungen gemäß Anhang IV Nr. 1 der Verordnung (EG) Nr. 1/2005.
 
 (2) ¹Zuständige Behörden im Sinne von § 8 Abs. 1, 5 und 6, § 8a Abs. 1, 3 und 4, § 9 Abs. 1 und 5, § 15 Abs. 1 Satz 2 und Abs. 5 des Tierschutzgesetzes sowie der Tierschutz-Versuchstierverordnung, soweit sie sich auf die Genehmigung oder die Anzeige von Tierversuchen bezieht, sind
 
@@ -104,6 +105,8 @@ Es verordnen
 (3) Zuständige Behörde im Sinne von § 7 Abs. 1 Nr. 1 der Ferkelbetäubungssachkundeverordnung ist die Regierung von Oberfranken.
 
 (4) Zuständige Behörde im Sinne von Art. 13 Abs. 3 und 4 sowie von Art. 18 Abs. 3 der Verordnung (EG) Nr. 1/2005 ist die Regierung von Schwaben.
+
+(5) Zuständige Behörde im Sinne von Art. 21 Abs. 1 Buchst. a und c sowie Abs. 2 der Verordnung (EG) Nr. 1099/2009 ist das Landesamt.
 
 <!-- norm id="par5" -->
 ### § 5 Tiergesundheit
@@ -118,14 +121,15 @@ Es verordnen
 - 6\. nach § 20 Abs. 5 und § 21 Abs. 4 Satz 3 der Geflügelpest-Verordnung,
 - 7\. nach § 2 Abs. 2, § 8 Abs. 3 und § 26 der MKS-Verordnung,
 - 8\. nach § 2 Abs. 2, § 6 Abs. 1 Satz 2, § 8 Abs. 3, § 11b Abs. 2 Nr. 2, § 14f Abs. 7, § 14h Abs. 5 und § 14k der Schweinepest-Verordnung,
-- 9\. nach § 36 der Geflügel-Salmonellen-Verordnung (GflSalmoV) und
-- 10\. für die Beauftragung oder Benennung von Dritten auf dem Gebiet des Tierseuchenrechts zur Durchführung von Bundesrecht sowie unmittelbar geltender Rechtsakte der Europäischen Gemeinschaften.
+- 9\. nach § 36 der Geflügel-Salmonellen-Verordnung (GflSalmoV),
+- 10\. für die Beauftragung oder Benennung von Dritten auf dem Gebiet des Tierseuchenrechts zur Durchführung von Bundesrecht sowie unmittelbar geltender Rechtsakte der Europäischen Gemeinschaften und
+- 11\. nach § 11 Abs. 6 des Tiergesundheitsgesetzes (TierGesG).
 
 (2) Die Regierungen sind zuständige Behörden
 
 - 1\. nach § 3 Nr. 1 und 2 der Tollwut-Verordnung,
 - 2\. nach § 24 Abs. 2, 8 und 9, § 25 Abs. 3 der MKS-Verordnung und, in Bezug auf die Aufhebung gefährdeter Bezirke, nach § 29 Abs. 2 der MKS-Verordnung,
-- 3\. nach § 14a Abs. 2, 8 bis 10, § 14d Abs. 2, 2a, 5a, 6 Satz 1 und Abs. 7 der Schweinepest-Verordnung; nach § 14d Abs. 8 der Schweinepest-Verordnung, soweit sie für die entsprechende Anordnung im gefährdeten Gebiet zuständig wäre; nach § 14l der Schweinepest-Verordnung, soweit sie für die entsprechende Maßnahme zuständig wäre; nach § 24 Abs. 1 der Schweinepest-Verordnung, soweit die Schutzmaßregeln von der Regierung angeordnet wurden; nach § 24 Abs. 5 der Schweinepest-Verordnung sowie nach Art. 41 Nr. 1 und 2 der Durchführungsverordnung (EU) 2021/605, soweit auch eine Zuständigkeit für die Zulassung nach Art. 6 Abs. 3 Buchst. b der Verordnung (EG) Nr. 852/2004 in Verbindung mit Art. 4 der Verordnung (EG) Nr. 853/2004 besteht,
+- 3\. nach § 14a Abs. 2, 8 bis 10, § 14d Abs. 2, 2a, 5a, 6 Satz 1 und Abs. 7 der Schweinepest-Verordnung; nach § 14d Abs. 8 der Schweinepest-Verordnung, soweit sie für die entsprechende Anordnung im gefährdeten Gebiet zuständig wäre; nach § 14l der Schweinepest-Verordnung, soweit sie für die entsprechende Maßnahme zuständig wäre; nach § 24 Abs. 1 der Schweinepest-Verordnung, soweit die Schutzmaßregeln von der Regierung angeordnet wurden; nach § 24 Abs. 5 der Schweinepest-Verordnung sowie nach Art. 44 Abs. 1 und 2 der Durchführungsverordnung (EU) 2023/594, soweit auch eine Zuständigkeit für die Zulassung nach Art. 6 Abs. 3 Buchst. b der Verordnung (EG) Nr. 852/2004 in Verbindung mit Art. 4 der Verordnung (EG) Nr. 853/2004 besteht,
 - 4\. für die Genehmigung und die amtliche Überwachung nach den §§ 3 und 9 der Fischseuchenverordnung, soweit genehmigte Verarbeitungsbetriebe oder Versand- oder Reinigungszentren im Sinne von § 3 Satz 1 Nr. 2 und 3 der Fischseuchenverordnung betroffen sind, für die Erklärung von Schutzgebieten nach § 10 der Fischseuchenverordnung, soweit die Erklärung über das Gebiet einer Kreisverwaltungsbehörde hinausgeht sowie nach § 14 Abs. 4 der Fischseuchenverordnung,
 - 5\. nach den §§ 2, 6, 7 und 9 der Tierseuchenerreger-Verordnung,
 - 6\. für die Zulassung nach § 12 Abs. 1, § 13 Abs. 2 Satz 1 Nr. 2, §§ 35 und 36a Abs. 3 BmTierSSchV sowie für das Ruhen der Zulassung nach § 17 BmTierSSchV und
@@ -149,7 +153,7 @@ Es verordnen
 
 - 1\. die Kreisverwaltungsbehörden, bei kreisübergreifenden Angelegenheiten die Regierungen, bei regierungsbezirksübergreifenden Angelegenheiten das Staatsministerium nach
   - a) Art. 10 der Verordnung (EG) Nr. 178/2002 betreffend Lebensmittel,
-  - b) § 40 Abs. 1 LFGB betreffend Lebensmittel, mit Lebensmitteln verwechselbare Produkte, Bedarfsgegenstände und kosmetische Mittel und
+  - b) § 40 Abs. 1 LFGB betreffend Lebensmittel, Bedarfsgegenstände und kosmetische Mittel und
   - c) § 29 Abs. 2 Satz 2 Nr. 7 TabakerzG,
 - 2\. die Regierung von Oberbayern nach
   - a) Art. 10 der Verordnung (EG) Nr. 178/2002,
@@ -160,7 +164,9 @@ Es verordnen
 (2) ¹Das Landesamt ist zuständig für die Entscheidung, ob und wie lange auf eine der in § 40 Abs. 2 Satz 2 und 3 LFGB genannten Maßnahmen oder auf eine Information der Öffentlichkeit hingewiesen wird. ²Veröffentlichungen dürfen Dritten nur dann übertragen werden, wenn sie für den vorgesehenen Zeitraum eine sichere Einstellung der Daten gewährleisten und Missbrauch ausgeschlossen ist.
 
 <!-- norm id="par7" -->
-### § 7 (aufgehoben)
+### § 7 Arzneimittel und Betäubungsmittel
+
+¹Die Regierungen sind zuständige Behörden für die Ausführung und Überwachung der Vorschriften auf dem Gebiet des Arzneimittel- und Betäubungsmittelrechts bei Tierärzten und tierärztlichen Bildungsstätten. ²Hiervon ausgenommen sind Tierärzte, die ausschließlich einer Einzelhandelstätigkeit mit freiverkäuflichen Tierarzneimitteln nachgehen, und Vorschriften im Zusammenhang mit der Anwendung gestatteter oder genehmigter Tierimpfstoffe.
 
 <!-- norm id="par8" -->
 ### § 8 Grenzkontrollstelle
@@ -216,7 +222,7 @@ Es verordnen
 (3) ¹Für die in Abs. 2 Satz 1 genannten Betriebe ist die Kontrollbehörde abweichend von den Regelungen der §§ 1 bis 7 auch zuständig für
 
 - 1\. die Zulassung und Kontrolle nach Art. 138 Abs. 2 Buchst. j und Art. 148 der Verordnung (EU) 2017/625 von allen Betrieben, die nach Art. 6 Abs. 3 der Verordnung (EG) Nr. 852/2004 einer Zulassungspflicht unterliegen,
-- 2\. die besondere Benennung von Schlachtbetrieben, Zerlegungsbetrieben, Kühllagern, Fleischverarbeitungs- und Wildverarbeitungsbetrieben gemäß Art. 41 Abs. 1 sowie den Beschluss nach Art. 41 Nr. 2 der Durchführungsverordnung (EU) 2021/605,
+- 2\. die besondere Benennung von Schlachtbetrieben, Zerlegungsbetrieben, Kühllagern, Fleischverarbeitungs- und Wildverarbeitungsbetrieben gemäß Art. 44 Abs. 1 sowie den Beschluss nach Art. 44 Abs. 2 der Durchführungsverordnung (EU) 2023/594,
 - 3\. die Zulassung nach Art. 24 Abs. 1 Buchst. a bis c der Verordnung (EG) Nr. 1069/2009 für alle Kategorien tierischer Nebenprodukte und nach Art. 24 Abs. 1 Buchst. h der Verordnung (EG) Nr. 1069/2009 für die Behandlung von Material der Kategorie 1 oder 2 sowie den Vollzug von Art. 46 Abs. 1 der Verordnung (EG) Nr. 1069/2009 in diesen Fällen,
 - 4\. die Zulassungen nach § 13 Abs. 2 Satz 1 Nr. 2 und § 15 BmTierSSchV,
 - 5\. die Information der Öffentlichkeit nach Art. 10 der Verordnung (EG) Nr. 178/2002 und § 40 Abs. 1 und 1a LFGB und
@@ -267,9 +273,7 @@ Die Kontrollaufgaben der Kreisverwaltungsbehörden auf dem Gebiet des Betäubung
 
 (1) Im Bereich des § 2 Abs. 2 wird die Fachaufsicht im Benehmen mit der Regierung von Oberbayern ausgeübt.
 
-(2) Im Bereich des Rechts der Tierarzneimittel wird die Fachaufsicht in den Regierungsbezirken Niederbayern und Schwaben im Benehmen mit der Regierung von Oberbayern, in den Regierungsbezirken Oberpfalz, Mittelfranken und Unterfranken im Benehmen mit der Regierung von Oberfranken ausgeübt.
-
-(3) Soweit die Kreisverwaltungsbehörden nach Art. 5 Abs. 2 GVVG in Verbindung mit § 9 Abs. 4 sowie im Rahmen des Art. 20 Abs. 1 GVVG für Betriebe im Sinne des § 9 Abs. 2 Satz 1 zuständig sind oder in solchen Betrieben Aufgaben nach Art. 5 Abs. 3 GVVG wahrnehmen, übt die Fachaufsicht das Landesamt aus.
+(2) Soweit die Kreisverwaltungsbehörden nach Art. 5 Abs. 2 GVVG in Verbindung mit § 9 Abs. 4 sowie im Rahmen des Art. 20 Abs. 1 GVVG für Betriebe im Sinne des § 9 Abs. 2 Satz 1 zuständig sind oder in solchen Betrieben Aufgaben nach Art. 5 Abs. 3 GVVG wahrnehmen, übt die Fachaufsicht das Landesamt aus.
 
 <!-- gliederung id="teil3" ebene="1" -->
 ## Teil 3 Aus- und Fortbildung; Landtierarztquote
@@ -296,7 +300,7 @@ Das Landesamt ist zuständig für die Pflichtfortbildungen der amtlichen Tierär
 
 (7) ¹Der Prüfungsausschuss entscheidet über das Ergebnis der Prüfung. ²Das Ergebnis lautet bestanden oder nicht bestanden. ³Die Prüfung hat bestanden, wer den mündlichen und praktischen Teil bestanden hat.
 
-(8) Der Prüfungsausschuss fertigt eine Niederschrift, aus der Gegenstand, Verlauf und Ergebnis der Prüfung hervorgehen.
+(8) Der Prüfungsausschuss fertigt eine schriftliche oder elektronische Niederschrift, aus der Gegenstand, Verlauf und Ergebnis der Prüfung hervorgehen.
 
 (9) ¹Wer die Prüfung bestanden hat, erhält von der Prüfungsbehörde einen amtlichen Befähigungsnachweis. ²Wer die Prüfung nicht bestanden hat, erhält eine schriftliche Mitteilung.
 
@@ -322,7 +326,7 @@ Das Landesamt ist zuständig für die Pflichtfortbildungen der amtlichen Tierär
 - 2\. eine Bestätigung über die Dauer der Ausübung dieses Berufs und
 - 3\. eine Bestätigung über die Ausübung eines mindestens vierwöchigen tierärztlichen Praktikums im Bereich der Nutztiermedizin.
 
-³Eine außerhalb der Bundesrepublik Deutschland erworbene Ausbildung in einem der in Anlage 2 genannten Berufe wird nur berücksichtigt, wenn nach Maßgabe des Bayerischen Berufsqualifikationsfeststellungsgesetzes eine Entscheidung über die Feststellung der Gleichwertigkeit dieser Ausbildung vorgelegt wird. ⁴Bei Nachweisen, die nicht in deutscher Sprache vorliegen, ist eine amtlich beglaubigte Übersetzung vorzulegen. ⁵Die Bestätigung nach Satz 2 Nr. 2 und 3 kann auch in der Form einer entsprechenden eidesstattlichen Versicherung abgegeben werden.
+³Eine außerhalb der Bundesrepublik Deutschland erworbene Ausbildung in einem der in Anlage 2 genannten Berufe wird nur berücksichtigt, wenn nach Maßgabe des Bayerischen Berufsqualifikationsfeststellungsgesetzes eine Entscheidung über die Feststellung der Gleichwertigkeit dieser Ausbildung vorgelegt wird. ⁴Bei Nachweisen, die nicht in deutscher Sprache vorliegen und nicht in englischer Sprache verfasst sind, ist eine amtlich beglaubigte Übersetzung vorzulegen. ⁵Die Bestätigung nach Satz 2 Nr. 2 und 3 kann auch in der Form einer entsprechenden eidesstattlichen Versicherung abgegeben werden.
 
 (2) Das Landesamt kann im Einzelfall die Vorlage der unter Abs. 1 aufgeführten Unterlagen im Original oder in beglaubigter Kopie verlangen.
 
@@ -413,7 +417,7 @@ Tabelle 1: Lebensmittel, hergestellt von Betrieben gem. § 9 Abs. 2 Satz 1 Nr. 1
 |---|---|
 | Schlachttiere (Rinder, Schafe, Ziegen, Pferde, Schweine) | 1 500 Großvieheinheiten entsprechend Tabelle 5 |
 | Schlachttiere (Geflügel, Kaninchen) | 225 000 Stück |
-| Fleisch und Fleischerzeugnisse (außer Wild) | 1 600 Tonnen |
+| Fleisch und Fleischerzeugnisse, Hackfleisch und Fleischzubereitungen (außer Wild) | 1 600 Tonnen |
 | Wildfleisch und Wildfleischerzeugnisse | 13 400 Kilogramm |
 | Eier und Eiprodukte | 330 Tonnen |
 | Naturdärme | 35 Tonnen |
@@ -421,7 +425,7 @@ Tabelle 1: Lebensmittel, hergestellt von Betrieben gem. § 9 Abs. 2 Satz 1 Nr. 1
 | Schafmilch | 520 Tonnen |
 | Käse, Käsezubereitungen und Zubereitungen | 420 Tonnen |
 | Pizza und pizzaähnliche Erzeugnisse | 2 200 Tonnen |
-| Fertiggerichte, vorverpackt im Sinne von Art. 2 Abs. 1 Buchst. e der Verordnung (EU) Nr. 1169/2011 (heiß, kalt, gekühlt oder tiefgefroren) | 130 000 Verpackungseinheiten oder Portionen oder 40 Tonnen |
+| Fertiggerichte, vorverpackt im Sinne von Art. 2 Abs. 2 Buchst. e der Verordnung (EU) Nr. 1169/2011 (heiß, kalt, gekühlt oder tiefgefroren) | 130 000 Verpackungseinheiten oder Portionen oder 40 Tonnen |
 | Tiefkühlerzeugnisse | 130 000 Verpackungseinheiten oder 40 Tonnen |
 | Teigwaren | 940 Tonnen |
 | Kartoffeln und Kartoffelprodukte | 2 300 Tonnen |
@@ -433,7 +437,7 @@ Tabelle 1: Lebensmittel, hergestellt von Betrieben gem. § 9 Abs. 2 Satz 1 Nr. 1
 | Antipasti, Pesto und vegane beziehungsweise vegetarische Brotaufstriche | 320 Tonnen |
 | Suppen, Soßen, Fonds (flüssig) | 940 000 Liter |
 | Suppen, Soßen, Fonds (pulverförmig) | 150 Tonnen |
-| Sprossen | 80 Tonnen |
+| Sprossen | 10 Tonnen |
 
 Tabelle 2: Lebensmittel, hergestellt oder verarbeitet von Betrieben gem. § 9 Abs. 2 Satz 1 Nr. 2 GesVSV
 

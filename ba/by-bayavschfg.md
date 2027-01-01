@@ -3,14 +3,14 @@ land: BY
 abkuerzung: AVBaySchFG
 titel: Verordnung zur Ausführung des Bayerischen Schulfinanzierungsgesetzes
 kurztitel: Ausführungsverordnung Schulfinanzierungsgesetz
-stand: Fassung gültig ab 01.01.2026
-gilt_ab: '2026-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayAVSchFG
 ---
 
 # Verordnung zur Ausführung des Bayerischen Schulfinanzierungsgesetzes (AVBaySchFG)
 
-Stand: Fassung gültig ab 01.01.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayAVSchFG>
 
@@ -174,9 +174,9 @@ Die Bewilligung der Ausgleichsbeträge für kommunale Fachschulen obliegt den Re
 (2) Die staatlichen Zuweisungen sind in die folgenden Haushaltsjahre übertragbar.
 
 <!-- norm id="par13c" -->
-## § 13c Finanzierung schulischer Digitalinfrastruktur, staatliche Zuweisungen (zu Art. 5 Abs. 3, Art. 30 BaySchFG)
+## § 13c Finanzierung schulischer Digitalinfrastruktur, staatliche Zuweisungen (zu Art. 5 Abs. 3 und 4, Art. 30 BaySchFG)
 
-(1) ¹Die pauschalierten Zuweisungen nach Art. 5 Abs. 3 BaySchFG werden auf der Grundlage einer stichprobenbasierten Erhebung der Ist-Kosten festgesetzt. ²Erhoben werden folgende Kostengruppen, soweit sie die technische Administration, Wartung und Pflege der schulischen Digitalinfrastruktur betreffen:
+(1) ¹Die pauschalierten Zuweisungen nach Art. 5 Abs. 4 BaySchFG werden auf der Grundlage einer stichprobenbasierten Erhebung der Ist-Kosten festgesetzt. ²Erhoben werden folgende Kostengruppen, soweit sie die technische Administration, Wartung und Pflege der schulischen Digitalinfrastruktur betreffen:
 
 - 1\. Kosten für eigenes Personal der Schulaufwandsträger,
 - 2\. Kosten für Verträge mit externen Dienstleistern,
@@ -184,7 +184,7 @@ Die Bewilligung der Ausgleichsbeträge für kommunale Fachschulen obliegt den Re
 
 ³In der Kostengruppe 1 nach Satz 2 Nr. 1 werden für kommunale Beamte und Tarifangestellte die Kosten eines Arbeitsplatzes im öffentlichen Dienst sowie im Einzelfall vertraglich geregelte Zulagen und Zuschläge für IT-Fachkräfte berücksichtigt. ⁴In der Kostengruppe 2 nach Satz 2 Nr. 2 werden mit Ausnahme von Material- oder Sachkosten die Kosten berücksichtigt, die bei Inanspruchnahme von Einzelbeauftragungen, Rahmenverträgen mit festgelegten Kontingenten oder Pauschalverträgen anfallen. ⁵Die Kostengruppe 3 nach Satz 2 Nr. 3 umfasst die Lizenzen für eine Geräteverwaltung der schulisch genutzten End- geräte sowie Wartungskosten für Office-Pakete und Videokonferenzlösungen.
 
-(2) Die Höhe der pauschalierten Zuweisung wird wie folgt ermittelt:
+(2) Die Höhe der pauschalierten Zuweisungen nach Art. 5 Abs. 4 BaySchFG wird wie folgt ermittelt:
 
 - 1\. die nach Abs. 1 Satz 1 erhobenen Ist-Kosten werden gemäß dem Anteil der von der Erhebung umfassten Vollzeitschülerinnen und -schüler an der Gesamtvollzeitschülerzahl nach den Amtlichen Schuldaten des dem Erhebungszeitpunkt vorangegangenen Schuljahres zu Gesamtkosten hochgerechnet, wobei
   - a) die Kosten nach Abs. 1 Satz 2 Nr. 1 mit Ausnahme statischer Entgeltbestandteile und einmaliger oder monatlicher Sonderzahlungen und die Kosten nach Abs. 1 Satz 2 Nr. 2 um die Tariferhöhungen im öffentlichen Dienst für die beiden dem Jahr der erhobenen Ist-Kosten folgenden Kalenderjahre fortgerechnet werden und
@@ -195,12 +195,12 @@ Die Bewilligung der Ausgleichsbeträge für kommunale Fachschulen obliegt den Re
     berücksichtigt werden;
 - 2\. die Hälfte der nach Nr. 1 ermittelten Gesamtkosten wird gleichmäßig auf die Gesamtheit der Vollzeitschülerinnen und -schüler verteilt, wobei allgemeinbildende Schulen mit einer Schülerzahl von weniger als 50 Schülerinnen und Schülern mit einer Schülerzahl von 50 angesetzt und Schülerinnen und Schüler an Berufsschulen, Berufsfachschulen, Fachschulen und Fachakademien im Sinn des Art. 6 Abs. 2 Nr. 2 BayEUG sowie an Förderschulen im Sinn des Art. 6 Abs. 2 Nr. 3 BayEUG mit dem Faktor 1,20 gewichtet werden.
 
-(3) Es wird je Schülerin und Schüler und Haushaltsjahr
+(3) Als pauschalierte Zuweisung nach Art. 5 Abs. 4 BaySchFG wird je Schülerin und Schüler und Haushaltsjahr
 
-- 1\. an allgemeinbildenden Schulen im Sinn des Art. 6 Abs. 2 Nr. 1 BayEUG, an Wirtschaftsschulen, Fachoberschulen und Berufsoberschulen im Sinn des Art. 6 Abs. 2 Nr. 2 BayEUG und an Klinikschulen im Sinn des Art. 6 Abs. 2 Nr. 4 BayEUG ein Betrag von 51,23 €,
-- 2\. in Teilzeitklassen an Berufsschulen zur sonderpädagogischen Förderung ein Betrag von 33,80 €,
-- 3\. in Teilzeitklassen an beruflichen Schulen im Sinn des Art. 6 Abs. 2 Nr. 2 BayEUG ein Betrag von 24,58 € und
-- 4\. an Berufsschulen, Berufsfachschulen, Fachschulen und Fachakademien im Sinn des Art. 6 Abs. 2 Nr. 2 BayEUG sowie an nicht von Nr. 2 umfassten Förderschulen im Sinn des Art. 6 Abs. 2 Nr. 3 BayEUG ein Betrag von 61,47 €
+- 1\. an allgemeinbildenden Schulen im Sinn des Art. 6 Abs. 2 Nr. 1 BayEUG, an Wirtschaftsschulen, Fachoberschulen und Berufsoberschulen im Sinn des Art. 6 Abs. 2 Nr. 2 BayEUG und an Klinikschulen im Sinn des Art. 6 Abs. 2 Nr. 4 BayEUG ein Betrag von 52,53 €,
+- 2\. in Teilzeitklassen an Berufsschulen zur sonderpädagogischen Förderung ein Betrag von 34,66 €,
+- 3\. in Teilzeitklassen an beruflichen Schulen im Sinn des Art. 6 Abs. 2 Nr. 2 BayEUG ein Betrag von 25,21 € und
+- 4\. an Berufsschulen, Berufsfachschulen, Fachschulen und Fachakademien im Sinn des Art. 6 Abs. 2 Nr. 2 BayEUG sowie an nicht von Nr. 2 umfassten Förderschulen im Sinn des Art. 6 Abs. 2 Nr. 3 BayEUG ein Betrag von 63,03 €
 
 gewährt.
 
@@ -315,12 +315,12 @@ Für die Berechnung der Zuschüsse an die Träger beruflicher Schulen gilt § 12
 
 (2) Die Ersatzleistungen werden an die Schulen zur monatlichen Verrechnung mit den Ersatzberechtigten verteilt.
 
-(3) ¹Die Schulen berichten dem Landesamt bis zum 10. Oktober jeden Jahres nach dem Stand vom 1. Oktober Schülerzahl und Höhe des für die einzelne Schülerin bzw. den einzelnen Schüler festgesetzten monatlichen Schulgeldes und erhalten darauf in den Monaten November, Februar und Mai als Abschlagszahlungen jeweils den dreifachen Betrag des für den Monat Oktober sich ergebenden Zuschusses. ²Am Ende des Schuljahres sind dem Landesamt namentliche Schülerlisten vorzulegen, die die Zahl der Monate, für die Schulgeld zu entrichten war, und den Sollbetrag Schulgeldersatz enthalten. ³Den Schülerlisten ist eine Erklärung des Schulträgers beizufügen, daß mit den Ersatzberechtigten schriftliche Vereinbarungen über die Höhe eines Schulgeldes mindestens in Höhe des Schulgeldersatzes vorliegen und die Ersatzberechtigten über die Höhe des staatlichen Schulgeldersatzes und die Tatsache der Verrechnung mit der Schulgeldforderung schriftlich informiert wurden. ⁴Die Schulen fordern von den Ersatzberechtigten ferner eine schriftliche Erklärung, daß im Rahmen einer anderweitigen öffentlichen Förderung das Schulgeld nicht ersetzt wird und stellen durch geeignete Maßnahmen sicher, daß sie unverzüglich davon unterrichtet werden, wenn sich an diesem Sachverhalt etwas ändern sollte. ⁵Die entsprechenden Unterlagen sind für eine Überprüfung durch das Landesamt bereitzuhalten.
+(3) ¹Die Schulen berichten dem Landesamt bis zum 10. Oktober jeden Jahres nach dem Stand vom 1. Oktober Schülerzahl und Höhe des für die einzelne Schülerin bzw. den einzelnen Schüler festgesetzten monatlichen Schulgeldes und erhalten darauf in den Monaten November, Februar und Mai als Abschlagszahlungen jeweils den dreifachen Betrag des für den Monat Oktober sich ergebenden Zuschusses. ²Am Ende des Schuljahres sind dem Landesamt namentliche Schülerlisten vorzulegen, die die Zahl der Monate, für die Schulgeld zu entrichten war, und den Sollbetrag Schulgeldersatz enthalten. ³Den Schülerlisten ist eine Erklärung des Schulträgers beizufügen, daß mit den Ersatzberechtigten Vereinbarungen in Textform über die Höhe eines Schulgeldes mindestens in Höhe des Schulgeldersatzes vorliegen und die Ersatzberechtigten über die Höhe des staatlichen Schulgeldersatzes und die Tatsache der Verrechnung mit der Schulgeldforderung in Textform informiert wurden. ⁴Die Schulen fordern von den Ersatzberechtigten ferner eine Erklärung in Textform, daß im Rahmen einer anderweitigen öffentlichen Förderung das Schulgeld nicht ersetzt wird und stellen durch geeignete Maßnahmen sicher, daß sie unverzüglich davon unterrichtet werden, wenn sich an diesem Sachverhalt etwas ändern sollte. ⁵Die entsprechenden Unterlagen sind für eine Überprüfung durch das Landesamt bereitzuhalten.
 
 <!-- norm id="par23" -->
 ## § 23 Inkrafttreten, Übergangsregelung
 
-¹Diese Verordnung tritt mit Wirkung vom 1. August 1996 in Kraft. ²Abweichend von Satz 1 tritt § 14 Nr. 2 Buchst. b mit Wirkung vom 1. Januar 1996 und § 7 Abs. 3 Sätze 2 und 4 mit Wirkung vom 1. Januar 1997 in Kraft. ³§ 11 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+¹Diese Verordnung tritt mit Wirkung vom 1. August 1996 in Kraft. ²Abweichend von Satz 1 tritt § 14 Nr. 2 Buchst. b mit Wirkung vom 1. Januar 1996 und § 7 Abs. 3 Sätze 2 und 4 mit Wirkung vom 1. Januar 1997 in Kraft.
 
 <!-- norm id="schlussformel" -->
 ## Schlussformel

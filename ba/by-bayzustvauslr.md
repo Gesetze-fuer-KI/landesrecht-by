@@ -3,14 +3,14 @@ land: BY
 abkuerzung: ZustVAuslR
 titel: Verordnung über Zuständigkeiten im Ausländerrecht
 kurztitel: Zuständigkeitsverordnung Ausländerrecht
-stand: Fassung gültig ab 16.07.2026
-gilt_ab: '2026-07-16'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayZustVAuslR
 ---
 
 # Verordnung über Zuständigkeiten im Ausländerrecht (ZustVAuslR)
 
-Stand: Fassung gültig ab 16.07.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayZustVAuslR>
 
@@ -63,11 +63,7 @@ Der Vollzug des Aufenthaltsgesetzes (AufenthG) und ausländerrechtlicher Bestimm
 <!-- norm id="par4" -->
 ## § 4 Zentrale Stelle für die Einwanderung von Fachkräften
 
-(1) ¹Die Zentrale Stelle für die Einwanderung von Fachkräften ist landesweit für das beschleunigte Fachkräfteverfahren nach § 81a AufenthG zuständig. ²Die Zentrale Stelle für die Einwanderung von Fachkräften soll hierbei einheitlicher und bayernweit zuständiger Ansprechpartner für die Arbeitgeber sein. ³Die Zuständigkeit der Kreisverwaltungsbehörden für Anträge auf ein beschleunigtes Fachkräfteverfahren nach § 81a AufenthG bleibt daneben unberührt.
-
-(2) Mit Abschluss der Vereinbarung nach § 81a Abs. 2 AufenthG über das beschleunigte Verfahren ist ausschließlich diejenige Ausländerbehörde zuständig, mit der die Vereinbarung geschlossen wurde.
-
-(3) Abweichend von den Abs. 1 und 2 ist für Anträge von Pflegefachkräften sowie Angehörigen der Gesundheitsfachberufe im Sinn der in § 3 Abs. 1 Satz 1 Nr. 1 der Heilberufeverordnung (HeilBV) genannten Berufsgesetze und Angehörigen der Approbationsberufe im Sinn der in § 1 Abs. 1 Satz 1 HeilBV genannten Berufsgesetze auf ein beschleunigtes Fachkräfteverfahren nach § 81a AufenthG ausschließlich die Zentrale Stelle für die Einwanderung von Fachkräften zuständig.
+¹Die Zentrale Stelle für die Einwanderung von Fachkräften ist landesweit für das beschleunigte Fachkräfteverfahren nach § 81a AufenthG zuständig. ²Die Zentrale Stelle für die Einwanderung von Fachkräften soll hierbei einheitlicher und bayernweit zuständiger Ansprechpartner für die Arbeitgeber sein.
 
 <!-- norm id="par5" -->
 ## § 5 Landesamt
@@ -120,15 +116,15 @@ Erlässt die oberste Landesbehörde eine Abschiebungsanordnung nach § 58a Aufen
 
 (4) Geht der Entscheidung nach Abs. 3 Nr. 5 eine Zurückschiebung durch eine mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragte Behörde oder sonst durch eine Polizeibehörde voraus, ist die Kreisverwaltungsbehörde zuständig, in deren Bezirk der Ausländer aufgegriffen wurde.
 
+<!-- norm id="par7a" -->
+## § 7a Übergangsregelung
+
+Für Anträge, die bis zum Ablauf des 31. Dezember 2026 gestellt werden, ist § 4 in der am 31. Dezember 2026 geltenden Fassung weiter anzuwenden.
+
 <!-- norm id="par8" -->
 ## § 8 Inkrafttreten
 
 Diese Verordnung tritt mit Wirkung vom 1. August 2018 in Kraft.
-
-<!-- norm id="par8a" -->
-## § 8a Übergangsregelung
-
-Für Anträge, die bis zum Ablauf des 30. Juni 2025 gestellt werden, gilt die ausschließliche Zuständigkeit nach § 4 Abs. 3 nur für Anträge von Pflegefachkräften auf ein beschleunigtes Fachkräfteverfahren nach § 81a AufenthG.
 
 <!-- norm id="schlussformel" -->
 ## Schlussformel

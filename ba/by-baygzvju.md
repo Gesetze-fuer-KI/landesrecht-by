@@ -3,14 +3,14 @@ land: BY
 abkuerzung: GZVJu
 titel: Verordnung über gerichtliche Zuständigkeiten im Bereich des Staatsministeriums der Justiz
 kurztitel: Gerichtliche Zuständigkeitsverordnung Justiz
-stand: Fassung gültig ab 01.10.2026
-gilt_ab: '2026-10-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayGZVJu
 ---
 
 # Verordnung über gerichtliche Zuständigkeiten im Bereich des Staatsministeriums der Justiz (GZVJu)
 
-Stand: Fassung gültig ab 01.10.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayGZVJu>
 
@@ -71,7 +71,7 @@ in Verbindung mit §§ 1, 3 Nrn. 2 bis 6, 8, 12, 13, 14, 15, 18, 20, 21, 22a, 24
 <!-- norm id="par1" -->
 #### § 1 Zivilsenate des Oberlandesgerichts München in Augsburg
 
-(1) ¹Für die Landgerichtsbezirke Augsburg, Kempten (Allgäu) und Memmingen bestehen sechs Zivilsenate des Oberlandesgerichts München in Augsburg. ²Zwei Zivilsenate sind zugleich Familiensenate.
+(1) ¹Für die Landgerichtsbezirke Augsburg, Kempten (Allgäu) und Memmingen bestehen fünf Zivilsenate des Oberlandesgerichts München in Augsburg. ²Zwei Zivilsenate sind zugleich Familiensenate.
 
 (2) Den Zivilsenaten in Augsburg werden die Verhandlungen und Entscheidungen über die in § 119 Abs. 1 Nr. 1 Buchst. a und Nr. 2 des Gerichtsverfassungsgesetzes (GVG) aufgeführten Rechtsmittel mit Ausnahme folgender Angelegenheiten übertragen:
 
@@ -80,7 +80,7 @@ in Verbindung mit §§ 1, 3 Nrn. 2 bis 6, 8, 12, 13, 14, 15, 18, 20, 21, 22a, 24
   - b) enteignendem und enteignungsgleichem Eingriff,
   - c) Aufopferung,
   - d) öffentlich-rechtlicher Verwahrung,
-  - e) Amtshaftung und
+  - e) Amtshaftung oder
   - f) nach dem Gesetz über die Entschädigung für Strafverfolgungsmaßnahmen
   betreffen,
 - 2\. Berufungen und Beschwerden, die
@@ -98,8 +98,10 @@ in Verbindung mit §§ 1, 3 Nrn. 2 bis 6, 8, 12, 13, 14, 15, 18, 20, 21, 22a, 24
   - m) das Wertpapierbereinigungsrecht,
   - n) den unlauteren Wettbewerb,
   - o) Streitigkeiten über Ansprüche – gleich aus welchem Rechtsgrund – aus bereits bewirkten oder erst bevorstehenden Veröffentlichungen durch Druckerzeugnisse, Bild- und Tonträger jeder Art, insbesondere Presse, Rundfunk (Hörfunk, Fernsehen), Film und Internet,
-  - p) erbrechtliche Streitigkeiten und
-  - q) insolvenzbezogene Streitigkeiten und Anfechtungssachen nach dem Anfechtungsgesetz
+  - p) erbrechtliche Streitigkeiten,
+  - q) insolvenzbezogene Streitigkeiten und Anfechtungssachen nach dem Anfechtungsgesetz,
+  - r) Streitigkeiten über Ansprüche von Anlegern auf der Grundlage von Pflichtverletzungen im Zusammenhang mit dem Erwerb von Beteiligungen oder anderen Rechten an oder aus Kapitalanlagemodellen, die öffentlich angeboten werden, ohne Streitigkeiten über die individuelle Anschaffung von Sachen einschließlich Immobilien oder den Abschluss von Versicherungsverträgen oder
+  - s) Streitigkeiten über Ansprüche aus der Haftung von Steuerberatern aufgrund erbrachter steuerberatender Berufstätigkeit, auch wenn der Anspruch im Wege der Einwendung geltend gemacht wird
   betreffen, und
 - 3\. Erinnerungen und Beschwerden in Kostensachen, soweit es sich nicht um die Festsetzung des Streitwerts handelt.
 
@@ -1046,7 +1048,7 @@ der Präsident des Landgerichts München I.
 
 (1) Für Verfahren nach den §§ 7, 8, 8a, 14 Abs. 2, § 16 Abs. 2, § 17 Abs. 2, § 20 Abs. 2, § 26 Abs. 2, § 27 Abs. 2, § 28 Abs. 2, § 29 Abs. 2, § 30 Abs. 2, § 31 Abs. 2 und § 33 Abs. 4, die am 30. April 2020 vor dem Oberlandesgericht anhängig waren, und ihre Folgeentscheidungen bleibt das Oberlandesgericht zuständig.
 
-(2) Für Verfahren nach § 1 Abs. 2 Nr. 2 Buchst. o bis q, die am 30. April 2020 vor den Zivilsenaten in Augsburg anhängig waren, und ihre Folgeentscheidungen bleiben die Zivilsenate in Augsburg zuständig.
+(2) Für Verfahren nach § 1 Abs. 2 Nr. 2 Buchst. o bis q, die am 30. April 2020 vor den Zivilsenaten in Augsburg anhängig waren, und für Verfahren nach § 1 Abs. 2 Nr. 2 Buchst. r und s, die am 31. Dezember 2026 vor den Zivilsenaten in Augsburg anhängig waren, und ihre jeweiligen Folgeentscheidungen bleiben die Zivilsenate in Augsburg zuständig.
 
 (3) Die §§ 55a bis 55d gelten nicht für Strafsachen, in denen zum 1. Oktober 2022 bereits das Hauptverfahren eröffnet war.
 

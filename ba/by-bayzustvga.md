@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: ZustV-GA
 titel: Verordnung über gewerbeaufsichtliche Zuständigkeiten
-stand: Fassung gültig ab 01.07.2026
-gilt_ab: '2026-07-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayZustVGA
 ---
 
 # Verordnung über gewerbeaufsichtliche Zuständigkeiten (ZustV-GA)
 
-Stand: Fassung gültig ab 01.07.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayZustVGA>
 
@@ -167,7 +167,7 @@ Emilia Müller, Staatsministerin
 | 14.1 | Ausgabe von Untersuchungsberechtigungsscheinen und Erhebungsbögen für Untersuchungen nach § 32 Abs. 1, § 33 Abs. 1 JArbSchG an bayerische Schüler |  | zuletzt besuchte bayerische Schule |  |
 | 14.2 | § 4 JArbSchUV hinsichtlich der Ausgabe von Untersuchungsbögen |  | Kassenärztliche Vereinigung Bayerns oder die von ihr im Einvernehmen mit dem StMAS benannte Stelle |  |
 | **15.** | **Mutterschutzgesetz (MuSchG)** |  |  |  |
-|  | § 17 Abs. 2 Satz 1 MuSchG |  | GAA OFr. für OFr., UFr., MFr. und OPf., im Übrigen GAA OB |  |
+|  | § 17 Abs. 2 Satz 1 MuSchG |  | GAA OFr. für OFr., UFr., MFr., OPf., NB, Schw. |  |
 | **16.** | **Bundeselterngeld- und Elternzeitgesetz (BEEG)** |  |  |  |
 |  | § 18 Abs. 1 Satz 4 und 5 BEEG |  | wie Nr. 15 |  |
 | **17.** | **Chemikaliengesetz (ChemG)** |  |  |  |

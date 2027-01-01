@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: AVBayHIG
 titel: Ausführungsverordnung zum Bayerischen Hochschulinnovationsgesetz
-stand: Fassung gültig ab 01.03.2026
-gilt_ab: '2026-03-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayAVHIG
 ---
 
 # Ausführungsverordnung zum Bayerischen Hochschulinnovationsgesetz (AVBayHIG)
 
-Stand: Fassung gültig ab 01.03.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayAVHIG>
 
@@ -159,7 +159,7 @@ Auf Grund des Art. 55 Abs. 2 Satz 1 und 2 und des Art. 96 Abs. 7 Satz 3 des Baye
   | b) | Universitäten mit Klinika im Sinne des Bayerischen Universitätsklinikagesetzes | 4,5 %, |
   | c) | Hochschulen für angewandte Wissenschaften | 5 %, |
   | d) | Kunsthochschulen | 8 %; |
-- 2\. einem weiteren Anteil von 7 % der Lehrveranstaltungsstunden aller der jeweiligen Hochschule zur Verfügung stehenden Stellen für hauptberufliches Lehrpersonal für Hochschulen für angewandte Wissenschaften;
+- 2\. einem weiteren Anteil von 7 % der Lehrveranstaltungsstunden aller der jeweiligen Hochschule zur Verfügung stehenden Stellen für hauptberufliches Lehrpersonal für Hochschulen für angewandte Wissenschaften bezogen auf die jeweils bestehende oder festgesetzte Regellehrverpflichtung;
 - 3\. den der Regellehrverpflichtung entsprechenden Zahl von Lehrveranstaltungsstunden von Stellen, die im Haushaltsplan mit einer entsprechenden Zweckbestimmung oder als kapazitätsneutral ausgewiesen werden.
 
 ²Zusätzlich zu dem nach Satz 1 berechneten Deputats-Budget erhält
@@ -291,9 +291,9 @@ Kunsthochschulen, die Promotionen und Habilitationen in ihren wissenschaftlichen
 
 (1) ¹Für die in Art. 96 Abs. 7 Satz 1 BayHIG vorausgesetzte angemessene Forschungsstärke muss die Hochschule mindestens gewährleisten, dass
 
-- 1\. der wissenschaftlichen Einrichtung in der Regel mindestens zwölf Professorinnen und Professoren angehören, die die Voraussetzungen nach den Abs. 2 und 3 erfüllen,
-- 2\. die Gruppe der Professorinnen und Professoren nach Nr. 1 innerhalb des Forschungsbereichs ein angemessen differenziertes Forschungsspektrum abdeckt,
-- 3\. in der Gruppe der Professorinnen und Professoren nach Nr. 1 angemessene Erfahrung bei der Betreuung von Promotionsverfahren und in der Bewertung von Dissertationen besteht und
+- 1\. der wissenschaftlichen Einrichtung in der Regel mindestens zwölf Professorinnen und Professoren angehören und alle der Einrichtung angehörenden Professorinnen und Professoren die Voraussetzungen nach den Abs. 2 und 3 erfüllen,
+- 2\. die Professorinnen und Professoren nach Nr. 1 insgesamt innerhalb des Forschungsbereichs ein angemessen differenziertes Forschungsspektrum abdecken,
+- 3\. die Professorinnen und Professoren nach Nr. 1 insgesamt angemessene Erfahrung bei der Betreuung von Promotionsverfahren und in der Bewertung von Dissertationen haben und
 - 4\. die Qualität der Promotionsverfahren insbesondere durch Regelungen in einer Satzung einer Hochschule gesichert werden, nach denen
   - a) bei der Erstbegutachtung in Promotionsverfahren nur Professorinnen und Professoren tätig werden dürfen, die die Voraussetzungen nach Abs. 2 erfüllen und über angemessene Erfahrung bei der Betreuung von Promotionsverfahren und in der Bewertung von Dissertationen verfügen,
   - b) für Professorinnen und Professoren, die während der Laufzeit der Befristung des Promotionsrechts Mitglieder der wissenschaftlichen Einrichtung werden, die Voraussetzungen nach Abs. 2 gegeben sind.
@@ -309,7 +309,7 @@ Kunsthochschulen, die Promotionen und Habilitationen in ihren wissenschaftlichen
     - aa) in technischen Fächern sechs,
     - bb) in nicht-technischen Fächern sieben.
 
-²Zudem muss ihnen für die Durchführung anwendungsbezogener Forschungs- und Entwicklungsvorhaben eine Ermäßigung ihrer Lehrverpflichtung im Umfang von mindestens vier Lehrveranstaltungsstunden gewährt sein. ³Professorinnen und Professoren sind nach Satz 1 Nr. 2 hinreichend qualifiziert, wenn sie die Voraussetzung des Art. 57 Abs. 1 Satz 1, 3 und 4 BayHIG erfüllen. ⁴Die Beträge der einzuwerbenden Drittmittel in Satz 1 Nr. 2 Buchst. a erhöhen sich alle drei Jahre zum 1. Januar um 7 % und werden in der jeweils geltenden Höhe durch das Staatsministerium bekannt gemacht. ⁵Die Zeiträume nach Satz 1 Nr. 2 verlängern sich für Zeiten der Betreuung eines Kindes oder mehrerer Kinder unter 18 Jahren und Zeiten für die Pflege eines oder mehrerer pflegebedürftiger Angehörigen um bis zu zwei Jahre je Kind oder Pflegefall.
+²Zudem muss ihnen für die Durchführung anwendungsbezogener Forschungs- und Entwicklungsvorhaben eine Ermäßigung ihrer Lehrverpflichtung im Umfang von mindestens vier Lehrveranstaltungsstunden gewährt sein. ³Professorinnen und Professoren sind nach Satz 1 Nr. 2 hinreichend qualifiziert, wenn sie die Voraussetzung des Art. 57 Abs. 1 Satz 1, 3 und 4 BayHIG erfüllen. ⁴Die Beträge der einzuwerbenden Drittmittel in Satz 1 Nr. 2 Buchst. a erhöhen sich alle drei Jahre, erstmals zum 1. Januar 2027, um 7 % und werden in der jeweils geltenden Höhe durch das Staatsministerium bekannt gemacht. ⁵Die Zeiträume nach Satz 1 Nr. 2 verlängern sich für Zeiten der Betreuung eines Kindes oder mehrerer Kinder unter 18 Jahren und Zeiten für die Pflege eines oder mehrerer pflegebedürftiger Angehörigen um bis zu zwei Jahre je Kind oder Pflegefall.
 
 (3) ¹Anstelle der in Abs. 2 Satz 1 Nr. 2 genannten Nachweise für herausragende Leistungen können auch in der anwendungsbezogenen Forschung einschließlich in der beruflichen Praxis erbrachte geeignete Forschungstätigkeiten sowie erteilte Patente berücksichtigt werden, soweit diese ein den Leistungen nach Abs. 2 Satz 1 Nr. 2 vergleichbares Gewicht haben. ²Nachweise im Sinne des Satzes 1 können auch für Fachbereiche Berücksichtigung finden, die an Universitäten nicht vorkommen, wie etwa Soziale Arbeit, Pflege und Gesundheit.
 
@@ -318,9 +318,11 @@ Kunsthochschulen, die Promotionen und Habilitationen in ihren wissenschaftlichen
 (5) Die Hochschule unterrichtet das Staatsministerium unverzüglich über Änderungen, die Auswirkungen auf die Voraussetzungen für die Verleihung des Promotionsrechts haben.
 
 <!-- norm id="par20" -->
-### § 20 Zusammenwirken von Hochschulen
+### § 20 Zusammenwirken von Hochschulen; angewandte wissenschaftliche Designforschung
 
-¹Die antragstellende Hochschule kann zur Erfüllung der Kriterien nach § 19 Abs. 1 durch Vereinbarung mit bis zu drei weiteren Hochschulen zusammenwirken. ²Wirkt die antragstellende Hochschule mit mehr als einer weiteren Hochschule zusammen, erhöht sich die Anzahl der nach § 19 Abs. 1 Satz 1 Nr. 1 erforderlichen Mitglieder der wissenschaftlichen Einrichtung je zusätzlicher Hochschule um drei. ³Bei einem Zusammenwirken nach Satz 1 müssen jeweils mindestens drei Professorinnen und Professoren aller weiteren Hochschulen, die die Voraussetzungen nach § 19 Abs. 2 erfüllen, als Mitglieder der wissenschaftlichen Einrichtung mitwirken. ⁴Die Mehrheit der Professorinnen und Professoren, die der wissenschaftlichen Einrichtung als Mitglieder angehören, sollen in der Regel Mitglieder der antragstellenden Hochschule sein.
+(1) ¹Die antragstellende Hochschule kann zur Erfüllung der Kriterien nach § 19 Abs. 1 durch Vereinbarung mit bis zu drei weiteren Hochschulen zusammenwirken. ²Wirkt die antragstellende Hochschule mit mehr als einer weiteren Hochschule zusammen, erhöht sich die Anzahl der nach § 19 Abs. 1 Satz 1 Nr. 1 erforderlichen Mitglieder der wissenschaftlichen Einrichtung je zusätzlicher Hochschule um drei. ³Bei einem Zusammenwirken nach Satz 1 müssen jeweils mindestens drei Professorinnen und Professoren aller weiteren Hochschulen als Mitglieder der wissenschaftlichen Einrichtung mitwirken und alle mitwirkenden Professorinnen und Professoren die Voraussetzungen nach § 19 Abs. 2 erfüllen. ⁴Die Mehrheit der Professorinnen und Professoren, die der wissenschaftlichen Einrichtung als Mitglieder angehören, sollen in der Regel Mitglieder der antragstellenden Hochschule sein.
+
+(2) ¹Abweichend von Abs. 1 Satz 1 kann die antragstellende Hochschule in der angewandten wissenschaftlichen Designforschung durch Vereinbarung auch mit mehr als drei weiteren Hochschulen zusammenwirken. ²Abs. 1 Satz 2 kommt nicht zur Anwendung. ³Bei einem Zusammenwirken nach Satz 1 müssen jeweils mindestens zwei Professorinnen oder Professoren aller weiteren Hochschulen an der wissenschaftlichen Einrichtung mitwirken und alle mitwirkenden Professorinnen und Professoren die Voraussetzungen nach § 19 Abs. 2 erfüllen.
 
 <!-- gliederung id="teil4" ebene="1" -->
 ## Teil 4 Bauherreneigenschaft und Liegenschaftsverantwortung
@@ -664,7 +666,9 @@ die als Department Heads bezeichneten Leitungen der wissenschaftlichen Einrichtu
 <!-- norm id="par40" -->
 #### § 40 Universität Regensburg
 
-(1) ¹Abweichend von Art. 35 Abs. 1 Satz 1 BayHIG gehören dem Senat an:
+(1) Abweichend von Art. 30 Abs. 1 Satz 1 Nr. 2 BayHIG gehören der Hochschulleitung nach Maßgabe der Grundordnung bis zu fünf weitere gewählte Mitglieder an.
+
+(2) ¹Abweichend von Art. 35 Abs. 1 Satz 1 BayHIG gehören dem Senat an:
 
 - 1\. je eine Vertreterin oder ein Vertreter der hauptberuflichen Hochschullehrerinnen und Hochschullehrer aus jeder Fakultät,
 - 2\. zwei Vertreterinnen oder Vertreter der wissenschaftlichen und künstlerischen Mitarbeiterinnen, Mitarbeiter und Promovierenden,
@@ -674,7 +678,7 @@ die als Department Heads bezeichneten Leitungen der wissenschaftlichen Einrichtu
 
 ²Näheres zur Bestimmung der Vertreterinnen und Vertreter der Hochschullehrerinnen und Hochschullehrer aus den Fakultäten zur Wahl in den Senat regelt die Grundordnung.
 
-(2) ¹Abweichend von Art. 36 Abs. 1 Satz 1 BayHIG gehören dem Hochschulrat an:
+(3) ¹Abweichend von Art. 36 Abs. 1 Satz 1 BayHIG gehören dem Hochschulrat an:
 
 - 1\. fünf Vertreterinnen oder Vertreter der hauptberuflichen Hochschullehrerinnen und Hochschullehrer aus unterschiedlichen Fakultäten,
 - 2\. eine Vertreterin oder ein Vertreter der wissenschaftlichen und künstlerischen Mitarbeiterinnen, Mitarbeiter und Promovierenden,
@@ -682,7 +686,7 @@ die als Department Heads bezeichneten Leitungen der wissenschaftlichen Einrichtu
 - 4\. zwei Vertreterinnen oder Vertreter der Studierenden,
 - 5\. neun Persönlichkeiten aus Wissenschaft und Kultur, insbesondere aus Wirtschaft und beruflicher Praxis.
 
-²Die Mitglieder nach Satz 1 Nr. 1 bis 4 werden auf Vorschlag der dem Senat angehörenden Mitglieder der jeweiligen Gruppe aus deren Mitte durch den Senat beschränkt auf die Amtszeit des Senats gewählt. ³Die oder der Vorsitzende des Senats gehört dem Hochschulrat kraft Amtes an, wenn sie oder er gewähltes Mitglied des Senats nach Abs. 1 Satz 1 Nr. 1 bis 4 ist. ⁴Die in Satz 1 festgelegte Anzahl der Vertreterinnen und Vertreter derjenigen Gruppe, der die oder der Vorsitzende des Senats angehört, verringert sich um eine Vertreterin oder einen Vertreter. ⁵Scheidet ein internes Mitglied des Hochschulrats im Sinne von Satz 1 Nr. 1 bis 4 und Satz 3 vorzeitig aus dem Hochschulrat aus, hat der Senat unverzüglich die Vertreterinnen und Vertreter entsprechend der vorstehenden Sätze 1 bis 4 neu zu bestimmen.
+²Die Mitglieder nach Satz 1 Nr. 1 bis 4 werden auf Vorschlag der dem Senat angehörenden Mitglieder der jeweiligen Gruppe aus deren Mitte durch den Senat beschränkt auf die Amtszeit des Senats gewählt. ³Die oder der Vorsitzende des Senats gehört dem Hochschulrat kraft Amtes an, wenn sie oder er gewähltes Mitglied des Senats nach Abs. 2 Satz 1 Nr. 1 bis 4 ist. ⁴Die in Satz 1 festgelegte Anzahl der Vertreterinnen und Vertreter derjenigen Gruppe, der die oder der Vorsitzende des Senats angehört, verringert sich um eine Vertreterin oder einen Vertreter. ⁵Scheidet ein internes Mitglied des Hochschulrats im Sinne von Satz 1 Nr. 1 bis 4 und Satz 3 vorzeitig aus dem Hochschulrat aus, hat der Senat unverzüglich die Vertreterinnen und Vertreter entsprechend der vorstehenden Sätze 1 bis 4 neu zu bestimmen.
 
 <!-- norm id="par41" -->
 #### § 41 Julius-Maximilians-Universität Würzburg
@@ -697,7 +701,9 @@ die als Department Heads bezeichneten Leitungen der wissenschaftlichen Einrichtu
 <!-- norm id="par42" -->
 #### § 42 Technische Hochschule Aschaffenburg
 
-Abweichend von Art. 34 Abs. 3 BayHIG kann in der Grundordnung geregelt werden, dass die Erweiterte Hochschulleitung auch über die Verteilung der der Hochschule zugewiesenen Stellen und Mittel beschließt.
+(1) Abweichend von Art. 34 Abs. 3 BayHIG kann in der Grundordnung geregelt werden, dass die Erweiterte Hochschulleitung auch über die Verteilung der der Hochschule zugewiesenen Stellen und Mittel beschließt.
+
+(2) ¹Abweichend von Art. 35 Abs. 3 Nr. 4 und Art. 36 Abs. 5 Satz 1 Nr. 6 BayHIG beschließt der Senat über die Änderung von Studiengängen. ²Der Beschluss über die Einrichtung und Aufhebung von Studiengängen bleibt dem Hochschulrat vorbehalten. ³Art. 77 Abs. 4 BayHIG bleibt unberührt.
 
 <!-- norm id="par43" -->
 #### § 43 Technische Hochschule Augsburg
@@ -855,7 +861,7 @@ Abweichend von Art. 34 Abs. 3 BayHIG kann in der Grundordnung geregelt werden, d
 (2) Die Qualifikation für die Fachlaufbahn Bildung und Wissenschaft mit Einstieg in der vierten Qualifikationsebene als Lehrkraft für besondere Aufgaben an Kunsthochschulen hat erworben, wer neben den allgemeinen beamtenrechtlichen Voraussetzungen
 
 - 1\. je nach den Anforderungen der Stelle die in Abs. 1 Satz 1 Nr. 1 und 2 genannten Voraussetzungen erfüllt oder ein abgeschlossenes Studium von mindestens acht Semestern an Kunsthochschulen nachweist und
-- 2\. nach dem Erwerb der in Nr. 1 genannten Einstellungsvoraussetzungen in wissenschaftlichen Fächern in der Regel eine mindestens zweijährige wissenschaftliche oder praktische Tätigkeit im einschlägigen Fach, in künstlerischen Fächern eine mindestens dreijährige Tätigkeit sowie eine mindestens einjährige Lehrtätigkeit an einer Hochschule im einschlägigen Fach hauptberuflich ausgeübt hat; bei Bewerbern, die die Befähigung für das Lehramt an Gymnasien oder beruflichen Schulen im einschlägigen Fach besitzen, soll an Stelle der Tätigkeit nach Halbsatz 1 eine mindestens dreijährige Unterrichtstätigkeit an Schulen nach dem Erwerb der Befähigung für ein Lehramt in dem jeweiligen Fach nachgewiesen werden, bei Bewerbern für die Hochschule für Fernsehen und Film München soll an Stelle der Tätigkeit nach Halbsatz 1 eine mindestens dreijährige hauptberufliche Tätigkeit im einschlägigen Fach nachgewiesen werden.
+- 2\. nach dem Erwerb der in Nr. 1 genannten Einstellungsvoraussetzungen in wissenschaftlichen Fächern in der Regel eine mindestens zweijährige wissenschaftliche oder praktische Tätigkeit im einschlägigen Fach, in künstlerischen Fächern eine mindestens dreijährige Tätigkeit im einschlägigen Fach hauptberuflich sowie eine mindestens einjährige Lehrtätigkeit an einer Hochschule im einschlägigen Fach hauptberuflich ausgeübt hat; bei Bewerbern, die die Befähigung für das Lehramt an Gymnasien oder beruflichen Schulen im einschlägigen Fach besitzen, soll an Stelle der Tätigkeit nach Halbsatz 1 eine mindestens dreijährige Unterrichtstätigkeit an Schulen nach dem Erwerb der Befähigung für ein Lehramt in dem jeweiligen Fach nachgewiesen werden, bei Bewerbern für die Hochschule für Fernsehen und Film München soll an Stelle der Tätigkeit nach Halbsatz 1 eine mindestens dreijährige hauptberufliche Tätigkeit im einschlägigen Fach nachgewiesen werden.
 
 (3) ¹Die Qualifikation für die Fachlaufbahn Bildung und Wissenschaft mit Einstieg in der vierten Qualifikationsebene als Lehrkraft für besondere Aufgaben an Hochschulen für angewandte Wissenschaften und in Studiengängen der Hochschulen für angewandte Wissenschaften an anderen Hochschulen hat erworben, wer neben den allgemeinen beamtenrechtlichen Voraussetzungen
 
@@ -864,12 +870,12 @@ Abweichend von Art. 34 Abs. 3 BayHIG kann in der Grundordnung geregelt werden, d
 - 3\. pädagogische Eignung nachweist und
 - 4\. nach dem Erwerb der in den Nrn. 1 und 2 genannten Einstellungsvoraussetzungen eine mindestens dreijährige praktische Tätigkeit außerhalb des Hochschulbereichs im einschlägigen Fach hauptberuflich ausgeübt hat.
 
-²Erfordert die Tätigkeit als Lehrkraft für besondere Aufgaben die Befähigung zu künstlerischer Arbeit, so tritt an Stelle von Satz 1 Nr. 1 und 2 als Einstellungsvoraussetzung der Nachweis über ein abgeschlossenes Studium von mindestens acht Semestern an Kunsthochschulen. ³Satz 1 Nr. 3 und 4 bleibt in den von Satz 2 umfassten Fällen unberührt.
+²Erfordert die Tätigkeit als Lehrkraft für besondere Aufgaben die Befähigung zu künstlerischer Arbeit, so tritt an Stelle von Satz 1 Nr. 1 und 2 als Einstellungsvoraussetzung der Nachweis über ein abgeschlossenes Studium von mindestens acht Semestern an Kunsthochschulen. ³Satz 1 Nr. 3 und 4 bleibt in den von Satz 2 umfassten Fällen unberührt. ⁴Auf die Mindestzeit der hauptberuflichen Tätigkeit nach Satz 1 Nr. 4 kann eine Tätigkeit im Hochschulbereich im Umfang von bis zu 18 Monaten angerechnet werden, wenn hierfür dringende dienstliche Gründe bestehen und sich die Bewerberin oder der Bewerber während dieser Tätigkeit besonders bewährt hat.
 
 (4) Soweit es der Eigenart des Fachs und den Anforderungen der Stelle entspricht, kann bei Vorliegen eines besonderen dienstlichen Interesses an der Gewinnung der Bewerberin oder des Bewerbers abweichend von Abs. 3 Satz 1 Nr. 4 auch eingestellt werden, wer
 
 - 1\. vor dem Erwerb der in den Abs. 3 Satz 1 Nr. 1 oder Nr. 2 genannten Einstellungsvoraussetzung eine mindestens dreijährige praktische Tätigkeit außerhalb des Hochschulbereichs im einschlägigen Fach hauptberuflich ausgeübt hat und hierbei hervorragende Leistungen nachweist, oder
-- 2\. aufgrund des § 46 an einer Hochschule tätig ist, dort über mindestens drei Jahre hervorragende Leistungen nachweist und zusätzlich die Voraussetzungen nach Abs. 3 Satz 1 Nr. 2 erfüllt.
+- 2\. aufgrund des § 55 an einer Hochschule tätig ist, dort über mindestens drei Jahre hervorragende Leistungen nachweist und zusätzlich die Voraussetzungen nach Abs. 3 Satz 1 Nr. 2 erfüllt.
 
 <!-- norm id="par55" -->
 ### § 55 Fachlehrer und Fachlehrerinnen als Lehrkräfte für besondere Aufgaben
@@ -887,13 +893,13 @@ Abweichend von Art. 34 Abs. 3 BayHIG kann in der Grundordnung geregelt werden, d
 <!-- norm id="par56" -->
 ### § 56 Lehrkräfte für besondere Aufgaben im privatrechtlichen Arbeitsverhältnis
 
-(1) ¹Lehrkräfte für besondere Aufgaben können, insbesondere wenn die allgemeinen beamtenrechtlichen Voraussetzungen nicht vorliegen oder eine befristete Tätigkeit vorgesehen ist, auch in einem privatrechtlichen Arbeitsverhältnis beschäftigt werden. ²Für die Einstellung gelten die §§ 45 und 46 mit Ausnahme der allgemeinen beamtenrechtlichen Voraussetzungen.
+(1) ¹Lehrkräfte für besondere Aufgaben können, insbesondere wenn die allgemeinen beamtenrechtlichen Voraussetzungen nicht vorliegen oder eine befristete Tätigkeit vorgesehen ist, auch in einem privatrechtlichen Arbeitsverhältnis beschäftigt werden. ²Für die Einstellung gelten die §§ 54 und 55 mit Ausnahme der allgemeinen beamtenrechtlichen Voraussetzungen.
 
-(2) ¹Aus dringenden dienstlichen Gründen können Ausnahmen von dem in § 45 Abs. 1 Satz 1 Nr. 2 genannten Erfordernis zugelassen werden. ²Eine Ausnahme setzt ferner voraus, dass eine hauptberufliche Tätigkeit gemäß § 45 Abs. 1 Satz 1 Nr. 3 Halbsatz 1 nach Abschluss des Hochschulstudiums mindestens drei Jahre ausgeübt worden ist. ³Eine nach § 45 Abs. 2 Nr. 2 erforderliche mindestens einjährige hauptberufliche Lehrtätigkeit an einer Hochschule kann durch eine im einschlägigen Fach ausgeübte mindestens einjährige Tätigkeit als Lehrbeauftragter an einer Hochschule ersetzt werden. ⁴Abweichend von § 46 Satz 1 Nr. 1 und 3 genügt im Bereich der Darstellenden Künste auch eine mindestens fünfjährige einschlägige künstlerische Tätigkeit. ⁵Auf die Mindestzeit der hauptberuflichen Tätigkeit nach § 45 Abs. 3 Satz 1 Nr. 4 sowie § 46 Satz 1 Nr. 3 kann bei Lehrkräften im privatrechtlichen Arbeitsverhältnis an Hochschulen für angewandte Wissenschaften oder in Studiengängen der Hochschulen für angewandte Wissenschaften an anderen Hochschulen eine Tätigkeit im Hochschulbereich angerechnet werden, wenn hierfür dringende dienstliche Gründe bestehen und sich die Bewerberin oder der Bewerber während dieser Tätigkeit besonders bewährt hat.
+(2) ¹Aus dringenden dienstlichen Gründen können Ausnahmen von dem in § 54 Abs. 1 Satz 1 Nr. 2 genannten Erfordernis zugelassen werden. ²Eine Ausnahme setzt ferner voraus, dass eine hauptberufliche Tätigkeit gemäß § 54 Abs. 1 Satz 1 Nr. 3 Halbsatz 1 nach Abschluss des Hochschulstudiums mindestens drei Jahre ausgeübt worden ist. ³Eine nach § 54 Abs. 2 Nr. 2 erforderliche mindestens einjährige hauptberufliche Lehrtätigkeit an einer Hochschule kann durch eine im einschlägigen Fach ausgeübte mindestens einjährige Tätigkeit als Lehrbeauftragter an einer Hochschule ersetzt werden. ⁴Abweichend von § 55 Satz 1 Nr. 1 und 3 genügt im Bereich der Darstellenden Künste auch eine mindestens fünfjährige einschlägige künstlerische Tätigkeit. ⁵Auf die Mindestzeit der hauptberuflichen Tätigkeit nach § 54 Abs. 3 Satz 1 Nr. 4 sowie § 55 Satz 1 Nr. 3 kann bei Lehrkräften im privatrechtlichen Arbeitsverhältnis an Hochschulen für angewandte Wissenschaften oder in Studiengängen der Hochschulen für angewandte Wissenschaften an anderen Hochschulen eine Tätigkeit im Hochschulbereich angerechnet werden, wenn hierfür dringende dienstliche Gründe bestehen und sich die Bewerberin oder der Bewerber während dieser Tätigkeit besonders bewährt hat.
 
-(3) Bei befristeter Tätigkeit kann von der Mindestzeit der hauptberuflichen Tätigkeit nach § 45 Abs. 1 Satz 1 Nr. 3, Abs. 2 Nr. 2, Abs. 3 Satz 1 Nr. 4 sowie § 46 Satz 1 Nr. 3 abgesehen werden.
+(3) Bei befristeter Tätigkeit kann von der Mindestzeit der hauptberuflichen Tätigkeit nach § 54 Abs. 1 Satz 1 Nr. 3, Abs. 2 Nr. 2, Abs. 3 Satz 1 Nr. 4 sowie § 55 Satz 1 Nr. 3 abgesehen werden.
 
-(4) ¹Für die Beschäftigung als Lektorin oder Lektor genügt auch ein abgeschlossenes Hochschulstudium im Sinn des § 45 Abs. 1 Satz 1 Nr. 1 in einem für die Lehrtätigkeit geeigneten Fachgebiet. ²Für den Bereich der Vermittlung lebender Fremdsprachen sind Ausnahmen von dem Erfordernis der fachlichen Einschlägigkeit des Hochschulabschlusses zulässig. ³Die Einzelheiten regelt das Staatsministerium durch Verwaltungsvorschrift.
+(4) ¹Für die Beschäftigung als Lektorin oder Lektor genügt auch ein abgeschlossenes Hochschulstudium im Sinn des § 54 Abs. 1 Satz 1 Nr. 1 in einem für die Lehrtätigkeit geeigneten Fachgebiet. ²Für den Bereich der Vermittlung lebender Fremdsprachen sind Ausnahmen von dem Erfordernis der fachlichen Einschlägigkeit des Hochschulabschlusses zulässig. ³Die Einzelheiten regelt das Staatsministerium durch Verwaltungsvorschrift.
 
 <!-- gliederung id="teil7" ebene="1" -->
 ## Teil 7 Übergangs- und Schlussvorschriften
@@ -901,18 +907,14 @@ Abweichend von Art. 34 Abs. 3 BayHIG kann in der Grundordnung geregelt werden, d
 <!-- norm id="par57" -->
 ### § 57 Übergangsvorschriften
 
-(1) ¹Soweit Lehrpersonen auf Grund der vor dem Inkrafttreten dieser Verordnung geltenden Bestimmungen eine Ermäßigung der Lehrverpflichtung gewährt wurde, bleibt diese unberührt. ²Gleiches gilt für Einzelfallentscheidungen des Staatsministeriums der Finanzen und für Heimat zu Lehrverpflichtungsermäßigungen ohne das Erfordernis eines kapazitätsneutralen Ausgleichs. ³Die entsprechenden Lehrverpflichtungsermäßigungen werden auf das Deputats-Budget nach § 7 angerechnet.
-
-(2) *(außer Kraft)*
+¹Soweit Lehrpersonen auf Grund der vor dem Inkrafttreten dieser Verordnung geltenden Bestimmungen eine Ermäßigung der Lehrverpflichtung gewährt wurde, bleibt diese unberührt. ²Gleiches gilt für Einzelfallentscheidungen des Staatsministeriums der Finanzen und für Heimat zu Lehrverpflichtungsermäßigungen ohne das Erfordernis eines kapazitätsneutralen Ausgleichs. ³Die entsprechenden Lehrverpflichtungsermäßigungen werden auf das Deputats-Budget nach § 7 angerechnet.
 
 <!-- norm id="par58" -->
 ### § 58 Inkrafttreten, Außerkrafttreten
 
 (1) Diese Verordnung tritt am 1. März 2023 in Kraft.
 
-(2) § 57 Abs. 2 tritt mit Ablauf des 28. Februar 2026 außer Kraft.
-
-(3) § 36 Abs. 4 bis 7 tritt mit Ablauf des 31. Dezember 2039 außer Kraft.
+(2) § 36 Abs. 4 bis 7 tritt mit Ablauf des 31. Dezember 2039 außer Kraft.
 
 <!-- norm id="schlussformel" -->
 ### Schlussformel

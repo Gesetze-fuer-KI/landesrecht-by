@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayStrWG
 titel: Bayerisches Straßen- und Wegegesetz
-stand: Fassung gültig ab 01.01.2026
-gilt_ab: '2026-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayStrWG
 ---
 
 # Bayerisches Straßen- und Wegegesetz (BayStrWG)
 
-Stand: Fassung gültig ab 01.01.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayStrWG>
 
@@ -830,6 +830,8 @@ Sonstige öffentliche Straßen sind:
 
 (5) ¹Ist in den Fällen des Abs. 2 Nr. 4 und 5 der Freistaat Bayern alleiniger Träger der Straßenbaulast, so ist Straßenbaubehörde die Behörde, welche das für die Straße in Anspruch genommene Grundstück verwaltet. ²Das Staatsministerium kann in solchen Fällen im Einvernehmen mit den beteiligten anderen Staatsministerien die Befugnisse der Straßenbaubehörde ganz oder teilweise durch Rechtsverordnung auf eine andere staatliche Behörde übertragen.
 
+(6) Die Landesbaudirektion Bayern übernimmt anstelle der in Abs. 2 Nr. 1 und Abs. 3 benannten Behörden zentral die Aufgabe als die im straßenverkehrsrechtlichen Erlaubnis- und Genehmigungsverfahren für eine übermäßige Straßenbenutzung gemäß § 29 Abs. 3 der Straßenverkehrs-Ordnung (StVO) nach Art. 21 Satz 2 zu beteiligende Behörde.
+
 <!-- norm id="art59" -->
 ### Art. 59 Verwaltung der Kreisstraßen, Verordnungsermächtigung
 
@@ -886,6 +888,8 @@ Sonstige öffentliche Straßen sind:
 (4) Den Antrag nach § 6 Abs. 3 FStrG stellt die für die neue Straßenklasse zuständige Straßenbaubehörde.
 
 (5) ¹Das Staatsministerium kann durch Rechtsverordnung die nach dem Bundesfernstraßengesetz der obersten Landesstraßenbaubehörde zustehenden Befugnisse ganz oder teilweise auf nachgeordnete Behörden übertragen. ²In der Rechtsverordnung können auch die weiteren nach dem Bundesfernstraßengesetz für den Vollzug zuständigen Landesbehörden bestimmt werden. ³In der Rechtsverordnung kann auch bestimmt werden, daß Entscheidungen nach dem Bundesfernstraßengesetz in einem auf Grund sonstiger Rechtsvorschriften durchzuführenden Verfahren zu treffen sind. ⁴Ferner kann die entscheidende Behörde an das Einvernehmen mit einer anderen Behörde gebunden werden.
+
+(6) Die Landesbaudirektion Bayern übernimmt anstelle der in Abs. 1 Satz 2 Buchst. a benannten Behörden zentral die Aufgabe als die im straßenverkehrsrechtlichen Erlaubnis- und Genehmigungsverfahren für eine übermäßige Straßenbenutzung gemäß § 29 Abs. 3 StVO nach § 8 Abs. 6 Satz 2 FStrG zu beteiligende Behörde.
 
 <!-- norm id="art63" -->
 ### Art. 63 Straßenstatistik

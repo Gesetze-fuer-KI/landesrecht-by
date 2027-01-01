@@ -3,14 +3,14 @@ land: BY
 abkuerzung: LKrO
 titel: Landkreisordnung für den Freistaat Bayern
 kurztitel: Landkreisordnung
-stand: Fassung gültig ab 15.12.2026
-gilt_ab: '2026-12-15'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayLKrO
 ---
 
 # Landkreisordnung für den Freistaat Bayern (LKrO)
 
-Stand: Fassung gültig ab 15.12.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayLKrO>
 
@@ -1097,23 +1097,23 @@ Der Landkreis kann das Ermitteln von Ansprüchen und von Zahlungsverpflichtungen
 
 (1) ¹Im Jahresabschluss beziehungsweise in der Jahresrechnung ist das Ergebnis der Haushaltswirtschaft einschließlich des Stands des Vermögens und der Verbindlichkeiten zu Beginn und am Ende des Haushaltsjahres nachzuweisen. ²Bei Haushaltswirtschaft nach den Grundsätzen der doppelten kommunalen Buchführung besteht der Jahresabschluss aus der Ergebnisrechnung, der Finanzrechnung, der Vermögensrechnung (Bilanz) und dem Anhang. ³Bei Haushaltswirtschaft nach den Grundsätzen der Kameralistik besteht die Jahresrechnung aus dem kassenmäßigen Abschluss und der Haushaltsrechnung. ⁴Der Jahresabschluss beziehungsweise die Jahresrechnung ist durch einen Rechenschaftsbericht zu erläutern.
 
-(2) Der Jahresabschluss beziehungsweise die Jahresrechnung ist innerhalb von sechs Monaten, der konsolidierte Jahresabschluss (Art. 88a) innerhalb von zehn Monaten nach Abschluss des Haushaltsjahres aufzustellen und sodann dem Kreisausschuss vorzulegen.
+(2) Der Jahresabschluss beziehungsweise die Jahresrechnung ist innerhalb von sechs Monaten nach Abschluss des Haushaltsjahres aufzustellen und sodann dem Kreisausschuss vorzulegen.
 
-(3) ¹Nach Durchführung der örtlichen Prüfung der Jahresrechnung und der Jahresabschlüsse (Art. 89) und Aufklärung etwaiger Unstimmigkeiten stellt der Kreistag alsbald, jedoch in der Regel bis zum 30. Juni des auf das Haushaltsjahr folgenden übernächsten Jahres den Jahresabschluss beziehungsweise die Jahresrechnung in öffentlicher Sitzung fest und beschließt über die Entlastung. ²Ist ein konsolidierter Jahresabschluss aufzustellen (Art. 88a), tritt an die Stelle des 30. Juni der 31. Dezember des auf das Haushaltsjahr folgenden übernächsten Jahres. ³Verweigert der Kreistag die Entlastung oder spricht er sie mit Einschränkungen aus, hat er die dafür maßgebenden Gründe anzugeben.
+(3) ¹Nach Durchführung der örtlichen Prüfung der Jahresrechnung und der Jahresabschlüsse (Art. 89) und Aufklärung etwaiger Unstimmigkeiten stellt der Kreistag alsbald, jedoch in der Regel bis zum 30. Juni des auf das Haushaltsjahr folgenden übernächsten Jahres den Jahresabschluss beziehungsweise die Jahresrechnung in öffentlicher Sitzung fest und beschließt über die Entlastung. ²Verweigert der Kreistag die Entlastung oder spricht er sie mit Einschränkungen aus, hat er die dafür maßgebenden Gründe anzugeben.
 
 (4) Die Kreisrätinnen und Kreisräte können jederzeit die Berichte über die Prüfungen einsehen.
 
 <!-- norm id="art88a" -->
 #### Art. 88a Konsolidierter Jahresabschluss
 
-(1) ¹Mit dem Jahresabschluss des Landkreises sind die Jahresabschlüsse
+(1) ¹Der Landkreis kann einen konsolidierten Jahresabschluss aufstellen. ²Im konsolidierten Jahresabschluss werden mit dem Jahresabschluss des Landkreises die Jahresabschlüsse
 
 - 1\. der außerhalb der allgemeinen Verwaltung geführten Sondervermögen ohne eigene Rechtspersönlichkeit,
 - 2\. der rechtlich selbstständigen Organisationseinheiten und Vermögensmassen mit Nennkapital oder variablen Kapitalanteilen,
-- 3\. der Zweckverbände mit kaufmännischer Rechnungslegung und der gemeinsamen Kommunalunternehmen und
+- 3\. der Zweckverbände und Verwaltungsgemeinschaften mit kaufmännischer Rechnungslegung und der gemeinsamen Kommunalunternehmen und
 - 4\. der von dem Landkreis verwalteten kommunalen Stiftungen mit kaufmännischem Rechnungswesen
 
-zu konsolidieren. ²Das gilt nicht für die Jahresabschlüsse der Sparkassen.
+konsolidiert. ³Das gilt nicht für die Jahresabschlüsse der Sparkassen.
 
 (2) ¹Aufgabenträger nach Abs. 1 sind entsprechend den §§ 300 bis 309 des Handelsgesetzbuchs zu konsolidieren (Vollkonsolidierung), wenn bei dem Landkreis die dem § 290 Abs. 1 und 2 des Handelsgesetzbuchs entsprechenden Voraussetzungen vorliegen. ²Andere Aufgabenträger als nach Satz 1 sind entsprechend den §§ 311 und 312 des Handelsgesetzbuchs zu konsolidieren, es sei denn, sie sind für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes der Vermögens-, Finanz- und Ertragslage von untergeordneter Bedeutung. ³Aufgabenträger nach Abs. 1 Nr. 3 können auch entsprechend § 310 des Handelsgesetzbuchs anteilsmäßig konsolidiert werden. ⁴Für den Anteil an einem Zweckverband ist der Umlageschlüssel maßgebend.
 
@@ -1127,13 +1127,13 @@ zu konsolidieren. ²Das gilt nicht für die Jahresabschlüsse der Sparkassen.
 <!-- norm id="art89" -->
 #### Art. 89 Örtliche Prüfungen
 
-(1) ¹Der Jahresabschluss und der konsolidierte Jahresabschluss beziehungsweise die Jahresrechnung sowie die Jahresabschlüsse der Eigenbetriebe, der Krankenhäuser und der Pflegeeinrichtungen mit kaufmännischem Rechnungswesen werden von einem Rechnungsprüfungsausschuss geprüft (örtliche Rechnungsprüfung). ²Über die Beratungen sind Niederschriften aufzunehmen.
+(1) ¹Der Jahresabschluss beziehungsweise die Jahresrechnung sowie die Jahresabschlüsse der Eigenbetriebe, der Krankenhäuser und der Pflegeeinrichtungen mit kaufmännischem Rechnungswesen werden von einem Rechnungsprüfungsausschuss geprüft (örtliche Rechnungsprüfung). ²Über die Beratungen sind Niederschriften aufzunehmen.
 
 (2) Der Kreistag bildet aus seiner Mitte einen Rechnungsprüfungsausschuß mit mindestens drei und höchstens sieben Mitgliedern und bestimmt ein Ausschußmitglied zur oder zum Vorsitzenden; Art. 33 Satz 1 findet keine Anwendung.
 
-(3) ¹Zur Prüfung der Jahresabschlüsse und des konsolidierten Jahresabschlusses sowie der Jahresrechnung können Sachverständige zugezogen werden. ²Das Rechnungsprüfungsamt ist umfassend als Sachverständiger heranzuziehen.
+(3) ¹Zur Prüfung der Jahresabschlüsse sowie der Jahresrechnung können Sachverständige zugezogen werden. ²Das Rechnungsprüfungsamt ist umfassend als Sachverständiger heranzuziehen.
 
-(4) Die örtliche Prüfung der Jahresrechnung und der Jahresabschlüsse ist innerhalb von zwölf Monaten, die des konsolidierten Jahresabschlusses innerhalb von 18 Monaten nach Abschluß des Haushaltsjahres durchzuführen.
+(4) Die örtliche Prüfung der Jahresrechnung und der Jahresabschlüsse ist innerhalb von zwölf Monaten nach Abschluß des Haushaltsjahres durchzuführen.
 
 (5) ¹Die örtliche Kassenprüfung obliegt der Landrätin oder dem Landrat. ²Sie oder er bedient sich des Rechnungsprüfungsamts.
 
@@ -1158,7 +1158,7 @@ zu konsolidieren. ²Das gilt nicht für die Jahresabschlüsse der Sparkassen.
 
 (1) Die überörtlichen Rechnungs- und Kassenprüfungen werden vom Bayerischen Kommunalen Prüfungsverband (überörtliches Prüfungsorgan) durchgeführt.
 
-(2) Die überörtliche Rechnungsprüfung findet alsbald nach der Feststellung des Jahresabschlusses beziehungsweise der Jahresrechnung und des konsolidierten Jahresabschlusses sowie der Jahresabschlüsse der Eigenbetriebe, der Krankenhäuser und der Pflegeeinrichtungen mit kaufmännischem Rechnungswesen statt.
+(2) Die überörtliche Rechnungsprüfung findet alsbald nach der Feststellung des Jahresabschlusses beziehungsweise der Jahresrechnung sowie der Jahresabschlüsse der Eigenbetriebe, der Krankenhäuser und der Pflegeeinrichtungen mit kaufmännischem Rechnungswesen statt.
 
 <!-- norm id="art92" -->
 #### Art. 92 Inhalt der Rechnungs- und Kassenprüfungen
@@ -1166,7 +1166,7 @@ zu konsolidieren. ²Das gilt nicht für die Jahresabschlüsse der Sparkassen.
 (1) Die Rechnungsprüfung erstreckt sich auf die Einhaltung der für die Wirtschaftsführung geltenden Vorschriften und Grundsätze, insbesondere darauf, ob
 
 - 1\. die Haushaltssatzung und der Haushaltsplan eingehalten worden sind,
-- 2\. die Einzahlungen und Auszahlungen sowie Erträge und Aufwendungen beziehungsweise die Einnahmen und Ausgaben begründet und belegt sind sowie der Jahresabschluss und der konsolidierte Jahresabschluss beziehungsweise die Jahresrechnung sowie die Vermögensnachweise ordnungsgemäß aufgestellt sind,
+- 2\. die Einzahlungen und Auszahlungen sowie Erträge und Aufwendungen beziehungsweise die Einnahmen und Ausgaben begründet und belegt sind sowie der Jahresabschluss beziehungsweise die Jahresrechnung sowie die Vermögensnachweise ordnungsgemäß aufgestellt sind,
 - 3\. wirtschaftlich und sparsam verfahren wird,
 - 4\. die Aufgaben mit geringerem Personal- oder Sachaufwand oder auf andere Weise wirksamer erfüllt werden können.
 
@@ -1304,8 +1304,8 @@ Soweit nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Rechts
 - 8\. die Aufstellung der Eröffnungsbilanz auch unter Abweichung von Art. 68 Abs. 3 und der folgenden Bilanzen,
 - 9\. die Kassenanordnungen, die Aufgaben und die Organisation der Kreiskasse und der Sonderkassen, den Zahlungsverkehr, die Verwaltung der Kassenmittel, der Wertgegenstände und anderer Gegenstände, die Buchführung sowie die Möglichkeit, daß die Buchführung und die Verwahrung von Wertgegenständen von den Kassengeschäften abgetrennt werden können,
 - 10\. den Inhalt und die Gestaltung der Jahresrechnung und die Abwicklung der Vorjahresergebnisse,
-- 11\. den Inhalt und die Gestaltung des Jahresabschlusses und des konsolidierten Jahresabschlusses; dabei können auch Ausnahmen von der und Übergangsfristen für die Konsolidierungspflicht vorgesehen werden,
-- 12\. den Inhalt und die Gestaltung des Rechenschaftsberichts zur Jahresrechnung beziehungsweise zum Jahresabschluss, des Anhangs zum Jahresabschluss sowie des Konsolidierungsberichts zum konsolidierten Jahresabschluss,
+- 11\. den Inhalt und die Gestaltung des Jahresabschlusses und des konsolidierten Jahresabschlusses,
+- 12\. den Inhalt und die Gestaltung des Rechenschaftsberichts zur Jahresrechnung beziehungsweise zum Jahresabschluss sowie des Anhangs zum Jahresabschluss,
 - 13\. den Aufbau und die Verwaltung, die Wirtschaftsführung, das Rechnungswesen und die Prüfung der Eigenbetriebe,
 - 14\. die Prüfung der Jahresrechnungen, der Jahresabschlüsse und der konsolidierten Jahresabschlüsse, die Prüfung der Kreiskasse und der Sonderkassen, die Abschlußprüfung und die Freistellung von der Abschlußprüfung, die Prüfung von Verfahren der automatisierten Datenverarbeitung im Bereich des Finanzwesens der Landkreise, die Rechte und Pflichten der Prüfer, die über Prüfungen zu erstellenden Berichte und deren weitere Behandlung sowie die Organisation der staatlichen Rechnungsprüfungsstellen der Landratsämter,
 - 15\. das Verfahren bei der Errichtung der Kommunalunternehmen sowie der Umwandlung von Kapitalgesellschaften in Kommunalunternehmen und den Aufbau, die Verwaltung, die Wirtschaftsführung sowie das Rechnungs- und Prüfungswesen der Kommunalunternehmen.
@@ -1339,6 +1339,8 @@ im Bayerischen Ministerialblatt bekannt. ²Es kann solche Muster für verbindlic
 (2) Für Mitglieder des Verwaltungsrats von Kommunalunternehmen, die ihr Amt am 31. Dezember 2023 ausüben, ist Art. 78 Abs. 3 Satz 6 bis zum Ende ihrer laufenden Amtszeit in seiner bis zum Ablauf des 31. Dezember 2023 geltenden Fassung anzuwenden.
 
 (3) Soweit nach dem Einführungsgesetz zum Handelsgesetzbuch die Vorschriften des Dritten Buches des Handelsgesetzbuchs erst ab einem bestimmten Zeitpunkt anzuwenden sind, gilt dies entsprechend auch bei der Anwendung des Art. 79 Abs. 1 Satz 1 und des Art. 93 Abs. 1.
+
+(4) Die Pflicht zur Aufstellung und Prüfung eines konsolidierten Jahresabschlusses entfällt auch für die vor dem 1. Januar 2027 abgeschlossenen Haushaltsjahre.
 
 <!-- norm id="art107" -->
 ### Art. 107 Einschränkung von Grundrechten

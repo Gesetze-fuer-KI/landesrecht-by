@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BayKompV
 titel: Verordnung über die Kompensation von Eingriffen in Natur und Landschaft
 kurztitel: Bayerische Kompensationsverordnung
-stand: Fassung gültig ab 03.06.2020
-gilt_ab: '2020-06-03'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayKompV
 ---
 
 # Verordnung über die Kompensation von Eingriffen in Natur und Landschaft (BayKompV)
 
-Stand: Fassung gültig ab 03.06.2020
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayKompV>
 
@@ -126,7 +126,7 @@ unter Berücksichtigung der durch das Vorhaben zu erwartenden erheblichen Beeint
 
 (4) Der Kompensationsbedarf für das Schutzgut Landschaftsbild wird verbal argumentativ ermittelt.
 
-(5) ¹Konkrete Auswirkungen eines Eingriffs, die eine Aufwertung von Schutzgütern bewirken, werden entsprechend Abs. 1 bis 3 berücksichtigt und reduzieren den Kompensationsbedarf. ²Dies gilt insbesondere auch für ökologisch aufwertende, natürliche oder naturnahe Maßnahmen des Hochwasserschutzes.
+(5) ¹Konkrete Auswirkungen eines Eingriffs, die eine Aufwertung von Schutzgütern bewirken, werden entsprechend Abs. 1 bis 3 berücksichtigt und reduzieren den Kompensationsbedarf. ²Dies gilt insbesondere auch für ökologisch aufwertende, natürliche oder naturnahe Maßnahmen des Hochwasserschutzes und des Moorbodenschutzes.
 
 <!-- gliederung id="teil3" ebene="1" -->
 ## Teil 3 Realkompensation
@@ -242,9 +242,9 @@ unter Berücksichtigung der durch das Vorhaben zu erwartenden erheblichen Beeint
 (2) Die Ökokontomaßnahme muss eine Aufwertung von mindestens 15 000 Wertpunkten erbringen oder die Ökokontofläche mindestens 2 000 m² umfassen, bei besonderer ökologischer Bedeutung der Maßnahmen, insbesondere bei hoher Wertigkeit des Ausgangszustands, in begründeten Fällen auch weniger.
 
 <!-- norm id="par15" -->
-### § 15 Aufnahme in das Ökoflächenkataster
+### § 15 Bestätigung und Aufnahme in das Ökoflächenkataster
 
-(1) ¹Eine Fläche wird in das Ökoflächenkataster eingetragen, wenn eine Bestätigung nach Art. 8 Abs. 1 BayNatSchG vorliegt und sowohl der Maßnahmenträger als auch der Eigentümer der Fläche schriftlich zugestimmt haben. ²Werden zusätzlich aufwertende Maßnahmen durchgeführt, bestätigt die untere Naturschutzbehörde den Abschluss der durchgeführten Maßnahme.
+(1) ¹Eine Fläche wird in das Ökoflächenkataster eingetragen, wenn eine Bestätigung nach Art. 8 Abs. 1 BayNatSchG vorliegt und sowohl der Maßnahmenträger als auch der Eigentümer der Fläche schriftlich oder elektronisch zugestimmt haben. ²Die Eintragung in das Ökoflächenkataster soll innerhalb von drei Monaten nach Eingang der vollständigen Unterlagen im Sinne des Satzes 1 erfolgen. ³Werden zusätzlich aufwertende Maßnahmen durchgeführt, bestätigt die untere Naturschutzbehörde den Abschluss der durchgeführten Maßnahme.
 
 (2) Im Ökoflächenkataster – Teil Ökokonto – werden folgende Angaben eingetragen:
 
@@ -294,7 +294,7 @@ unter Berücksichtigung der durch das Vorhaben zu erwartenden erheblichen Beeint
 - 2\. Kosten für die Planung, die sonstige Verwaltung und das Personal, für die 20 v.H. der Herstellungs-, Pflege- und Unterhaltungskosten anzusetzen sind,
 - 3\. Kosten des Flächenerwerbs entsprechend den Bodenrichtwerten gemäß den Ermittlungen des Gutachterausschusses nach dem Baugesetzbuch zuzüglich Nebenkosten.
 
-(2) ¹Sind diese Kosten nicht feststellbar, bemisst sich die Ersatzzahlung nach Dauer und Schwere des Eingriffs unter Berücksichtigung der dem Verursacher daraus erwachsenden Vorteile. ²Die Kosten sind nicht feststellbar, wenn entsprechende Ausgleichs- oder Ersatzmaßnahmen objektiv nicht möglich sind. ³Nicht ausgleichbar oder ersetzbar sind in der Regel Beeinträchtigungen des Landschaftsbilds durch Mast- oder Turmbauten, die höher als 20 Meter sind.
+(2) ¹Sind diese Kosten nicht feststellbar, bemisst sich die Ersatzzahlung nach Dauer und Schwere des Eingriffs unter Berücksichtigung der dem Verursacher daraus erwachsenden Vorteile. ²Die Kosten sind nicht feststellbar, wenn entsprechende Ausgleichs- oder Ersatzmaßnahmen objektiv nicht möglich sind.
 
 <!-- norm id="par20" -->
 ### § 20 Bemessung nach Dauer und Schwere des Eingriffs

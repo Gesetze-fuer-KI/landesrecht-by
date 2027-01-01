@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayVwVfG
 titel: Bayerisches Verwaltungsverfahrensgesetz
-stand: Fassung gültig ab 15.12.2026
-gilt_ab: '2026-12-15'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayVwVfG
 ---
 
 # Bayerisches Verwaltungsverfahrensgesetz (BayVwVfG)
 
-Stand: Fassung gültig ab 15.12.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayVwVfG>
 
@@ -83,10 +83,7 @@ Nichtamtliche Fassung des Landesportals.
   - a) aus einem besonderen elektronischen Anwaltspostfach nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach;
   - b) aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Abs. 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
   - c) aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Abs. 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
-  - d) mit der Versandart nach § 5 Abs. 5 des De-Mail-Gesetzes;
-- 3\. bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde,
-  - a) indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden;
-  - b) durch Versendung einer De-Mail-Nachricht nach § 5 Abs. 5 des De-Mail-Gesetzes, bei der die Bestätigung des akkreditierten Diensteanbieters die erlassende Behörde als Nutzer des De-Mail-Kontos erkennen lässt;
+- 3\. bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde, indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden;
 - 4\. durch sonstige sichere Verfahren, die durch Rechtsverordnung der Staatsregierung festgelegt werden, welche den Datenübermittler (Absender der Daten) authentifizieren und die Integrität des elektronisch übermittelten Datensatzes sowie die Barrierefreiheit gewährleisten.
 
 (4) ¹Ist ein der Behörde übermitteltes elektronisches Dokument für sie zur Bearbeitung nicht geeignet, teilt sie dies dem Absender unter Angabe der für sie geltenden technischen Rahmenbedingungen unverzüglich mit. ²Macht ein Empfänger geltend, er könne das von der Behörde übermittelte elektronische Dokument nicht bearbeiten, hat sie es ihm erneut in einem geeigneten elektronischen Format oder als Schriftstück zu übermitteln.
@@ -658,9 +655,9 @@ oder verbunden werden mit
 
 (2) ¹Ein Verwaltungsakt kann schriftlich, elektronisch, mündlich oder in anderer Weise erlassen werden. ²Ein mündlicher Verwaltungsakt ist schriftlich oder elektronisch zu bestätigen, wenn hieran ein berechtigtes Interesse besteht und der Betroffene dies unverzüglich verlangt. ³Ein elektronischer Verwaltungsakt ist unter denselben Voraussetzungen schriftlich zu bestätigen; Art. 3a Abs. 2 und 3 findet insoweit keine Anwendung.
 
-(3) ¹Ein schriftlicher oder elektronischer Verwaltungsakt muss die erlassende Behörde erkennen lassen und die Unterschrift oder die Namenswiedergabe des Behördenleiters, seines Vertreters oder seines Beauftragten enthalten. ²Wird für einen Verwaltungsakt, für den durch Rechtsvorschrift die Schriftform angeordnet ist, die elektronische Form verwendet, muss auch das der Signatur zugrunde liegende qualifizierte Zertifikat oder ein zugehöriges qualifiziertes Attributzertifikat die erlassende Behörde erkennen lassen. ³Im Fall des Art. 3a Abs. 3 Nr. 3 Buchst. b muss die Bestätigung nach § 5 Abs. 5 des De-Mail-Gesetzes die erlassende Behörde als Nutzer des De-Mail-Kontos erkennen lassen.
+(3) ¹Ein schriftlicher oder elektronischer Verwaltungsakt muss die erlassende Behörde erkennen lassen und die Unterschrift oder die Namenswiedergabe des Behördenleiters, seines Vertreters oder seines Beauftragten enthalten. ²Wird für einen Verwaltungsakt, für den durch Rechtsvorschrift die Schriftform angeordnet ist, die elektronische Form verwendet, muss auch das der Signatur zugrunde liegende qualifizierte Zertifikat oder ein zugehöriges qualifiziertes Attributzertifikat die erlassende Behörde erkennen lassen.
 
-(4) Für einen Verwaltungsakt kann für die nach Art. 3a Abs. 2 erforderliche Signatur oder für das nach Art. 3a Abs. 3 Nr. 3 Buchst. a erforderliche Siegel durch Rechtsvorschrift die dauerhafte Überprüfbarkeit vorgeschrieben werden.
+(4) Für einen Verwaltungsakt kann für die nach Art. 3a Abs. 2 erforderliche Signatur oder für das nach Art. 3a Abs. 3 Nr. 3 erforderliche Siegel durch Rechtsvorschrift die dauerhafte Überprüfbarkeit vorgeschrieben werden.
 
 (5) ¹Bei einem schriftlichen Verwaltungsakt, der mit Hilfe automatischer Einrichtungen erlassen wird, können abweichend von Absatz 3 Unterschrift und Namenswiedergabe fehlen. ²Zur Inhaltsangabe können Schlüsselzeichen verwendet werden, wenn derjenige, für den der Verwaltungsakt bestimmt ist oder der von ihm betroffen wird, auf Grund der dazu gegebenen Erläuterungen den Inhalt des Verwaltungsakts eindeutig erkennen kann.
 

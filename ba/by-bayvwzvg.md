@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: VwZVG
 titel: Bayerisches Verwaltungszustellungs- und Vollstreckungsgesetz
-stand: Fassung gültig ab 01.01.2025
-gilt_ab: '2025-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayVwZVG
 ---
 
 # Bayerisches Verwaltungszustellungs- und Vollstreckungsgesetz (VwZVG)
 
-Stand: Fassung gültig ab 01.01.2025
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayVwZVG>
 
@@ -42,7 +42,7 @@ Nichtamtliche Fassung des Landesportals.
 
 (1) Zustellung ist die Bekanntgabe eines schriftlichen oder elektronischen Dokuments in der in diesem Gesetz bestimmten Form.
 
-(2) ¹Die Zustellung wird durch einen Erbringer von Postdienstleistungen (Post), einen nach § 17 des De-Mail-Gesetzes akkreditierten Diensteanbieter oder durch die Behörde ausgeführt. ²Daneben gelten die in den Art. 14, 15 und 17 geregelten Sonderarten der Zustellung.
+(2) ¹Die Zustellung wird durch einen Erbringer von Postdienstleistungen (Post) oder durch die Behörde ausgeführt. ²Daneben gelten die in den Art. 14, 15 und 17 geregelten Sonderarten der Zustellung.
 
 (3) ¹Die Behörde hat die Wahl zwischen den einzelnen Zustellungsarten. ²Art. 5 Abs. 5 Satz 1 Halbsatz 2 bleibt unberührt.
 
@@ -84,15 +84,7 @@ Nichtamtliche Fassung des Landesportals.
 (7) ¹Zum Nachweis der Zustellung nach Abs. 4 und 5 genügt das mit Datum und Unterschrift versehene Empfangsbekenntnis, das an die Behörde durch die Post oder elektronisch zurückzusenden ist. ²Ein elektronisches Dokument gilt in den Fällen des Abs. 5 Satz 1 Halbsatz 2 am vierten Tag nach der Absendung an den vom Empfänger hierfür eröffneten Zugang als zugestellt, wenn der Behörde nicht spätestens an diesem Tag ein Empfangsbekenntnis nach Satz 1 zugeht. ³Satz 2 gilt nicht, wenn der Empfänger nachweist, dass das Dokument nicht oder zu einem späteren Zeitpunkt zugegangen ist. ⁴Der Empfänger ist in den Fällen des Abs. 5 Satz 1 Halbsatz 2 vor der Übermittlung über die Rechtsfolgen nach den Sätzen 2 und 3 zu belehren. ⁵Zum Nachweis der Zustellung ist von der absendenden Behörde in den Akten zu vermerken, zu welchem Zeitpunkt und an welchen Zugang das Dokument gesendet wurde. ⁶Der Empfänger ist über den Eintritt der Zustellungsfiktion nach Satz 2 zu benachrichtigen.
 
 <!-- norm id="art6" -->
-#### Art. 6 Elektronische Zustellung gegen Abholbestätigung über De-Mail-Dienste
-
-(1) ¹Die elektronische Zustellung kann unbeschadet von Art. 5 Abs. 4 und 5 Satz 1 durch Übermittlung der nach § 17 des De-Mail-Gesetzes akkreditierten Diensteanbieter gegen Abholbestätigung nach § 5 Abs. 9 des De-Mail-Gesetzes an das De-Mail-Postfach des Empfängers erfolgen. ²Für die Zustellung nach Satz 1 sind Art. 5 Abs. 4 und 6 mit der Maßgabe anzuwenden, dass an die Stelle des Empfangsbekenntnisses die Abholbestätigung tritt.
-
-(2) Die absendende Behörde hat vom nach § 17 des De-Mail-Gesetzes akkreditierten Diensteanbieter eine Versandbestätigung nach § 5 Abs. 7 des De-Mail-Gesetzes und eine Abholbestätigung nach § 5 Abs. 9 des De-Mail-Gesetzes zu verlangen.
-
-(3) ¹Zum Nachweis der elektronischen Zustellung genügt die Abholbestätigung nach § 5 Abs. 9 des De-Mail-Gesetzes. ²Für die Abholbestätigung gelten § 371 Abs. 1 Satz 2 und § 371a Abs. 2 der Zivilprozessordnung entsprechend.
-
-(4) ¹Ein elektronisches Dokument gilt in den Fällen des Art. 5 Abs. 5 Satz 1 Halbsatz 2 am vierten Tag nach der Absendung an das De-Mail-Postfach des Empfängers als zugestellt, wenn er dieses Postfach als Zugang eröffnet hat und der Behörde nicht spätestens an diesem Tag eine elektronische Abholbestätigung nach § 5 Abs. 9 des De-Mail-Gesetzes zugeht. ²Satz 1 gilt nicht, wenn der Empfänger nachweist, dass das Dokument nicht oder zu einem späteren Zeitpunkt zugegangen ist. ³Der Empfänger ist in den Fällen des Art. 5 Abs. 5 Satz 1 Halbsatz 2 vor der Übermittlung über die Rechtsfolgen nach den Sätzen 1 und 2 zu belehren. ⁴Als Nachweis der Zustellung nach Satz 1 dient die Versandbestätigung nach § 5 Abs. 7 des De-Mail-Gesetzes oder ein Vermerk der absendenden Behörde in den Akten, zu welchem Zeitpunkt und an welches De-Mail-Postfach das Dokument gesendet wurde. ⁵Der Empfänger ist über den Eintritt der Zustellungsfiktion nach Satz 1 elektronisch zu benachrichtigen.
+#### Art. 6 (aufgehoben)
 
 <!-- gliederung id="ersterhauptteil-dritterabschnitt" ebene="2" -->
 ### Dritter Abschnitt Gemeinsame Vorschriften für alle Zustellungsarten
@@ -156,7 +148,7 @@ Lässt sich die formgerechte Zustellung eines Dokuments nicht nachweisen oder is
 - 3\. auf Ersuchen der Behörde durch das Auswärtige Amt an eine Person, die das Recht der Immunität genießt und zu einer Vertretung der Bundesrepublik Deutschland im Ausland gehört, sowie an Familienangehörige einer solchen Person, wenn diese das Recht der Immunität genießen, oder
 - 4\. durch Übermittlung elektronischer Dokumente, soweit dies völkerrechtlich zulässig ist.
 
-(2) ¹Zum Nachweis der Zustellung nach Abs. 1 Nr. 1 genügt der Rückschein. ²Die Zustellung nach Abs. 1 Nrn. 2 und 3 wird durch das Zeugnis der ersuchten Behörde nachgewiesen. ³Der Nachweis der Zustellung gemäß Abs. 1 Nr. 4 richtet sich nach Art. 5 Abs. 7 Sätze 1 bis 3 und 5 sowie nach Art. 6 Abs. 3 und 4 Sätze 1, 2 und 4.
+(2) ¹Zum Nachweis der Zustellung nach Abs. 1 Nr. 1 genügt der Rückschein. ²Die Zustellung nach Abs. 1 Nrn. 2 und 3 wird durch das Zeugnis der ersuchten Behörde nachgewiesen. ³Der Nachweis der Zustellung gemäß Abs. 1 Nr. 4 richtet sich nach Art. 5 Abs. 7 Sätze 1 bis 3 und 5.
 
 (3) ¹Die Behörde kann bei der Zustellung nach Abs. 1 Nrn. 2 und 3 anordnen, dass die Person, an die zugestellt werden soll, innerhalb einer angemessenen Frist einen Zustellungsbevollmächtigten benennt, der im Inland wohnt oder dort einen Geschäftsraum hat. ²Wird kein Zustellungsbevollmächtigter benannt, können spätere Zustellungen bis zur nachträglichen Benennung dadurch bewirkt werden, dass das Dokument unter der Anschrift der Person, an die zugestellt werden soll, zur Post gegeben wird. ³Das Dokument gilt am siebenten Tag nach Aufgabe zur Post als zugestellt, wenn nicht feststeht, dass es den Empfänger nicht oder zu einem späteren Zeitpunkt erreicht hat. ⁴Die Behörde kann eine längere Frist bestimmen. ⁵In der Anordnung nach Satz 1 ist auf diese Rechtsfolgen hinzuweisen. ⁶Zum Nachweis der Zustellung ist in den Akten zu vermerken, zu welcher Zeit und unter welcher Anschrift das Dokument zur Post gegeben wurde.
 

@@ -3,14 +3,14 @@ land: BY
 abkuerzung: GBestV-Bau
 titel: Verordnung zur bauplanungsrechtlichen Bestimmung von Gebieten mit einem angespannten Wohnungsmarkt
 kurztitel: Gebietsbestimmungsverordnung Bau
-stand: Fassung gültig ab 01.06.2023
-gilt_ab: '2023-06-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayGBestVBau
 ---
 
 # Verordnung zur bauplanungsrechtlichen Bestimmung von Gebieten mit einem angespannten Wohnungsmarkt (GBestV-Bau)
 
-Stand: Fassung gültig ab 01.06.2023
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayGBestVBau>
 
@@ -27,18 +27,12 @@ Auf Grund des § 201a Satz 1 des Baugesetzbuches (BauGB) in der Fassung der Beka
 Die Gebiete, in denen die ausreichende Versorgung der Bevölkerung mit Mietwohnungen zu angemessenen Bedingungen im Sinn von § 201a Satz 3 des Baugesetzbuches (BauGB) besonders gefährdet ist, bestimmen sich nach der Anlage zu dieser Verordnung.
 
 <!-- norm id="par2" -->
-## § 2 Genehmigungsvorbehalt gemäß § 250 BauGB
-
-(1) ¹Die Gebiete, in denen bei Wohngebäuden, die bereits am 1. Juni 2023 bestanden, das Genehmigungserfordernis nach § 250 Abs. 1 Satz 1 und Abs. 6 Satz 1 BauGB Anwendung findet, bestimmen sich nach der Anlage zu dieser Verordnung. ²Abweichend von § 250 Abs. 1 Satz 2 BauGB gilt das Genehmigungserfordernis nicht, wenn sich in dem Wohngebäude nicht mehr als zehn Wohnungen befinden.
-
-(2) Über die Erteilung der Genehmigung entscheidet die untere Bauaufsichtsbehörde.
-
-(3) Abs. 1 findet keine Anwendung, soweit für den Gegenstand des angestrebten Wohnungs- oder Teileigentums bis zum Ablauf des 31. Mai 2023 bei der zuständigen Behörde ein Antrag auf Erteilung einer Bescheinigung nach § 7 Abs. 4 Satz 1 Nr. 2 und § 32 Abs. 2 Satz 2 Nr. 2 des Wohnungseigentumsgesetzes gestellt worden ist.
+## § 2 (außer Kraft)
 
 <!-- norm id="par3" -->
 ## § 3 Inkrafttreten, Außerkrafttreten
 
-¹Diese Verordnung tritt am 16. September 2022 in Kraft. ²§ 1 tritt mit Ablauf des 31. Dezember 2026 außer Kraft. ³§ 2 tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
+¹Diese Verordnung tritt am 16. September 2022 in Kraft. ²§ 1 tritt mit Ablauf des 30. September 2027 außer Kraft. ³§ 2 tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
 
 <!-- norm id="schlussformel" -->
 ## Schlussformel

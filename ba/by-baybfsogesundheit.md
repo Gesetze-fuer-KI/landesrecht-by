@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BFSO Gesundheit
 titel: Schulordnung für die Berufsfachschulen des Gesundheitswesens
 kurztitel: Berufsfachschulordnung Gesundheitswesen
-stand: Fassung gültig ab 01.08.2026
-gilt_ab: '2026-08-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBFSOGesundheit
 ---
 
 # Schulordnung für die Berufsfachschulen des Gesundheitswesens (BFSO Gesundheit)
 
-Stand: Fassung gültig ab 01.08.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBFSOGesundheit>
 
@@ -155,7 +155,7 @@ Auf Grund des Art. 13 Satz 3, des Art. 25 Abs. 3 Satz 1, des Art. 44 Abs. 2 Satz
 (1) ¹Die Aufnahme erfolgt durch die Berufsfachschule jeweils zu Beginn des Schuljahres. ²Eine nachträgliche Aufnahme kann nur bei Vorliegen eines wichtigen Grundes und längstens binnen vier Wochen nach Unterrichtsbeginn gewährt werden. ³Mit der Anmeldung sind bei der Berufsfachschule vorzulegen:
 
 - 1\. ein lückenloser Lebenslauf,
-- 2\. die Nachweise über die schulische Vorbildung im Original oder in beglaubigter Abschrift,
+- 2\. die Nachweise über die schulische Vorbildung,
 - 3\. ein gültiger amtlicher Lichtbildausweis,
 - 4\. ein ärztliches Zeugnis, das nicht älter als drei Monate ist und ausweist, dass die Bewerberin oder der Bewerber für den angestrebten Beruf geeignet ist, und
 - 5\. ein amtliches Führungszeugnis, das nicht älter als drei Monate ist.
@@ -814,8 +814,8 @@ und
 (2) Dem Antrag sind beizufügen:
 
 - 1\. ein Lebenslauf, der die Daten des Schulbesuchs und der beruflichen Vorbildung lückenlos enthalten muss,
-- 2\. das Austrittszeugnis der zuletzt besuchten Schule im Original oder in beglaubigter Abschrift,
-- 3\. die Nachweise nach § 7 Nr. 2 im Original oder in beglaubigter Abschrift,
+- 2\. das Austrittszeugnis der zuletzt besuchten Schule,
+- 3\. die Nachweise nach § 7 Nr. 2,
 - 4\. ein ärztliches Zeugnis gemäß § 5 Abs. 1 Satz 3 Nr. 4 oder ein bei der Anmeldung an einer vorher besuchten Berufsfachschule für Pflege, für Krankenpflege, für Kinderkrankenpflege, für Altenpflege, für Krankenpflegehilfe oder für Altenpflegehilfe vorgelegtes ärztliches Zeugnis, welches nicht älter als drei Jahre ist,
 - 5\. eine Erklärung, ob und gegebenenfalls wann und mit welchem Ergebnis sich die Bewerberin oder der Bewerber schon einmal der Abschlussprüfung an einer Berufsfachschule für Krankenpflegehilfe oder Altenpflegehilfe unterzogen hat, und
 - 6\. bei Bewerberinnen oder Bewerbern nach § 46 Abs. 1 Satz 2 eine Erklärung, dass zwischen dem Besuch der Berufsfachschule für Pflege, für Krankenpflege, für Kinderkrankenpflege oder für Altenpflege und der Anmeldung zur Prüfung als anderer Bewerber nicht mehr als zwei Jahre verstrichen sind.
@@ -884,7 +884,7 @@ An den Berufsfachschulen wird eine Elternvertretung nicht eingerichtet.
 
 (4) Für Schülerinnen und Schüler der Berufsfachschule für Ergotherapie, die ihre Ausbildung vor dem 1. August 2021 begonnen haben, gilt Anlage 1 der Berufsfachschulordnung nichtärztliche Heilberufe in der am 31. Juli 2021 geltenden Fassung fort.
 
-(5) Schülerinnen und Schüler, die eine Ausbildung zur technischen Assistentin in der Medizin oder zum technischen Assistenten in der Medizin vor Ablauf des 31. Dezember 2022 begonnen haben, können ihre Ausbildung bis zum Ablauf des 31. Dezember 2026 nach den Vorschriften der Berufsfachschulordnung Gesundheitswesen in der am 31. Dezember 2022 geltenden Fassung fortsetzen und abschließen.
+(5) *(aufgehoben)*
 
 (6) Schülerinnen und Schüler, die eine Ausbildung zur pharmazeutisch-technischen Assistentin oder zum pharmazeutisch-technischen Assistenten vor Ablauf des 31. Dezember 2022 begonnen haben, können ihre Ausbildung nach den Vorschriften der Berufsfachschulordnung Gesundheitswesen in der am 31. Dezember 2022 geltenden Fassung fortsetzen und abschließen.
 

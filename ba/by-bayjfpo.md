@@ -3,14 +3,14 @@ land: BY
 abkuerzung: JFPO
 titel: Verordnung über die Jäger- und Falknerprüfung
 kurztitel: Jäger- und Falknerprüfungsordnung
-stand: Fassung gültig ab 15.12.2026
-gilt_ab: '2026-12-15'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayJFPO
 ---
 
 # Verordnung über die Jäger- und Falknerprüfung (JFPO)
 
-Stand: Fassung gültig ab 15.12.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayJFPO>
 
@@ -97,7 +97,6 @@ sowie
   - a) bei der Jägerprüfung
     - – der Nachweis über die Teilnahme an einer jagdlichen Ausbildung nach § 7 Abs. 1 und 2 oder – bei Prüfungsvorbereitungen außerhalb Bayerns – über eine vergleichbare Ausbildung, wobei die Entscheidung über die Vergleichbarkeit der Prüfungsbehörde obliegt,
     - – der Nachweis über das Erfüllen der Anforderungen in der Schießausbildung nach § 7 Abs. 3,
-    - – die schriftliche Erklärung über den Verzicht auf die Ausübung der Fallenjagd, oder der Nachweis über die Teilnahme an einem Lehrgang für die Fallenjagd (Art. 28 Abs. 1 Satz 4 Halbsätze 1 und 2 BayJG),
   - b) bei der eingeschränkten Jägerprüfung
     - – der Nachweis über die Teilnahme an einer jagdlichen Ausbildung nach § 7 Abs. 1 und 2 Satz 1, der sich auf die Vermittlung von Kenntnissen in den Sachgebieten des § 10 Nrn. 2 bis 6 beschränkt oder – bei Prüfungsvorbereitungen außerhalb Bayerns – über eine vergleichbare Ausbildung, wobei die Entscheidung über die Vergleichbarkeit der Prüfungsbehörde obliegt,
     - – die Abgabe der Erklärung, an der eingeschränkten Jägerprüfung teilnehmen zu wollen,
@@ -129,19 +128,7 @@ sowie
 (4) ¹Lehrgangsträger, die Ausbildungslehrgänge durchführen wollen, sowie Lehrpersonen nach Abs. 1 Satz 4 haben ihre Tätigkeit der Prüfungsbehörde mindestens einen Monat vor Aufnahme der Tätigkeit anzuzeigen. ²Die Lehrgangsträger stellen sicher, dass die Ausbildung nur durch geeignete, jagdpachtfähige Inhaber von Jahresjagdscheinen geleitet wird. ³Sie müssen die Möglichkeit der praktischen Ausbildung der Prüfungsbewerber in einem hierfür geeigneten Jagdrevier haben; ihnen muss ein brauchbarer Jagdhund zur Verfügung stehen. ⁴Den Lehrgangsträgern müssen für die theoretische Ausbildung geeignete Lehrkräfte in genügender Anzahl sowie ausreichendes Anschauungsmaterial zur Verfügung stehen. ⁵Sie müssen außerdem Zugang zu einem ausbildungsgerechten Schießstand haben. ⁶Die Anforderungen nach den Sätzen 2 und 3 gelten entsprechend für Lehrpersonen im Sinn des Abs. 1 Satz 4. ⁷Die Prüfungsbehörde kann den Lehrgangsträgern und Lehrpersonen die Ausstellung von Nachweisen und Bestätigungen nach dieser Verordnung untersagen, wenn eine nach den Sätzen 2 bis 6 erforderliche Voraussetzung nicht vorliegt oder wenn nach dieser Prüfungsordnung erforderliche Nachweise oder Bestätigungen unrichtig ausgestellt werden.
 
 <!-- norm id="par8" -->
-### § 8 Lehrgang für die Fallenjagd
-
-(1) ¹Bewerber, die die Jagd mit Fallen ausüben wollen, haben die erforderlichen Kenntnisse durch die Teilnahme an einem Lehrgang für die Fallenjagd nachzuweisen (Art. 28 Abs. 1 Satz 4 Halbsatz 1 BayJG). ²Über ihre Teilnahme erhalten sie eine schriftliche Bestätigung des Veranstalters des Lehrgangs.
-
-(2) Der Lehrgang muss sich auf folgende Ausbildungsinhalte erstrecken:
-
-- 1\. Gesetzliche Grundlagen der Fallenjagd unter Berücksichtigung der einschlägigen Vorschriften des Tier-, Natur- und Artenschutzes, der Unfallverhütung, des Haftungsrechts sowie der öffentlichen Sicherheit und Ordnung,
-- 2\. Bauart und Funktionsweise der für den Lebend- und Totfang zulässigen Fallen,
-- 3\. Ausübung der Fallenjagd mit praktischer Einweisung in den Gebrauch der Fallen.
-
-(3) ¹Die Leiter der Lehrgänge für die Fallenjagd werden von der Jagdbehörde bestätigt. ²Es dürfen nur geeignete, jagdpachtfähige Inhaber von Jahresjagdscheinen bestätigt werden, die über ausreichende praktische Erfahrungen in der Fallenjagd und über ausreichendes Anschauungsmaterial für die Einweisung in den Gebrauch der Fallen verfügen.
-
-(4) Abs. 1 und 2 gelten auch für Personen, die ihren bei der Anmeldung zur Jägerprüfung schriftlich erklärten Verzicht auf die Ausübung der Fallenjagd später widerrufen (Art. 28 Abs. 1 Satz 4 Halbsatz 3 BayJG).
+### § 8 (aufgehoben)
 
 <!-- norm id="par9" -->
 ### § 9 (aufgehoben)
@@ -154,7 +141,7 @@ Die Prüfung umfasst im schriftlichen und mündlichen Teil folgende Sachgebiete:
 - 1\. Jagdwaffen, Jagd- und Fanggeräte:
   - – Lang- und Kurzwaffen, Munition, Ballistik, Optik
   - – Handhabung, Pflege und Aufbewahrung von Lang- und Kurzwaffen, Umgang mit Munition
-  - – Jagd- und Fanggeräte
+  - – Jagd- und Fanggeräte einschließlich Bauart und Funktionsweise der für den Lebend- und Totfang zulässigen Fallen sowie die gesetzlichen und praktischen Grundlagen der Fallenjagd
   - – jagdbezogene Vorschriften des Waffenrechts und der Unfallverhütung sowie über Notwehr und Notstand
 - 2\. Biologie der Wildarten:
   - – Erkennungsmerkmale und Anatomie

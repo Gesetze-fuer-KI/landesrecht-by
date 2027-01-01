@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: AVBayNatSchG
 titel: Verordnung zur Ausführung des Bayerischen Naturschutzgesetzes
-stand: Fassung gültig ab 01.12.2020
-gilt_ab: '2020-12-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayNatSchGArt36a_Abs2V
 ---
 
 # Verordnung zur Ausführung des Bayerischen Naturschutzgesetzes (AVBayNatSchG)
 
-Stand: Fassung gültig ab 01.12.2020
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayNatSchGArt36a_Abs2V>
 
@@ -26,7 +26,7 @@ Auf Grund des Art. 36a Abs. 3 des Bayerischen Naturschutzgesetzes (BayNatSchG) i
 <!-- norm id="par1" -->
 ### § 1 Voraussetzungen
 
-(1) ¹Werden im Sinn von Art. 42 Abs. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) in nach dem 19. Juli 1995 in Kraft getretenen Rechtsvorschriften oder Anordnungen erhöhte Anforderungen festgesetzt, die die ausgeübte, im Sinn des Art. 6 Abs. 4 des Bayerischen Naturschutzgesetzes (BayNatSchG) ordnungsgemäße land-, forst- oder fischereiwirtschaftliche Bodennutzung eines Grundstücks beschränken, wird für die dadurch verursachten wirtschaftlichen Nachteile ein angemessener Geldausgleich gewährt, soweit nicht eine Entschädigungspflicht nach § 68 BNatSchG besteht (Ausgleichszahlungen). ²Erhöhte Anforderungen liegen insbesondere vor, wenn
+(1) ¹Werden im Sinn von Art. 42 Abs. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) in nach dem 19. Juli 1995 in Kraft getretenen Rechtsvorschriften oder Anordnungen erhöhte Anforderungen festgesetzt, die die ausgeübte, im Sinn des Bayerischen Naturschutzgesetzes ordnungsgemäße land-, forst- oder fischereiwirtschaftliche Bodennutzung eines Grundstücks beschränken, wird für die dadurch verursachten wirtschaftlichen Nachteile ein angemessener Geldausgleich gewährt, soweit nicht eine Entschädigungspflicht nach § 68 des Bundesnaturschutzgesetzes (BNatSchG) besteht (Ausgleichszahlungen). ²Erhöhte Anforderungen liegen insbesondere vor, wenn
 
 - 1\. Pflanzenschutzmittel, mineralische oder organische Düngemittel, Kalk oder chemische Mittel nicht oder nur eingeschränkt eingesetzt werden dürfen,
 - 2\. die Bewirtschaftung von Grünland eingeschränkt wird,
@@ -56,7 +56,7 @@ und sich diese Anforderungen nicht schon aus den Vorschriften des Rechts der Lan
 <!-- norm id="par3" -->
 ### § 3 Zuständigkeit und Verfahren
 
-(1) ¹Der Ausgleich wird auf schriftlichen Antrag des Berechtigten von der unteren Naturschutzbehörde durch Bescheid festgesetzt und ausgezahlt. ²Der Bescheid soll bestimmen, dass seine Festsetzungen für die folgenden Jahre solange gelten, bis die untere Naturschutzbehörde oder der Berechtigte schlüssig eine Änderung der maßgeblichen Verhältnisse bis zum 1. November des betreffenden Jahres, für das der Ausgleich zu leisten ist, darlegt. ³Der Bescheid kann bestimmen, dass seine Festsetzungen nur für ein Jahr gelten, wenn eine Änderung der maßgeblichen Verhältnisse bei Erlass des Bescheids bereits absehbar ist. ⁴Der Berechtigte hat im Antrag darzulegen, welche Bodennutzung er zu dem in § 1 Abs. 1 Satz 3 genannten Zeitpunkt ausgeübt hat. ⁵Der Antrag muss innerhalb von drei Jahren nach In-Kraft-Treten der Schutzgebietsverordnung oder Erlass der schutzgebietsersetzenden Anordnung gestellt werden; kann eine später beabsichtigte Änderung der Wirtschaftsweise im Rahmen der ausgeübten Bodennutzung auf Grund der erhöhten Anforderungen nicht verwirklicht werden, ist der Antrag innerhalb eines Jahres ab dem Zeitpunkt der geplanten Änderung zu stellen.
+(1) ¹Der Ausgleich wird auf schriftlichen oder elektronischen Antrag des Berechtigten von der unteren Naturschutzbehörde durch Bescheid festgesetzt und ausgezahlt. ²Der Bescheid soll bestimmen, dass seine Festsetzungen für die folgenden Jahre solange gelten, bis die untere Naturschutzbehörde oder der Berechtigte schlüssig eine Änderung der maßgeblichen Verhältnisse bis zum 1. November des betreffenden Jahres, für das der Ausgleich zu leisten ist, darlegt. ³Der Bescheid kann bestimmen, dass seine Festsetzungen nur für ein Jahr gelten, wenn eine Änderung der maßgeblichen Verhältnisse bei Erlass des Bescheids bereits absehbar ist. ⁴Der Berechtigte hat im Antrag darzulegen, welche Bodennutzung er zu dem in § 1 Abs. 1 Satz 3 genannten Zeitpunkt ausgeübt hat. ⁵Der Antrag muss innerhalb von drei Jahren nach In-Kraft-Treten der Schutzgebietsverordnung oder Erlass der schutzgebietsersetzenden Anordnung gestellt werden; kann eine später beabsichtigte Änderung der Wirtschaftsweise im Rahmen der ausgeübten Bodennutzung auf Grund der erhöhten Anforderungen nicht verwirklicht werden, ist der Antrag innerhalb eines Jahres ab dem Zeitpunkt der geplanten Änderung zu stellen.
 
 (2) Der Ausgleichsanspruch wird jeweils zum 1. Dezember für das laufende Kalenderjahr fällig.
 
@@ -66,44 +66,27 @@ und sich diese Anforderungen nicht schon aus den Vorschriften des Rechts der Lan
 ¹Die untere Naturschutzbehörde kann die Ausgleichszahlung ganz oder teilweise für die Vergangenheit widerrufen, wenn und soweit der Anspruch auf Ausgleichszahlung nicht oder nicht in dem angenommenen Umfang bestanden hat oder wenn und soweit der Berechtigte der erhöhten Anforderung zuwidergehandelt hat. ²In diesen Fällen ist die Ausgleichszahlung ganz oder anteilig zu erstatten. ³Die Erstattung bestimmt sich nach Art. 49a Bayerisches Verwaltungsverfahrensgesetz.
 
 <!-- gliederung id="teil2" ebene="1" -->
-## Teil 2 Walzen von Grünlandflächen (zu Art. 3 Abs. 4 Nr. 7 BayNatSchG)
+## Teil 2 Gesetzlich geschützte Biotope (zu Art. 23 Abs. 1 Satz 1 Nr. 6 und 7 BayNatSchG)
 
 <!-- norm id="par5" -->
-### § 5 Walzen von Grünlandflächen
-
-(1) ¹Die Regierungen können von Amts wegen gemäß Art. 3 Abs. 6 Satz 1 und 3 BayNatSchG durch Allgemeinverfügung für das Gebiet ganzer Landkreise oder kreisfreier Städte oder für bestimmt umrissene Teile davon das Walzen von Grünlandflächen auch nach dem 15. März des jeweiligen Kalenderjahres gestatten, solange nach den aktuellen Witterungsprognosen dort überwiegend
-
-- 1\. das landwirtschaftlich genutzte Grünland bei Einhaltung guter landwirtschaftlicher Praxis insbesondere aufgrund zu hoher Bodenfeuchte oder schneebedeckter Flächen nicht vor dem 15. März gewalzt werden kann und
-- 2\. in den Wiesenbrütergebieten die Hauptbrutzeit der Wiesenbrüter noch nicht begonnen hat.
-
-²In der Allgemeinverfügung wird jeweils ein Datum bestimmt, ab dem das Walzen im Sinne des Art. 3 Abs. 4 Satz 1 Nr. 7 BayNatSchG im betreffenden Kalenderjahr und Gebiet verboten ist. ³Die Allgemeinverfügung ist ortsüblich zum frühestmöglichen Zeitpunkt bekannt zu machen.
-
-(2) ¹Die Bayerische Landesanstalt für Landwirtschaft teilt den Regierungen auf der Grundlage der Daten des Deutschen Wetterdienstes möglichst frühzeitig mit, in welchen Gebieten die Voraussetzungen des Abs. 1 Satz 1 Nr. 1 im jeweiligen Kalenderjahr gegeben sind. ²Sie sind insbesondere solange gegeben, als eine nutzbare Feldkapazität von mehr als 80 % besteht.
-
-(3) Den im jeweiligen Kalenderjahr gebietsbezogen zu erwartenden Brutbeginn in den Wiesenbrütergebieten teilt das Landesamt für Umwelt den Regierungen möglichst frühzeitig mit.
-
-<!-- gliederung id="teil3" ebene="1" -->
-## Teil 3 Gesetzlich geschützte Biotope (zu Art. 23 Abs. 1 Satz 1 Nr. 6 und 7 BayNatSchG)
-
-<!-- norm id="par6" -->
-### § 6 Streuobstbestände
+### § 5 Streuobstbestände
 
 (1) ¹Extensiv genutzt im Sinne des Art. 23 Abs. 1 Nr. 6 BayNatSchG sind Obstbaumwiesen oder -weiden mit einer Dichte von nicht mehr als 100 Bäumen pro Hektar, einem Baumabstand von grundsätzlich nicht weniger als 10 m und nicht mehr als 20 m sowie einem so fortgeschrittenen Bestandsalter, dass von einem biotoptypischen Artenreichtum ausgegangen werden kann. ²Ein ausreichendes Bestandsalter im Sinne des Satzes 1 liegt insbesondere vor, wenn die überwiegende Anzahl der Bäume einen Stammumfang von mindestens 50 cm in einer Höhe von 1 m über dem Boden aufweist.
 
 (2) Hochstämmig im Sinne des Art. 23 Abs. 1 Nr. 6 BayNatSchG sind Baumbestände, bei denen mindestens 75 % des Bestandes ihren Kronenansatz in mindestens 180 cm Höhe über dem Boden haben.
 
-<!-- norm id="par7" -->
-### § 7 Arten- und strukturreiches Dauergrünland
+<!-- norm id="par6" -->
+### § 6 Arten- und strukturreiches Dauergrünland
 
 Arten- und strukturreiches Dauergrünland im Sinne des Art. 23 Abs. 1 Nr. 7 BayNatSchG sind die Lebensraumtypen Nrn. 6440, 6510 und 6520 nach Anhang I der Richtlinie 92/43/EWG.
 
-<!-- gliederung id="teil4" ebene="1" -->
-## Teil 4 Artenschutz
+<!-- gliederung id="teil3" ebene="1" -->
+## Teil 3 Artenschutz und Beobachtung von Natur und Landschaft
 
-<!-- norm id="par8" -->
-### § 8 Zuständigkeiten
+<!-- norm id="par7" -->
+### § 7 Zuständigkeiten
 
-(1) Das Staatsministerium für Umwelt und Verbraucherschutz als oberste Naturschutzbehörde ist zuständige Behörde im Sinne von § 40e Abs. 1 und § 48a Satz 2 des Bundesnaturschutzgesetzes (BNatSchG).
+(1) Das Staatsministerium für Umwelt und Verbraucherschutz als oberste Naturschutzbehörde ist zuständige Behörde im Sinne von § 40e Abs. 1 und § 48a Satz 2 BNatSchG.
 
 (2) Die Regierung als höhere Naturschutzbehörde ist zuständige Behörde
 
@@ -122,22 +105,82 @@ Arten- und strukturreiches Dauergrünland im Sinne des Art. 23 Abs. 1 Nr. 7 BayN
 - 1\. erteilt Pflanzengesundheitszeugnisse nach § 48 Abs. 1 Nr. 4 BNatSchG in Verbindung mit Art. 7 Nr. 1 Buchst. b Buchst. i der Verordnung (EG) Nr. 338/97 und Art. 17 der Verordnung (EG) Nr. 865/2006,
 - 2\. ist zuständige Behörde im Sinne des § 51a Abs. 1 Satz 1 Nr. 1 in Verbindung mit Abs. 3 und 4 BNatSchG.
 
-(5) Die Kontrollbehörde für Lebensmittelsicherheit und Veterinärwesen ist zuständige Behörde im Sinne des § 51a Abs. 1 Satz 1 Nr. 2 in Verbindung mit Abs. 3 und 4 BNatSchG.
+(5) Für die Beobachtung des Erhaltungszustands nach § 6 Abs. 3 Nr. 2 BNatSchG für folgende Tier- und Pflanzenarten sowie Waldlebensraumtypen ist die Landesanstalt für Wald und Forstwirtschaft zuständig:
 
-(6) ¹Im Übrigen ist die Kreisverwaltungsbehörde als untere Naturschutzbehörde für den Vollzug des Kapitels 5 des Bundesnaturschutzgesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvorschriften zuständig. ²Bei der Erteilung einer Beförderungsgenehmigung nach Art. 9 der Verordnung (EG) Nr. 338/97 ist vor der Entscheidung das Veterinäramt zu hören.
+- 1\. Waldlebensraumtypen:
+  - a) Hainsimsen-Buchenwälder (9110, Luzulo-Fagetum),
+  - b) Waldmeister-Buchenwälder (9130, Asperulo-Fagetum),
+  - c) Mitteleuropäischer subalpiner Buchenwald mit Ahorn und Rumex arifolius (9140),
+  - d) Mitteleuropäischer Orchideen-Kalk-Buchenwald (9150, Cephalanthero-Fagion),
+  - e) Subatlantischer oder mitteleuropäischer Stieleichenwald oder Eichen-Hainbuchenwald (9160, Carpinion betuli),
+  - f) Labkraut-Eichen-Hainbuchenwald (9170, Galio-Carpinetum),
+  - g) Schlucht- und Hangmischwälder (9180*, Tilio-Acerion),
+  - h) Alte bodensaure Eichenwälder auf Sandebenen mit Quercus robur (9190),
+  - i) Moorwälder (91D0*),
+  - j) Auenwälder mit Alnus glutinosa und Fraxinus excelsior (91E0*, Alno-Padion, Alnion incanae, Salicion albae),
+  - k) Hartholz-Auwälder mit Quercus robur, Ulmus laevis, Ulmus minor, Fraxinus excelsior oder Fraxinus angustifolia (91F0, Ulmenion minoris),
+  - l) Mitteleuropäische Flechten-Kiefernwälder (91T0*),
+  - m) Kiefernwälder der sarmatischen Steppe (91U0),
+  - n) Montane bis alpine bodensaure Fichtenwälder (9410, Vaccionio-Piceetea),
+  - o) Alpiner Lärchen- und/oder Arvenwald (9420),
+  - p) Hakenkiefernwälder (9430*),
+- 2\. Tierarten des Anhangs II der Richtlinie 92/43/EWG:
+  - a) Bechsteinfledermaus (Myotis bechsteini),
+  - b) Kammmolch (Triturus cristatus),
+  - c) Hochmoor-Laufkäfer (Carabus menetriesi ssp. pacholei),
+  - d) Gruben-Laufkäfer (Carabus variolosus nodulosus),
+  - e) Alpenbock (Rosalia alpina),
+  - f) Heldbock (Cerambyx cerdo),
+  - g) Hirschkäfer (Lucanus cervus),
+  - h) Scharlachkäfer (Cucujus cinnaberinus),
+  - i) Eremit (Osmoderma eremita),
+  - j) Eremit, Juchtenkäfer (Osmoderma barnabita),
+  - k) Gestreifter Bergwald-Bohrkäfer (Stephanopachys substriatus),
+  - l) Veilchenblauer Wurzelhalsschnellkäfer (Limoniscus violaceus),
+  - m) Spanische Flagge (Euplagia quadripunctaria),
+- 3\. Pflanzenarten des Anhangs II der Richtlinie 92/43/EWG:
+  - a) Frauenschuh (Cypripedium calceolus),
+  - b) Gekieltes Zweizeilblattmoos (Distichophyllum carinatum),
+  - c) Grünes Besenmoos (Dicranum viride),
+  - d) Grünes Koboldsmoos (Buxbaumia viridis),
+  - e) Kärntner Spatenmoos (Scapania carinthiaca),
+  - f) Prächtiger Dünnfarn (Trichomanes speciosum),
+  - g) Rudolphs Trompetenmoos (Tayloria rudolphiana),
+  - h) Rogers Kapuzenmoos (Orthotrichum rogeri),
+- 4\. Tierarten des Anhangs IV der Richtlinie 92/43/EWG:
+  - a) Baumschläfer (Dryomis nitedula),
+  - b) Haselmaus (Muscardinus avellanarius),
+  - c) Kleiner Abendsegler (Nyctalus leisleri),
+  - d) Springfrosch (Rana dalmatina),
+  - e) Wildkatze (Felis silvestris),
+  - f) Nymphenfledermaus (Myotis alcathoe),
+- 5\. Tierarten des Anhangs V der Richtlinie 92/43/EWG:
+  - a) Alpen-Schneehase (Lepus timidus),
+  - b) Alpensteinbock (Capra ibex),
+  - c) Baummarder (Martes martes),
+  - d) Gämse (Rupicapra rupicapra),
+  - e) Iltis (Mustela putorius),
+- 6\. Pflanzenarten des Anhangs V der Richtlinie 92/43/EWG:  
+  Weißmoos (Leucobryum glaucum).
 
-<!-- gliederung id="teil5" ebene="1" -->
-## Teil 5 Schlussvorschriften
+(6) Für die Tierart Wolf (Canis lupus) liegt die Zuständigkeit für die Beobachtung von Natur und Landschaft nach § 6 BNatSchG beim Staatsministerium für Wirtschaft, Landesentwicklung und Energie.
 
-<!-- norm id="par9" -->
-### § 9 Überleitungsvorschrift
+(7) Die Kontrollbehörde für Lebensmittelsicherheit und Veterinärwesen ist zuständige Behörde im Sinne des § 51a Abs. 1 Satz 1 Nr. 2 in Verbindung mit Abs. 3 und 4 BNatSchG.
+
+(8) ¹Im Übrigen ist die Kreisverwaltungsbehörde als untere Naturschutzbehörde für den Vollzug des Kapitels 5 des Bundesnaturschutzgesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsvorschriften zuständig. ²Bei der Erteilung einer Beförderungsgenehmigung nach Art. 9 der Verordnung (EG) Nr. 338/97 ist vor der Entscheidung das Veterinäramt zu hören.
+
+<!-- gliederung id="teil4" ebene="1" -->
+## Teil 4 Schlussvorschriften
+
+<!-- norm id="par8" -->
+### § 8 Überleitungsvorschrift
 
 (1) Abweichend von § 1 Abs. 1 Satz 3 Halbsatz 1 ist bei im Zeitpunkt des In-Kraft-Tretens bereits erlassenen Schutzgebietsverordnungen die bei In-Kraft-Treten der Schutzgebietsverordnung, bei bereits erlassenen Anordnungen die bei Erlass der Anordnung ausgeübte Bodennutzung zu Grunde zu legen.
 
 (2) Abweichend von § 3 Abs. 1 Satz 5 muss der Antrag innerhalb von drei Jahren nach Bekanntmachung dieser Verordnung gestellt werden, wenn bei Bekanntmachung dieser Verordnung die betreffende Schutzgebietsverordnung bereits in Kraft getreten oder die betreffende Anordnung bereits erlassen war.
 
-<!-- norm id="par10" -->
-### § 10 Inkrafttreten
+<!-- norm id="par9" -->
+### § 9 Inkrafttreten
 
 Diese Verordnung tritt mit Wirkung vom 1. September 1998 in Kraft.
 

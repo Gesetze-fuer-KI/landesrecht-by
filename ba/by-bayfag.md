@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BayFAG
 titel: Bayerisches Gesetz über den Finanzausgleich zwischen Staat, Gemeinden und Gemeindeverbänden
 kurztitel: Bayerisches Finanzausgleichsgesetz
-stand: Fassung gültig ab 01.01.2026
-gilt_ab: '2026-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayFAG
 ---
 
 # Bayerisches Gesetz über den Finanzausgleich zwischen Staat, Gemeinden und Gemeindeverbänden (BayFAG)
 
-Stand: Fassung gültig ab 01.01.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayFAG>
 
@@ -19,7 +19,7 @@ Nichtamtliche Fassung des Landesportals.
 <!-- norm id="art1" -->
 ## Art. 1 Allgemeiner Steuerverbund
 
-(1) ¹Der Staat gewährt den Gemeinden und Landkreisen im Rahmen des allgemeinen Steuerverbunds in jedem Haushaltsjahr 13,3 Prozent (Anteilmasse) des Istaufkommens der Landesanteile der Einkommensteuer, Körperschaftsteuer, Mindeststeuer, Umsatzsteuer und der Gewerbesteuerumlage (Verbundmasse), die ihm im Zeitraum vom 1. Oktober des vorvorhergehenden Jahres bis zum 30. September des vorhergehenden Jahres (Verbundzeitraum) zugeflossen sind. ²Die Verbundmasse erhöht oder vermindert sich um die Einnahmen oder Ausgaben des Staates im Länderfinanzausgleich im Verbundzeitraum. ³Weiter ist die Verbundmasse zu vermindern um die erhöhten Landesanteile an der Umsatzsteuer nach § 1 des Finanzausgleichsgesetzes (FAG), soweit diese
+(1) ¹Der Staat gewährt den Gemeinden und Landkreisen im Rahmen des allgemeinen Steuerverbunds in jedem Haushaltsjahr 13,5 Prozent (Anteilmasse) des Istaufkommens der Landesanteile der Einkommensteuer, Körperschaftsteuer, Mindeststeuer, Umsatzsteuer und der Gewerbesteuerumlage (Verbundmasse), die ihm im Zeitraum vom 1. Oktober des vorvorhergehenden Jahres bis zum 30. September des vorhergehenden Jahres (Verbundzeitraum) zugeflossen sind. ²Die Verbundmasse erhöht oder vermindert sich um die Einnahmen oder Ausgaben des Staates im Länderfinanzausgleich im Verbundzeitraum. ³Weiter ist die Verbundmasse zu vermindern um die erhöhten Landesanteile an der Umsatzsteuer nach § 1 des Finanzausgleichsgesetzes (FAG), soweit diese
 
 - 1\. den Gemeinden für den Verbundzeitraum als Zuweisungen nach Art. 1b überlassen werden,
 - 2\. den Gemeinden und Gemeindeverbänden im Verbundzeitraum als Zuweisungen für den Ausbau von Betreuungsplätzen für Kinder unter drei Jahren überlassen werden, maßgebend ist der im Staatshaushalt bei Kap. 10 07 Tit. 633 90 veranschlagte Betrag, der gleichmäßig auf ein Haushaltsjahr verteilt wird,
@@ -172,11 +172,19 @@ entfallenden Beträge des Landesanteils an der Umsatzsteuer, wenn die Gemeinden 
 
 (1) ¹Die Landkreise erhalten zu dem Aufwand der Landratsämter als staatliche Gesundheitsämter jährlich eine Zuweisung in Höhe von 3,04 € je Einwohner. ²Einwohner von kreisfreien Gemeinden und anderen Landkreisen, für deren Gebiet das Landratsamt die Aufgabe des staatlichen Gesundheitsamts wahrnimmt, werden bei der Berechnung der Zuweisungen der nach Satz 1 maßgeblichen Einwohnerzahl hinzugerechnet. ³Einwohner kreisfreier Gemeinden, deren Gesundheitsamt nur die Aufgaben der Jugendgesundheitspflege wahrnimmt, werden mit 70 Prozent berücksichtigt. ⁴Landkreise, die ein sektorenübergreifendes Netzwerk nach Art. 7 Abs. 4 des Gesundheitsdienstgesetzes (GDG) eingerichtet haben, erhalten für die damit verbundenen Aufwendungen eine jährliche pauschale Zuweisung in Höhe von 27 500 €.
 
-(2) ¹Die kreisfreien Gemeinden, die Träger eines Gesundheitsamts sind, erhalten jährlich eine Zuweisung in Höhe von 8,36 € je Einwohner. ²Kreisfreie Gemeinden, deren Gesundheitsamt nur die Aufgaben der Jugendgesundheitspflege wahrnimmt, erhalten jährlich eine Zuweisung in Höhe von 2,51 € je Einwohner. ³Die kreisfreien Gemeinden erhalten für die Durchführung des Pflege- und Wohnqualitätsgesetzes (PfleWoqG) folgende jährliche Zuweisung:
+(2) ¹Die kreisfreien Gemeinden, die Träger eines Gesundheitsamts sind, erhalten jährlich eine Zuweisung in Höhe von 8,36 € je Einwohner. ²Kreisfreie Gemeinden, deren Gesundheitsamt nur die Aufgaben der Jugendgesundheitspflege wahrnimmt, erhalten jährlich eine Zuweisung in Höhe von 2,51 € je Einwohner. ³Kreisfreie Gemeinden, deren Gesundheitsamt ein sektorenübergreifendes Netzwerk nach Art. 7 Abs. 4 GDG eingerichtet hat, erhalten für die damit verbundenen Aufwendungen eine jährliche pauschale Zuweisung in folgender Höhe:
+
+|  |  |  |  |
+|---|---|---|---|
+| 1. | kreisfreie Gemeinden | mit weniger als<br>100 000 Einwohnern | 104 000 €, |
+| 2. | kreisfreie Gemeinden | mit 100 000 bis<br>199 999 Einwohnern | 106 700 €, |
+| 3. | kreisfreie Gemeinden | mit mindestens<br>200 000 Einwohnern | 126 312 €. |
+
+⁴Die kreisfreien Gemeinden erhalten für die Durchführung des Pflege- und Wohnqualitätsgesetzes (PfleWoqG) folgende jährliche Zuweisung:
 
 |  |  |  |
 |---|---|---|
-| 1. | Für jede neu hinzukommende Einrichtung nach Art. 2 Abs. 1, 2, 4 und 5 PfleWoqG<br>pauschal | 1 700 € |
+| 1. | Für jede neu hinzukommende Einrichtung nach Art. 2 Abs. 1 bis 4 PfleWoqG<br>pauschal | 1 700 € |
 | 2. | Für je angefangene 100 neu hinzukommende Einrichtungsplätze der in Nr. 1 genannten Einrichtungen pauschal | 1 700 €. |
 
 (3) ¹Die Landkreise und kreisfreien Gemeinden erhalten zu dem Aufwand für den Vollzug der Aufgaben der Veterinärämter und des Futtermittelrechts eine jährliche pauschale Zuweisung, die sich nach der Zahl der Tierärzte wie folgt bemisst:

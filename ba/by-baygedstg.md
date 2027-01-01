@@ -3,14 +3,14 @@ land: BY
 abkuerzung: GedStG
 titel: Gesetz über die Errichtung der „Stiftung Bayerische Gedenkstätten“
 kurztitel: Gedenkstättenstiftungsgesetz
-stand: Fassung gültig ab 01.05.2019
-gilt_ab: '2019-05-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayGedStG
 ---
 
 # Gesetz über die Errichtung der „Stiftung Bayerische Gedenkstätten“ (GedStG)
 
-Stand: Fassung gültig ab 01.05.2019
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayGedStG>
 
@@ -30,7 +30,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 
 (3) ¹Der Stiftung können ferner durch Rechtsverordnung der Staatsregierung auch Aufgaben anderer der Gedenkstättenarbeit im Sinn des Stiftungszwecks dienender staatlicher Einrichtungen übertragen werden. ²Sie kann durch Vertrag mit Zustimmung des Staatsministeriums für Unterricht und Kultus (Staatsministerium) solche Aufgaben auch für nicht-staatliche Gedenkstätten und der Gedenkstättenarbeit dienende Einrichtungen in Bayern übernehmen.
 
-(4) Die Stiftung entsteht mit In-Kraft-Treten dieses Gesetzes.
+(4) Die Stiftung entsteht mit Inkrafttreten dieses Gesetzes.
 
 <!-- norm id="art2" -->
 ## Art. 2 Stiftungszweck
@@ -39,20 +39,20 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 
 (2) ¹Zu den Aufgaben der Stiftung gehören insbesondere
 
-- – die Präsentation von Dauer- und Wechselausstellungen,
-- – die Sammlung und Dokumentation von zeitgeschichtlichen Fakten, von Berichten der Zeitzeugen sowie der einschlägigen Literatur,
-- – die Betreuung der Besucher,
-- – die Unterstützung der historisch-politischen Bildungsarbeit der Schulen, der Jugendarbeit und anderer Bildungsträger,
-- – die Durchführung von themenbezogenen Veranstaltungen und wissenschaftlichen Kolloquien im nationalen und internationalen Rahmen,
-- – die Herausgabe eigener Veröffentlichungen,
-- – die Zusammenarbeit mit Institutionen und Organisationen gleicher Zielsetzung im In- und Ausland.
+- 1\. die Präsentation von Dauer- und Wechselausstellungen,
+- 2\. die Sammlung und Dokumentation von zeitgeschichtlichen Fakten, von Berichten der Zeitzeugen sowie der einschlägigen Literatur,
+- 3\. die Betreuung der Besucher,
+- 4\. die Unterstützung der historisch-politischen Bildungsarbeit der Schulen, der Jugendarbeit und anderer Bildungsträger,
+- 5\. die Durchführung von themenbezogenen Veranstaltungen und wissenschaftlichen Kolloquien im nationalen und internationalen Rahmen,
+- 6\. die Herausgabe eigener Veröffentlichungen,
+- 7\. die Zusammenarbeit mit Institutionen und Organisationen gleicher Zielsetzung im In- und Ausland.
 
 ²Dabei ist der je eigenen Geschichte und Bedeutung der Konzentrationslager Dachau und Flossenbürg und ihrer Außenlager besonders Rechnung zu tragen.
 
 <!-- norm id="art3" -->
 ## Art. 3 Gemeinnützigkeit
 
-(1) Die Stiftung verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinn des Abschnitts „Steuerbegünstigte Zwecke“ der Abgabenordnung vom 16. März 1976 (BGBl I S. 613), zuletzt geändert durch Art. 4 des Gesetzes vom 21. August 2002 (BGBl I S. 3322), in der jeweils geltenden Fassung.
+(1) Die Stiftung verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinn des Abschnitts „Steuerbegünstigte Zwecke“ der Abgabenordnung (AO).
 
 (2) ¹Die Stiftung ist selbstlos tätig und verfolgt nicht in erster Linie eigenwirtschaftliche Zwecke. ²Die Mittel der Stiftung dürfen nur zur Verwirklichung des Stiftungszwecks verwendet werden. ³Keine natürliche oder juristische Person darf durch Ausgaben, die dem Stiftungszweck fremd sind, durch unverhältnismäßig hohe Vergütungen oder sonstige Vermögenszuwendungen begünstigt werden.
 
@@ -61,7 +61,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 <!-- norm id="art4" -->
 ## Art. 4 Stiftungsvermögen
 
-(1) ¹Das Vermögen der Stiftung besteht aus den in der Anlage 1 aufgeführten Grundstücken samt Zubehör sowie den in Anlage 2 genannten Sammlungs-, Bibliotheks- und Archivbeständen. ²Das Eigentum an diesen Gegenständen geht mit dem In-Kraft-Treten dieses Gesetzes auf die Stiftung über.
+(1) ¹Das Vermögen der Stiftung besteht aus den in der Anlage 1 aufgeführten Grundstücken samt Zubehör sowie den in Anlage 2 genannten Sammlungs-, Bibliotheks- und Archivbeständen. ²Das Eigentum an diesen Gegenständen geht mit dem Inkrafttreten dieses Gesetzes auf die Stiftung über.
 
 (2) Die Stiftung kann mit Zustimmung des Staatsministeriums im Rahmen des Stiftungszwecks Zustiftungen zum Vermögen entgegennehmen.
 
@@ -79,7 +79,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 <!-- norm id="art6" -->
 ## Art. 6 Organe der Stiftung
 
-(1) Organe der Stiftung sind der Stiftungsrat, das Kuratorium, der Wissenschaftliche Beirat und der Stiftungsdirektor.
+(1) Organe der Stiftung sind der Stiftungsrat, das Kuratorium, der Wissenschaftliche Beirat, der Präsident und die Geschäftsführung.
 
 (2) ¹Die Tätigkeit im Stiftungsrat, im Kuratorium und im Wissenschaftlichen Beirat ist unentgeltlich. ²Anfallende Auslagen können nach Maßgabe des Bayerischen Reisekostenrechts erstattet werden.
 
@@ -106,7 +106,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 
 (2) Der Stiftungsrat kann auf Vorschlag von Körperschaften, die sich regelmäßig und in erheblichem Umfang an der Finanzierung beteiligen (Art. 5 Abs. 2 Satz 2) und/oder bedeutsame Zustiftungen einbringen (Art. 4 Abs. 2), von diesen benannte Vertreter als weitere Mitglieder berufen.
 
-(3) ¹Die Vorsitzenden des Kuratoriums und des Wissenschaftlichen Beirats, der Stiftungsdirektor und die Leiter der Gedenkstätten nehmen mit beratender Stimme an den Sitzungen teil. ²Weitere sachkundige Personen können hinzugezogen werden.
+(3) ¹Die Vorsitzenden des Kuratoriums und des Wissenschaftlichen Beirats, der Präsident, die Geschäftsführung und die Leiter der Gedenkstätten nehmen mit beratender Stimme an den Sitzungen teil. ²Weitere sachkundige Personen können hinzugezogen werden.
 
 (4) Den Vorsitz im Stiftungsrat führt das den Geschäftsbereich Unterricht und Kultus leitende Mitglied der Staatsregierung oder das an seiner Stelle benannte stellvertretende Mitglied.
 
@@ -123,36 +123,38 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 
 (2) ¹Er beschließt insbesondere über
 
-- – die Satzung der Stiftung (Art. 13),
-- – die Haushalts- und Stellenpläne der Stiftung und der Gedenkstätten,
-- – die Einstellung, Einstufung und Entlassung des Stiftungsdirektors, der Leiter der Gedenkstätten und anderer leitender Mitarbeiter,
-- – die Entlastung des Stiftungsdirektors nach Vorlage der Jahresrechnung,
-- – den Erwerb und die Veräußerung von Sammlungsgegenständen und Vermögensgegenständen nach Maßgabe der Satzung,
-- – die Übernahme von Aufgaben für andere Einrichtungen der Gedenkstättenarbeit (Art. 1 Abs. 3 Satz 2).
+- 1\. die Satzung der Stiftung (Art. 13),
+- 2\. die Haushalts- und Stellenpläne der Stiftung und der Gedenkstätten,
+- 3\. die Einstellung, Einstufung und Entlassung des Präsidenten, der Geschäftsführung, der Leiter der Gedenkstätten und anderer leitender Mitarbeiter,
+- 4\. die Entlastung der Geschäftsführung nach Vorlage der Jahresrechnung,
+- 5\. den Erwerb und die Veräußerung von Sammlungsgegenständen und Vermögensgegenständen nach Maßgabe der Satzung,
+- 6\. die Übernahme von Aufgaben für andere Einrichtungen der Gedenkstättenarbeit (Art. 1 Abs. 3 Satz 2).
 
 ²Er kann weitere Rechtsgeschäfte von seiner Zustimmung abhängig machen.
 
-(3) Beschlüsse in Haushaltsangelegenheiten und über die Berufung und Entlassung des Stiftungsdirektors und der Leiter der Gedenkstätten bedürfen der Zustimmung der Vertreter des Freistaates Bayern.
+(3) Beschlüsse in Haushaltsangelegenheiten und über die Berufung und Entlassung des Präsidenten, der Geschäftsführung und der Leiter der Gedenkstätten bedürfen der Zustimmung aller Vertreter des Freistaates Bayern.
 
 (4) Der Stiftungsrat beruft die Mitglieder des Kuratoriums und des Wissenschaftlichen Beirats.
 
-(5) Der Stiftungsrat überwacht die Ausführung seiner Beschlüsse durch den Stiftungsdirektor.
+(5) Der Stiftungsrat überwacht die Ausführung seiner Beschlüsse durch den Präsidenten und die Geschäftsführung.
 
 <!-- norm id="art9" -->
-## Art. 9 Stiftungsdirektor
+## Art. 9 Präsident, Geschäftsführung
 
-(1) ¹Dem Stiftungsdirektor obliegt die Leitung der Stiftung. ²Er vertritt die Stiftung gerichtlich und außergerichtlich und führt in Zusammenarbeit mit den Leitern der Gedenkstätten die laufenden Geschäfte. ³Er bereitet die Sitzungen des Stiftungsrats vor und führt dessen Beschlüsse aus.
+(1) ¹Der Präsident repräsentiert die Stiftung im Benehmen mit der Geschäftsführung. ²Er tritt in diesem Rahmen bei Veranstaltungen, Verlautbarungen und sonstigen vergleichbaren Anlässen auf. ³Hält die Geschäftsführung Sitzungen ab, hat der Präsident dabei Anwesenheits- und Rederecht.
 
-(2) Der Stiftungsdirektor ist Dienstvorgesetzter der Beschäftigten der Stiftung.
+(2) ¹Der Geschäftsführung obliegt die Leitung der Stiftung. ²Sie kann aus mehreren Personen bestehen. ³Sie vertritt die Stiftung gerichtlich und außergerichtlich und führt in Zusammenarbeit mit den Leitern der Gedenkstätten die laufenden Geschäfte. ⁴Sie bereitet die Sitzungen des Stiftungsrats vor und führt dessen Beschlüsse aus. ⁵Besteht die Geschäftsführung aus mehreren Personen, so wird die Stiftung durch sie gemeinschaftlich vertreten, soweit die Satzung nichts anderes bestimmt.
 
-(3) Die Dienstaufsicht über den Stiftungsdirektor übt das vorsitzende Mitglied des Stiftungsrats aus.
+(3) Die Geschäftsführung ist Dienstvorgesetzter der Beschäftigten der Stiftung.
+
+(4) Die Dienstaufsicht über den Präsidenten und die Geschäftsführung übt das vorsitzende Mitglied des Stiftungsrats aus.
 
 <!-- norm id="art10" -->
 ## Art. 10 Kuratorium
 
-(1) ¹Das Kuratorium berät den Stiftungsrat und den Stiftungsdirektor in allen fachlichen Fragen. ²Es wirkt bei allen wichtigen Entscheidungen zur Erfüllung des Stiftungszwecks mit.
+(1) ¹Das Kuratorium berät den Stiftungsrat, den Präsidenten und die Geschäftsführung in allen fachlichen Fragen. ²Es wirkt bei allen wichtigen Entscheidungen zur Erfüllung des Stiftungszwecks mit.
 
-(2) ¹Das Kuratorium besteht aus bis zu 15 vom Stiftungsrat auf vier Jahre berufenen sachverständigen Persönlichkeiten. ²Mindestens je ein Vertreter wird dabei berufen auf Vorschlag
+(2) ¹Das Kuratorium besteht aus bis zu 15 vom Stiftungsrat auf vier Jahre berufenen Sachverständigen. ²Mindestens je ein Vertreter wird dabei berufen auf Vorschlag
 
 - 1\. des Deutschen Gewerkschaftsbundes Landesverband Bayern,
 - 2\. des Verbandes Deutscher Sinti und Roma Landesverband Bayern e.V.,
@@ -160,9 +162,9 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 - 4\. des Kreises der Vereinigungen, die sich der Erinnerungsarbeit zum Konzentrationslager Dachau widmen,
 - 5\. des Kreises der Vereinigungen, die sich der Erinnerungsarbeit zum Konzentrationslager Flossenbürg widmen.
 
-³Bei der Auswahl der übrigen sachverständigen Persönlichkeiten sollen insbesonders Vertreter der Opfergruppen und der ihnen nahestehenden gesellschaftlichen Organisationen sowie Vertreter der Schulen, der außerschulischen Bildung und der Jugendarbeit berücksichtigt werden. ⁴Das Kuratorium wählt aus seiner Mitte einen Vorsitzenden.
+³Bei der Auswahl der übrigen Sachverständigen sollen insbesonders Vertreter der Opfergruppen und der ihnen nahestehenden gesellschaftlichen Organisationen sowie Vertreter der Schulen, der außerschulischen Bildung und der Jugendarbeit berücksichtigt werden. ⁴Das Kuratorium wählt aus seiner Mitte einen Vorsitzenden.
 
-(3) ¹Das Kuratorium wird von seinem Vorsitzenden nach Bedarf einberufen. ²Sofern das Kuratorium nichts anderes beschließt, nehmen der Stiftungsdirektor und die Leiter der Gedenkstätten beratend an den Sitzungen teil. ³Sonstige Mitarbeiter der Stiftung können nach Bedarf zugezogen werden.
+(3) ¹Das Kuratorium wird von seinem Vorsitzenden nach Bedarf einberufen. ²Sofern das Kuratorium nichts anderes beschließt, nehmen der Präsident, die Geschäftsführung und die Leiter der Gedenkstätten beratend an den Sitzungen teil. ³Sonstige Mitarbeiter der Stiftung können nach Bedarf zugezogen werden.
 
 <!-- norm id="art11" -->
 ## Art. 11 Wissenschaftlicher Beirat
@@ -173,7 +175,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 
 (3) Der Wissenschaftliche Beirat wählt aus seiner Mitte einen Vorsitzenden.
 
-(4) Der Stiftungsdirektor und die Leiter der Gedenkstätten nehmen beratend an den Sitzungen des Wissenschaftlichen Beirats teil.
+(4) ¹Die Geschäftsführung und die Leiter der Gedenkstätten nehmen beratend an den Sitzungen des Wissenschaftlichen Beirats teil. ²Der Präsident kann beratend an den Sitzungen des Wissenschaftlichen Beirats teilnehmen.
 
 <!-- norm id="art12" -->
 ## Art. 12 Rechte des Comité International de Dachau
@@ -190,14 +192,14 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 <!-- norm id="art14" -->
 ## Art. 14 Haushalt, Rechnungsprüfung
 
-(1) Für die Aufstellung des Haushaltsplans, für das Haushalts-, Kassen- und Rechnungswesen sowie für die Rechnungslegung der Stiftung gelten die Haushaltsordnung des Freistaates Bayern – Bayerische Haushaltsordnung – BayHO – (BayRS 630–1–F), zuletzt geändert durch § 49 des Gesetzes vom 24. April 2001 (GVBl S. 140), und die hierzu ergangenen Verwaltungsvorschriften in der jeweils gültigen Fassung.
+(1) Für die Aufstellung des Haushaltsplans, für das Haushalts-, Kassen- und Rechnungswesen sowie für die Rechnungslegung der Stiftung gelten die Bayerische Haushaltsordnung (BayHO) und die hierzu ergangenen Verwaltungsvorschriften in der jeweils geltenden Fassung.
 
 (2) Der Bayerische Oberste Rechnungshof hat ein Prüfungsrecht.
 
 <!-- norm id="art15" -->
 ## Art. 15 Arbeitnehmer der Stiftung
 
-(1) ¹Die Arbeitsverhältnisse der Arbeitnehmer der KZ-Gedenkstätten Dachau und Flossenbürg gehen im Rahmen der Gesamtrechtsnachfolge mit dem In-Kraft-Treten dieses Gesetzes mit allen Rechten und Pflichten auf die Stiftung über. ²Betriebsbedingte Kündigungen aus Anlass der Stiftungserrichtung sind ausgeschlossen.
+(1) ¹Die Arbeitsverhältnisse der Arbeitnehmer der KZ-Gedenkstätten Dachau und Flossenbürg gehen im Rahmen der Gesamtrechtsnachfolge mit dem Inkrafttreten dieses Gesetzes mit allen Rechten und Pflichten auf die Stiftung über. ²Betriebsbedingte Kündigungen aus Anlass der Stiftungserrichtung sind ausgeschlossen.
 
 (2) ¹Für die Angestellten, Arbeiter und Auszubildenden der Stiftung gelten die jeweiligen Bestimmungen für Arbeitnehmer und Auszubildende des Freistaates Bayern. ²Allgemeine über- und außertarifliche Regelungen des Freistaates Bayern finden Anwendung, solange und soweit sie beim Freistaat Bayern gelten.
 
@@ -208,7 +210,7 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 <!-- norm id="art16" -->
 ## Art. 16 Bauangelegenheiten
 
-¹Alle Aufgaben der Bauverwaltung, insbesondere Planung und Durchführung von Baumaßnahmen sowie die Unterhaltung der baulichen Anlagen, werden für die Stiftung weiterhin von den Staatsbaubehörden wahrgenommen. ²Eine Vergütung ist dafür nicht zu entrichten. ³Dies gilt nicht für große Baumaßnahmen, soweit die staatliche Bauverwaltung dabei Leistungen der Planung und Bauüberwachung selbst erbringt; in diesem Fall gelten die für staatliche Baumaßnahmen geltenden Bestimmungen entsprechen.
+¹Alle Aufgaben der Bauverwaltung, insbesondere Planung und Durchführung von Baumaßnahmen sowie die Unterhaltung der baulichen Anlagen, werden für die Stiftung weiterhin von den Staatsbaubehörden wahrgenommen. ²Eine Vergütung ist dafür nicht zu entrichten. ³Dies gilt nicht für große Baumaßnahmen, soweit die staatliche Bauverwaltung dabei Leistungen der Planung und Bauüberwachung selbst erbringt; in diesem Fall gelten die für staatliche Baumaßnahmen geltenden Bestimmungen entsprechend.
 
 <!-- norm id="art17" -->
 ## Art. 17 Stiftungsaufsicht
@@ -218,10 +220,10 @@ Die Stiftung unterliegt der Rechtsaufsicht des Staatsministeriums (Stiftungsaufs
 <!-- norm id="art18" -->
 ## Art. 18 Bayerisches Stiftungsgesetz
 
-Im Übrigen gelten die Bestimmungen des Bayerischen Stiftungsgesetzes vom 19. Dezember 2001 (GVBl 2002 S. 10, BayRS 282–1–1–UK/WFK) in seiner jeweils geltenden Fassung.
+Im Übrigen gelten die Bestimmungen des Bayerischen Stiftungsgesetzes (BayStG).
 
 <!-- norm id="art19" -->
-## Art. 19 In-Kraft-Treten, Übergangsbestimmungen
+## Art. 19 Inkrafttreten
 
 Dieses Gesetz tritt am 1. Januar 2003 in Kraft.
 

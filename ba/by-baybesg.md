@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayBesG
 titel: Bayerisches Besoldungsgesetz
-stand: Fassung gültig ab 01.12.2026
-gilt_ab: '2026-12-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBesG
 ---
 
 # Bayerisches Besoldungsgesetz (BayBesG)
 
-Stand: Fassung gültig ab 01.12.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBesG>
 
@@ -51,9 +51,9 @@ Nichtamtliche Fassung des Landesportals.
 (3) Zu den Nebenbezügen gehören:
 
 - 1\. Zulagen (Art. 51 bis 57, 108 Abs. 2 und 13),
-- 2\. Zuschläge (Art. 58 bis 60b),
+- 2\. Zuschläge (Art. 58 bis 60a, 108 Abs. 12),
 - 3\. Vergütungen (Art. 61 bis 65),
-- 4\. Leistungsbezüge (Art. 66 bis 74),
+- 4\. Leistungsbezüge (Art. 67 bis 74, 108 Abs. 15),
 - 5\. Bezüge für Anwärter und Anwärterinnen (Art. 75 bis 81),
 - 6\. jährliche Sonderzahlung (Art. 82 bis 87),
 - 7\. vermögenswirksame Leistungen (Art. 88 bis 90).
@@ -335,7 +335,7 @@ eingestuft werden; die Einschränkung nach Nr. 2 Buchst. a gilt nicht, soweit au
 <!-- norm id="art29" -->
 #### Art. 29 Ämter für Beamte und Beamtinnen bei den Regionalträgern der Deutschen Rentenversicherung
 
-¹Die in diesem Gesetz ausgebrachten Ämter der Ersten Direktoren und Ersten Direktorinnen eines Regionalträgers der Deutschen Rentenversicherung sind nach Maßgabe sachgerechter Bewertung auf der Grundlage der in Anlage I Bundesbesoldungsordnung B des Bundesbesoldungsgesetzes in der am 31. August 2006 geltenden Fassung festgelegten Zahl der Versicherten und laufenden Rentenfällen zu verleihen. ²Das Staatsministerium für Familie, Arbeit und Soziales kann im Einvernehmen mit dem Staatsministerium der Finanzen und für und Heimat die in Satz 1 genannten Bewertungskriterien bei Bedarf durch Rechtsverordnung fortentwickeln. ³Der stellvertretende Geschäftsführer oder die stellvertretende Geschäftsführerin oder das Mitglied der Geschäftsführung (Direktor oder Direktorin) werden jeweils eine Besoldungsgruppe niedriger eingestuft als der Erste Direktor oder die Erste Direktorin. ⁴Das Amt eines Abteilungsdirektors oder einer Abteilungsdirektorin in Besoldungsgruppe B 2 darf nur verliehen werden, wenn es sich dabei um den Leiter oder die Leiterin einer großen und bedeutenden Abteilung handelt und der Erste Direktor oder die Erste Direktorin mindestens in Besoldungsgruppe B 5 eingestuft ist.
+¹Die in diesem Gesetz ausgebrachten Ämter der Ersten Direktoren und Ersten Direktorinnen eines Regionalträgers der Deutschen Rentenversicherung sind nach Maßgabe sachgerechter Bewertung auf der Grundlage der in Anlage I Bundesbesoldungsordnung B des Bundesbesoldungsgesetzes in der am 31. August 2006 geltenden Fassung festgelegten Zahl der Versicherten und laufenden Rentenfällen zu verleihen. ²Das Staatsministerium für Familie, Arbeit und Soziales kann im Einvernehmen mit dem Staatsministerium der Finanzen und für Heimat die in Satz 1 genannten Bewertungskriterien bei Bedarf durch Rechtsverordnung fortentwickeln. ³Der stellvertretende Geschäftsführer oder die stellvertretende Geschäftsführerin oder das Mitglied der Geschäftsführung (Direktor oder Direktorin) werden jeweils eine Besoldungsgruppe niedriger eingestuft als der Erste Direktor oder die Erste Direktorin. ⁴Das Amt eines Abteilungsdirektors oder einer Abteilungsdirektorin in Besoldungsgruppe B 2 darf nur verliehen werden, wenn es sich dabei um den Leiter oder die Leiterin einer großen und bedeutenden Abteilung handelt und der Erste Direktor oder die Erste Direktorin mindestens in Besoldungsgruppe B 5 eingestuft ist.
 
 <!-- norm id="art30" -->
 #### Art. 30 Bemessung des Grundgehalts
@@ -642,7 +642,7 @@ Die Ämter der Prüfungsgebietsleiter und Prüfungsgebietsleiterinnen beim Bayer
 
 (1) ¹Bei Altersteilzeit gemäß Art. 91 Abs. 1 Satz 1 BayBG oder Art. 10 Abs. 1 Satz 1 des Bayerischen Richter- und Staatsanwaltsgesetzes wird zur Nettobesoldung nach Art. 6 ein Zuschlag gewährt. ²Der Zuschlag wird in Höhe des Unterschiedsbetrags zwischen der Nettobesoldung nach Art. 6 und 80 v.H. der Nettobesoldung, die sich aus der in den letzten fünf Jahren vor Beginn der Altersteilzeit durchschnittlich geleisteten Arbeitszeit ergibt, gewährt; Art. 7 Satz 2 ist zu berücksichtigen. ³Zur Ermittlung der letztgenannten Nettobesoldung ist die Bruttobesoldung um die Lohnsteuer entsprechend der individuellen Steuerklasse (§§ 38a, 38b EStG), den Solidaritätszuschlag und um einen Abzug in Höhe von 8 v.H. der Lohnsteuer zu vermindern; Freibeträge (§ 39a EStG) oder sonstige individuelle Merkmale bleiben unberücksichtigt.
 
-(2) Zur Nettobesoldung im Sinn des Abs. 1 Satz 2 gehören die in Art. 2 Abs. 2 Nr. 1 bis 4 und Abs. 3 Nr. 1 (mit Ausnahme des Art. 55), Nr. 2 (mit Ausnahme des Art. 58), Nr. 4 (mit Ausnahme der Art. 66 und 67) und Nr. 6 und 7 bezeichneten Besoldungsbestandteile.
+(2) Zur Nettobesoldung im Sinn des Abs. 1 Satz 2 gehören die in Art. 2 Abs. 2 Nr. 1 bis 4 und Abs. 3 Nr. 1 (mit Ausnahme des Art. 55), Nr. 2 (mit Ausnahme des Art. 58), Nr. 4 (mit Ausnahme des Art. 67) und Nr. 6 und 7 bezeichneten Besoldungsbestandteile.
 
 <!-- norm id="art59" -->
 #### Art. 59 Zuschlag bei begrenzter Dienstfähigkeit
@@ -669,22 +669,11 @@ Die Ämter der Prüfungsgebietsleiter und Prüfungsgebietsleiterinnen beim Bayer
 
 (2) ¹Der Zuschlag beträgt monatlich bis zu 400 €. ²Bei der Gewährung kann festgelegt werden, dass er im Fall einer Beförderung verringert wird oder vorzeitig entfällt. ³Der Zuschlag kann für einen Zeitraum von insgesamt zehn Jahren gewährt werden. ⁴Wird der Zuschlag für einen kürzeren Zeitraum gewährt, kann er nach Wegfall in unmittelbarem Anschluss erneut gewährt werden, sofern dies im konkreten Fall im Hinblick auf die anforderungsgerechte Dienstpostenbesetzung weiterhin erforderlich ist. ⁵Der Zuschlag vermindert sich spätestens nach fünf Jahren der tatsächlichen Zahlung um 40 v. H., nach spätestens weiteren drei Jahren um 30 v. H. des dann jeweils gewährten Zuschlagsbetrags. ⁶Art. 6 gilt entsprechend. ⁷Der Zuschlag entfällt bei einem Wechsel des Dienstpostens, wenn für den neuen Dienstposten die Voraussetzungen nach Abs. 1 nicht vorliegen. ⁸Ausnahmen hiervon bedürfen der Zustimmung des Staatsministeriums der Finanzen und für Heimat.
 
-(3) ¹Der IT-Fachkräftegewinnungszuschlag wird nicht neben einem Zuschlag nach Art. 60 gewährt. ²Der Gesundheitsdienstzuschlag nach Art. 60b geht einem IT-Fachkräftegewinnungszuschlag vor.
+(3) ¹Der IT-Fachkräftegewinnungszuschlag wird nicht neben einem Zuschlag nach Art. 60 gewährt. ²Der nach Art. 108 Abs. 12 weitergewährte Gesundheitsdienstzuschlag geht einem IT-Fachkräftegewinnungszuschlag vor.
 
 (4) Die Ausgaben für die IT-Fachkräftegewinnungszuschläge des Dienstherrn dürfen 1 v. H. der im jeweiligen Haushaltsplan des Dienstherrn veranschlagten jährlichen Besoldungsausgaben nicht überschreiten.
 
 (5) Die Entscheidung über die Gewährung von Zuschlägen trifft die oberste Dienstbehörde oder die von ihr durch Rechtsverordnung bestimmte Stelle.
-
-<!-- norm id="art60b" -->
-#### Art. 60b Zuschlag zur Gewinnung von Personal für den öffentlichen Gesundheitsdienst
-
-(1) Beamten und Beamtinnen des Landesamts für Gesundheit und Lebensmittelsicherheit, die Gesundheitsaufgaben nach Art. 4 Abs. 1 des Gesundheitsdienstgesetzes erfüllen, sowie der Gesundheitsämter und des gerichtsärztlichen Dienstes und Beamten und Beamtinnen der Fachlaufbahnen Gesundheit, fachlicher Schwerpunkt Gesundheitsdienst und Humanmedizin, sowie Verwaltung und Finanzen, fachlicher Schwerpunkt Sozialwissenschaften an den Regierungen kann ein Zuschlag (Gesundheitsdienstzuschlag) gewährt werden, wenn ein bestimmter Dienstposten andernfalls insbesondere im Hinblick auf die fachliche Qualifikation sowie die Bedarfs- und Bewerberlage nicht anforderungsgerecht besetzt werden kann und die Deckung des Personalbedarfs dies im konkreten Fall erfordert.
-
-(2) ¹Der Zuschlag beträgt monatlich bis zu 500 €. ²Art. 60a Abs. 2 Satz 2 bis 8 gilt entsprechend.
-
-(3) ¹Der Gesundheitsdienstzuschlag wird nicht neben einem Zuschlag nach Art. 60 gewährt. ²Art. 60a Abs. 3 Satz 2 gilt entsprechend.
-
-(4) Art. 60a Abs. 5 gilt entsprechend.
 
 <!-- gliederung id="teil3-abschnitt3" ebene="2" -->
 ### Abschnitt 3 Vergütungen
@@ -737,18 +726,14 @@ Die Ämter der Prüfungsgebietsleiter und Prüfungsgebietsleiterinnen beim Bayer
 #### Unterabschnitt 1 Beamte und Beamtinnen der Besoldungsordnungen A und B
 
 <!-- norm id="art66" -->
-##### Art. 66 Leistungsstufe
-
-(1) ¹Für dauerhaft herausragende Leistungen kann Beamten und Beamtinnen der Besoldungsordnung A der Unterschiedsbetrag zur nächsthöheren Stufe des Grundgehalts als Zulage vorweg gezahlt werden (Leistungsstufe). ²Die Leistungsstufe wird bis zum Erreichen der nächsten Regelstufe ab dem Zeitpunkt gezahlt, der in der Vergabeentscheidung bestimmt ist. ³Eine rückwirkende Festsetzung ist möglich. ⁴Beamten und Beamtinnen, die die Endstufe ihrer Besoldungsgruppe erreicht haben, kann die Zulage in Höhe des Unterschiedsbetrags zwischen dem Grundgehalt der Endstufe und der vorhergehenden Stufe für maximal vier Jahre gezahlt werden.
-
-(2) ¹Eine Leistungsstufe nach Abs. 1 Satz 1 und 4 wird auf Grund einer Leistungsfeststellung gewährt. ²Übersteigt die Zahl der Beamten und Beamtinnen mit der maßgeblichen Leistungsfeststellung die Vergabemöglichkeiten, ist aus dem betroffenen Beamtenkreis eine Auswahlentscheidung anhand von Leistungskriterien zu treffen. ³Das Nähere kann die Staatsregierung durch Rechtsverordnung regeln. ⁴Ein Anspruch auf die Gewährung einer Leistungsstufe besteht nicht.
+##### Art. 66 (aufgehoben)
 
 <!-- norm id="art67" -->
 ##### Art. 67 Leistungsprämie
 
 (1) ¹Für eine herausragende besondere Einzelleistung kann Beamten und Beamtinnen der Besoldungsordnungen A und B eine Leistungsprämie gewährt werden. ²Ein Anspruch auf Gewährung einer Leistungsprämie besteht nicht.
 
-(2) ¹Die Leistungsprämie wird maximal in Höhe des Anfangsgrundgehalts einer Besoldungsgruppe der Besoldungsordnung A oder des Grundgehalts einer Besoldungsgruppe der Besoldungsordnung B gewährt, der der Beamte oder die Beamtin im Zeitpunkt der Festsetzung der Leistungsprämie angehört. ²Sie soll in engem zeitlichen Zusammenhang mit der Leistung gewährt werden. ³Sie kann als Einmalbetrag oder in maximal zwölf monatlichen Teilbeträgen ausgezahlt werden. ⁴Eine Kürzung entsprechend der Arbeitszeit gemäß Art. 6 findet nicht statt.
+(2) ¹Die Leistungsprämie wird maximal in Höhe des Anfangsgrundgehalts einer Besoldungsgruppe der Besoldungsordnung A oder des Grundgehalts einer Besoldungsgruppe der Besoldungsordnung B gewährt, der der Beamte oder die Beamtin im Zeitpunkt der Festsetzung der Leistungsprämie angehört. ²Sie soll mindestens 400 € betragen und in engem zeitlichen Zusammenhang mit der Leistung gewährt werden. ³Sie kann als Einmalbetrag oder in maximal zwölf monatlichen Teilbeträgen ausgezahlt werden. ⁴Eine Kürzung entsprechend der Arbeitszeit gemäß Art. 6 findet nicht statt.
 
 (3) ¹Wird eine honorierungsfähige Leistung von mehreren Beamten oder Beamtinnen erbracht, kann jedem Beamten oder jeder Beamtin eine Leistungsprämie gewährt werden, wenn seine oder ihre wesentliche Beteiligung an der Leistung festgestellt wird. ²Leistungsprämien im Sinn des Satzes 1 dürfen zusammen 150 v.H. des in Abs. 2 Satz 1 genannten Betrags nicht übersteigen; maßgeblich ist die höchste Besoldungsgruppe der an der Leistung wesentlich beteiligten Beamten oder Beamtinnen.
 
@@ -757,9 +742,9 @@ Die Ämter der Prüfungsgebietsleiter und Prüfungsgebietsleiterinnen beim Bayer
 <!-- norm id="art68" -->
 ##### Art. 68 Vergabebudget und -verfahren
 
-(1) ¹Das Budget eines Dienstherrn für die Leistungsbezüge nach Art. 66 und 67 beträgt im Rahmen bewilligter Haushaltsmittel pro Kalenderjahr maximal bis zu 1,0 v.H. der Grundgehaltssumme im Sinn des Art. 2 Abs. 2 Nr. 1, die alle unter den Geltungsbereich dieses Gesetzes fallenden Beamten und Beamtinnen des jeweiligen Dienstherrn in den Besoldungsgruppen der Besoldungsordnungen A und B im Vorjahr bezogen haben. ²Abgesehen vom Polizeibereich und Justizvollzugsbereich beträgt das Budget im staatlichen Bereich mindestens 12 200 000 € oder 0,2 v.H. der Grundgehaltssumme nach Satz 1 ohne Berücksichtigung des Polizeibereichs und Justizvollzugsbereichs. ³Im Polizeibereich und Justizvollzugsbereich beschränkt sich die Vergabemöglichkeit auf 10 v.H. des in Satz 2 genannten Budgets; die Beschränkung gilt nicht für den 12 200 000 € übersteigenden Betrag. ⁴Bei Dienstherren mit weniger als sieben Beamten und Beamtinnen gilt Satz 1 nicht, wenn in einem Kalenderjahr nur einem Beamten oder einer Beamtin ein Leistungsbezug gewährt wird.
+(1) ¹Das Budget eines Dienstherrn für die Leistungsprämie nach Art. 67 beträgt im Rahmen bewilligter Haushaltsmittel pro Kalenderjahr maximal bis zu 1,0 v.H. der Grundgehaltssumme im Sinn des Art. 2 Abs. 2 Nr. 1, die alle unter den Geltungsbereich dieses Gesetzes fallenden Beamten und Beamtinnen des jeweiligen Dienstherrn in den Besoldungsgruppen der Besoldungsordnungen A und B im Vorjahr bezogen haben. ²Satz 1 gilt nicht bei Dienstherren mit weniger als sieben Beamten und Beamtinnen, wenn in einem Kalenderjahr nur einem Beamten oder einer Beamtin eine Leistungsprämie gewährt wird.
 
-(2) ¹Die Entscheidung über die Vergabe von Leistungsbezügen trifft die zuständige oberste Dienstbehörde oder die von ihr durch Rechtsverordnung bestimmte Stelle. ²Für die Beamten und Beamtinnen der Gemeinden, Gemeindeverbände und sonstigen unter der Aufsicht des Staates stehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts ist der Dienstvorgesetzte oder die Dienstvorgesetzte oder die von ihm oder ihr bestimmte Stelle zuständig. ³Bei abgeordneten Beamten und Beamtinnen entscheidet über die Vergabe einer Leistungsprämie der oder die für die Beamten und Beamtinnen der Beschäftigungsdienststelle zuständige Entscheidungsberechtigte. ⁴Vor der Gewährung eines Leistungsbezugs sollen die Vorgesetzten des Beamten oder der Beamtin gehört werden. ⁵Die Entscheidung ist dem Beamten oder der Beamtin in Textform mitzuteilen; dabei ist die Leistung im Einzelnen darzustellen.
+(2) ¹Die Entscheidung über die Vergabe von Leistungsprämien trifft die zuständige oberste Dienstbehörde oder die von ihr durch Rechtsverordnung bestimmte Stelle. ²Für die Beamten und Beamtinnen der Gemeinden, Gemeindeverbände und sonstigen unter der Aufsicht des Staates stehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts ist der Dienstvorgesetzte oder die Dienstvorgesetzte oder die von ihm oder ihr bestimmte Stelle zuständig. ³Bei abgeordneten Beamten und Beamtinnen entscheidet über die Vergabe einer Leistungsprämie der oder die für die Beamten und Beamtinnen der Beschäftigungsdienststelle zuständige Entscheidungsberechtigte. ⁴Vor der Gewährung einer Leistungsprämie sollen die Vorgesetzten des Beamten oder der Beamtin gehört werden. ⁵Die Entscheidung ist dem Beamten oder der Beamtin in Textform mitzuteilen; dabei ist die Leistung im Einzelnen darzustellen.
 
 <!-- gliederung id="teil3-abschnitt4-unterabschnitt2" ebene="3" -->
 #### Unterabschnitt 2 Professoren und Professorinnen, Juniorprofessoren und Juniorprofessorinnen, Nachwuchsprofessoren und Nachwuchsprofessorinnen sowie hauptberufliche Mitglieder von Hochschulleitungen
@@ -769,7 +754,7 @@ Die Ämter der Prüfungsgebietsleiter und Prüfungsgebietsleiterinnen beim Bayer
 
 (1) Beamte und Beamtinnen der Besoldungsordnung W können neben dem Grundgehalt nach Maßgabe der nachfolgenden Vorschriften besondere Leistungsbezüge (Art. 71) sowie Funktions-Leistungsbezüge (Art. 72) als Hochschulleistungsbezüge erhalten; Beamte und Beamtinnen der Besoldungsgruppen W 2 und W 3 können darüber hinaus auch Berufungs- und Bleibe-Leistungsbezüge (Art. 70) als Hochschulleistungsbezüge erhalten.
 
-(2) ¹Hochschulleistungsbezüge können jährlich insgesamt bis zur Höhe des Unterschiedsbetrags zwischen den Grundgehältern der Besoldungsgruppe W 3 und der Besoldungsgruppe B 10 (individuelle Obergrenze) gewährt werden. ²Die individuelle Obergrenze darf überschritten werden, wenn dies erforderlich ist, um
+(2) ¹Hochschulleistungsbezüge können monatlich insgesamt bis zur Höhe des Unterschiedsbetrags zwischen den Grundgehältern der Besoldungsgruppe W 3 und der Besoldungsgruppe B 10 (individuelle Obergrenze) gewährt werden. ²Die individuelle Obergrenze darf überschritten werden, wenn dies erforderlich ist, um
 
 - 1\. einen Professor oder eine Professorin aus dem Bereich außerhalb der deutschen Hochschulen zu gewinnen oder um die Abwanderung in den Bereich außerhalb der deutschen Hochschulen abzuwenden oder
 - 2\. einen Professor oder eine Professorin, der oder die bereits Hochschulleistungsbezüge erhält, welche die individuelle Obergrenze erreichen oder übersteigen, für eine bayerische Hochschule zu gewinnen oder seine oder ihre Abwanderung an eine andere deutsche Hochschule zu verhindern.
@@ -806,7 +791,7 @@ Die Ämter der Prüfungsgebietsleiter und Prüfungsgebietsleiterinnen beim Bayer
 <!-- norm id="art73" -->
 ##### Art. 73 Vergaberahmen
 
-(1) ¹Der Gesamtbetrag der Hochschulleistungsbezüge (Vergaberahmen) ist nach Maßgabe der nachfolgenden Regelungen so zu bemessen, dass die durchschnittlichen jährlichen Besoldungsausgaben je besetzter Stelle den Betrag von 105 326,90 € für Fachhochschulen und 124 844,21 € für Universitäten und Kunsthochschulen (Besoldungsdurchschnitt) nicht überschreiten. ²In diesem Rahmen kann das Staatsministerium für Wissenschaft und Kunst für die einzelnen Hochschulen individuelle Besoldungsdurchschnitte vorgeben und in einem zentralen Ansatz eine Reserve für hochschulübergreifende Verlagerungen vorhalten. ³Aus dem Vergaberahmen sind auch die Leistungsbezüge für Juniorprofessoren und Juniorprofessorinnen sowie für Nachwuchsprofessoren und Nachwuchsprofessorinnen (besondere sowie Funktions-Leistungsbezüge) zu bestreiten.
+(1) ¹Der Gesamtbetrag der Hochschulleistungsbezüge (Vergaberahmen) ist nach Maßgabe der nachfolgenden Regelungen so zu bemessen, dass die durchschnittlichen jährlichen Besoldungsausgaben je besetzter Stelle den Betrag von 108 255,90 € für Fachhochschulen und 128 315,95 € für Universitäten und Kunsthochschulen (Besoldungsdurchschnitt) nicht überschreiten. ²In diesem Rahmen kann das Staatsministerium für Wissenschaft und Kunst für die einzelnen Hochschulen individuelle Besoldungsdurchschnitte vorgeben und in einem zentralen Ansatz eine Reserve für hochschulübergreifende Verlagerungen vorhalten. ³Aus dem Vergaberahmen sind auch die Leistungsbezüge für Juniorprofessoren und Juniorprofessorinnen sowie für Nachwuchsprofessoren und Nachwuchsprofessorinnen (besondere sowie Funktions-Leistungsbezüge) zu bestreiten.
 
 (2) ¹Besoldungsausgaben im Sinn des Abs. 1 sind Ausgaben für die Besoldung von Professoren und Professorinnen nach Art. 2 Abs. 2 Nr. 1 und Abs. 3 Nr. 1 bis 4 und 6 mit Ausnahme der Zulage nach Art. 57 Abs. 1. ²Einzubeziehen sind die Ausgaben für Professoren und Professorinnen sowie hauptberufliche Mitglieder von Hochschulleitungen, die in einem privatrechtlichen Dienstverhältnis stehen und auf Planstellen für Beamte und Beamtinnen der Besoldungsgruppen W 2 und W 3 geführt werden, in Höhe der Bruttovergütungen.
 
@@ -895,7 +880,7 @@ Das Staatsministerium für Wissenschaft und Kunst wird ermächtigt, durch Rechts
   - a) Nr. 1 gewährten Zulagen gemäß Art. 51, 52, 56, 57 Abs. 2, Art. 108 Abs. 2 und 13,
   - b) Nr. 2 gewährten Zuschläge gemäß Art. 59,
   - c) Nr. 3 gewährte Vergütung gemäß Art. 63 in Höhe des gemäß Art. 12 Abs. 2 BayBeamtVG als ruhegehaltfähig bestimmten Teils,
-  - d) Nr. 4 gewährten Leistungsbezüge gemäß Art. 66 und Hochschulleistungsbezüge nach Art. 69, soweit diese nicht als Einmalzahlungen gewährt werden,
+  - d) Nr. 4 gewährten Leistungsbezüge gemäß Art. 108 Abs. 15 und Hochschulleistungsbezüge nach Art. 69, soweit diese nicht als Einmalzahlungen gewährt werden,
 - 3\. der Anwärtergrundbetrag, der Anwärtersonderzuschlag; im Fall der Kürzung des Anwärtergrundbetrags nach Art. 81 ist der herabgesetzte Anwärtergrundbetrag maßgeblich,
 - 4\. die Unterhaltsbeihilfe (Art. 97),
 - 5\. der Orts- und Familienzuschlag.
@@ -1170,18 +1155,18 @@ erhöht. ³Die Neufestsetzung der Besoldung erfolgt von Amts wegen.
 
 ³Die Zulage entfällt mit der Übertragung eines Amtes der Besoldungsgruppe A 13. ⁴Grundgehalt und Zulage dürfen zusammen mit Amtszulagen zu der Besoldungsgruppe A 12 das Grundgehalt der Besoldungsgruppe A 13 nicht übersteigen.
 
-(14) ¹Berechtigte in Teilzeit im Sinn des Art. 36 Abs. 5 Satz 4, deren Arbeitszeit zusammen nicht mindestens die regelmäßige Arbeitszeit bei Vollbeschäftigung erreicht, erhalten für den Zeitraum vom 1. Januar 2024 bis 31. Dezember 2025 den Orts- und Familienzuschlag dieses Gesetzes in der am 1. Januar 2026 geltenden Fassung, sofern sie ihren Anspruch innerhalb des genannten Zeitraums geltend gemacht haben, ohne dass über ihren Anspruch schon abschließend entschieden worden ist. ²Eine Nachzahlung nach Satz 1 erfolgt frühestens mit Wirkung vom 1. Januar des Haushaltsjahres, in dem ein Antrag gestellt oder Widerspruch eingelegt wurde.
+(14) *(außer Kraft)*
+
+(15) Beamte und Beamtinnen, die für Dezember 2026 eine Leistungsstufe erhalten haben, wird die Stufe unter den Maßgaben des Art. 66 in der am 31. Dezember 2026 geltenden Fassung weitergewährt.
 
 <!-- norm id="art109" -->
 ### Art. 109 Übergangsvorschriften zu orts- und familienbezogenen Besoldungsbestandteilen
 
-(1) ¹Berechtigte erhalten für den Zeitraum vom 1. Januar 2020 bis 31. März 2023 einen orts- und familienbezogenen Besoldungsbestandteil in Höhe des Betrags, um den der Orts- und Familienzuschlag bei Anwendung der Art. 35 bis 37 in der am 1. April 2023 geltenden Fassung auf diesen Zeitraum den aufgrund der Art. 35 bis 37 in der jeweils geltenden Fassung tatsächlich gewährten Familienzuschlag übersteigt. ²Für die Jahre 2020 bis 2022 ist bei der Berechnung des Orts- und Familienzuschlags nach den Art. 35 bis 37 in der am 1. April 2023 geltenden Fassung anstelle der Anlage 5 auf die Anlage 11 abzustellen. ³Art. 36 Abs. 6 ist bei der Berechnung des Orts- und Familienzuschlags nach den Art. 35 bis 37 in der am 1. April 2023 geltenden Fassung nicht anzuwenden. ⁴Eine im Zeitraum des Satzes 1 gewährte Ballungsraumzulage nach Art. 94 in der jeweils geltenden Fassung ist auf die nach den Sätzen 1 und 2 zu gewährenden Beträge anzurechnen.
+(1) *(außer Kraft)*
 
-(2) ¹Ein Anspruch nach Abs. 1 besteht für Berechtigte, die nicht ein Fehlen der Amtsangemessenheit der Alimentation durch Widerspruch oder Klage geltend gemacht haben oder über deren Widerspruch oder Klage bereits abschließend entschieden worden ist, nur für die Jahre, in denen der Dienstherr allgemein auf das Erfordernis einer Geltendmachung im jeweiligen Haushaltsjahr verzichtet hat. ²Im Falle eines Dienstherrenwechsels bestehen gesonderte Ansprüche nach Abs. 1 gegen die jeweiligen Dienstherren für die Zeiten, in denen dort ein entsprechendes Dienstverhältnis begründet war, wenn die jeweiligen Voraussetzungen nach Satz 1 und Abs. 1 vorliegen.
+(2) *(außer Kraft)*
 
 (3) ¹Berechtigten, die am 31. März 2023 Anspruch auf Gewährung eines Familienzuschlags nach den Art. 35 bis 37 oder einer Ballungsraumzulage nach Art. 94 oder auf beide Leistungen haben, werden diese Leistungen weiter gewährt, solange die jeweiligen Voraussetzungen in der am 31. März 2023 geltenden Fassung vorliegen und solange und soweit die betragsmäßige Summe der Leistungen den nach den Art. 35 bis 37 in der jeweils geltenden Fassung zu gewährenden Orts- und Familienzuschlag übersteigt. ²Im Fall einer Beurlaubung ohne Anspruch auf Bezüge sind die Leistungen im Sinn des Satzes 1 maßgeblich, die bei einer Beendigung der Beurlaubung am 31. März 2023 maßgebend wären.
-
-(4) ¹Berechtigten, die, ohne dass darüber bereits abschließend entschieden worden ist, ein Fehlen der Amtsangemessenheit der Alimentation für ein drittes oder weiteres Kind durch Widerspruch oder Klage geltend gemacht haben, wird für bezugsberechtigte Zeiträume bis einschließlich 31. Dezember 2019 ein erhöhter Familienzuschlag nach Maßgabe der folgenden Sätze gewährt. ²Eine Nachzahlung erfolgt frühestens mit Wirkung ab dem 1. Januar des Haushaltsjahres, in welchem Widerspruch eingelegt oder Klage erhoben wurde. ³Ein Anspruch besteht nur, soweit im entsprechenden Zeitraum für das jeweilige Kind ein Anspruch auf Familienzuschlag der Stufe 4 oder höher in der jeweils geltenden Fassung bestand. ⁴Die zu gewährenden Erhöhungsbeträge betragen monatlich 313,97 € je drittem oder weiterem Kind. ⁵Teil 3 Abschnitt 6 findet keine Anwendung.
 
 <!-- norm id="art110" -->
 ### Art. 110 (aufgehoben)
@@ -3156,97 +3141,4 @@ Gültig ab 1. Oktober 2026
 | **A 13 + Zulage gemäß Art. 33 Satz 1** | 1 830,08 |
 
 <!-- norm id="anlage11" -->
-### Anlage 11
-
-**Kalenderjahr 2020 Orts- und Familienzuschlag**
-
-(Monatsbeträge in Euro)
-
-| **Ortsklasse** | **Stufe L** | **Stufe V** | **Stufe 1** | **Stufe 2** | **zzgl. für das 3. Kind** | **zzgl. je weiterem Kind** |
-|---|---|---|---|---|---|---|
-| **I** |  | 20,00 | 266,28 | 389,02 | 380,38 | 455,38 |
-| **II** |  |  |  |  |  |  |
-| **III** | 394,67 | 391,79 | 491,79 |  |  |  |
-| **IV** | 271,88 | 400,32 | 403,55 | 528,55 |  |  |
-| **V** | 32,67 | 277,48 | 405,97 | 415,65 | 565,65 |  |
-| **VI** | 65,34 | 283,08 | 467,98 | 428,12 | 603,12 |  |
-| **VII** | 130,67 | 130,67 | 288,67 | 539,46 | 440,96 | 640,96 |
-
-**Erhöhungsbeträge für die Besoldungsgruppen A 3 bis A 10**
-
-Der Orts- und Familienzuschlag ab der Stufe 1 erhöht sich für jedes zu berücksichtigende Kind wie folgt:
-
-| **Ortsklasse** | **Besoldungsgruppe** |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-| **A 3** | **A 4** | **A 5** | **A 6** | **A 7** | **A 8** | **A 9** | **A 10** |  |
-| **I** | 29,68 | 22,50 | 21,61 | 19,82 | 16,99 | 15,08 | 11,48 | 5,44 |
-| **II** | 29,97 | 25,28 | 24,27 | 22,26 | 19,08 | 16,94 | 12,89 | 6,11 |
-| **III** | 30,25 | 28,08 | 26,97 | 24,73 | 21,20 | 18,82 | 14,32 | 6,78 |
-| **IV** | 33,61 | 31,20 | 29,96 | 27,48 | 23,56 | 20,91 | 15,91 | 7,53 |
-| **V** | 36,93 | 34,28 | 32,92 | 30,19 | 25,88 | 22,97 | 17,48 | 8,27 |
-| **VI** | 40,14 | 37,26 | 35,78 | 32,82 | 28,13 | 24,97 | 19,00 | 8,99 |
-| **VII** | 44,10 | 40,95 | 39,32 | 36,06 | 30,91 | 27,43 | 20,88 | 9,87 |
-
-Soweit dadurch im Einzelfall die Besoldung hinter derjenigen aus einer niedrigeren Besoldungsgruppe zurückbleibt, wird der Unterschiedsbetrag zusätzlich gewährt.
-
-**Kalenderjahr 2021 Orts- und Familienzuschlag**
-
-(Monatsbeträge in Euro)
-
-| **Ortsklasse** | **Stufe L** | **Stufe V** | **Stufe 1** | **Stufe 2** | **zzgl. für das 3. Kind** | **zzgl. je weiterem Kind** |
-|---|---|---|---|---|---|---|
-| **I** |  | 20,28 | 270,02 | 394,48 | 385,71 | 461,76 |
-| **II** |  |  |  |  |  |  |
-| **III** | 410,20 | 397,28 | 498,68 |  |  |  |
-| **IV** | 281,55 | 425,92 | 409,20 | 535,95 |  |  |
-| **V** | 33,13 | 293,08 | 441,62 | 421,48 | 573,58 |  |
-| **VI** | 66,25 | 304,61 | 503,32 | 434,12 | 611,57 |  |
-| **VII** | 132,50 | 132,50 | 316,13 | 574,32 | 447,14 | 649,94 |
-
-**Erhöhungsbeträge für die Besoldungsgruppen A 3 bis A 10**
-
-Der Orts- und Familienzuschlag ab der Stufe 1 erhöht sich für jedes zu berücksichtigende Kind wie folgt:
-
-| **Ortsklasse** | **Besoldungsgruppe** |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-| **A 3** | **A 4** | **A 5** | **A 6** | **A 7** | **A 8** | **A 9** | **A 10** |  |
-| **I** | 30,10 | 24,18 | 23,27 | 21,45 | 18,59 | 16,65 | 13,00 | 6,88 |
-| **II** | 31,23 | 27,16 | 26,14 | 24,10 | 20,88 | 18,71 | 14,61 | 7,72 |
-| **III** | 32,36 | 30,18 | 29,04 | 26,78 | 23,20 | 20,78 | 16,23 | 8,58 |
-| **IV** | 35,96 | 33,53 | 32,26 | 29,75 | 25,78 | 23,09 | 18,03 | 9,53 |
-| **V** | 39,51 | 36,84 | 35,45 | 32,69 | 28,32 | 25,37 | 19,81 | 10,47 |
-| **VI** | 42,95 | 40,04 | 38,53 | 35,53 | 30,78 | 27,57 | 21,53 | 11,37 |
-| **VII** | 47,19 | 44,00 | 42,34 | 39,04 | 33,82 | 30,30 | 23,65 | 12,49 |
-
-Soweit dadurch im Einzelfall die Besoldung hinter derjenigen aus einer niedrigeren Besoldungsgruppe zurückbleibt, wird der Unterschiedsbetrag zusätzlich gewährt.
-
-**Kalenderjahr 2022 Orts- und Familienzuschlag**
-
-(Monatsbeträge in Euro)
-
-| **Ortsklasse** | **Stufe L** | **Stufe V** | **Stufe 1** | **Stufe 2** | **zzgl. für das 3. Kind** | **zzgl. je weiterem Kind** |
-|---|---|---|---|---|---|---|
-| **I** |  | 20,28 | 270,02 | 394,48 | 385,71 | 461,76 |
-| **II** |  |  |  |  |  |  |
-| **III** | 422,63 | 397,28 | 498,68 |  |  |  |
-| **IV** | 290,10 | 450,78 | 409,20 | 535,95 |  |  |
-| **V** | 33,13 | 310,18 | 478,92 | 421,48 | 573,58 |  |
-| **VI** | 66,25 | 330,26 | 542,20 | 434,12 | 611,57 |  |
-| **VII** | 132,50 | 132,50 | 350,33 | 615,68 | 447,14 | 649,94 |
-
-**Erhöhungsbeträge für die Besoldungsgruppen A 3 bis A 10**
-
-Der Orts- und Familienzuschlag ab der Stufe 1 erhöht sich für jedes zu berücksichtigende Kind wie folgt:
-
-| **Ortsklasse** | **Besoldungsgruppe** |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-| **A 3** | **A 4** | **A 5** | **A 6** | **A 7** | **A 8** | **A 9** | **A 10** |  |
-| **I** | 30,10 | 24,36 | 23,44 | 21,63 | 18,77 | 16,83 | 13,18 | 7,05 |
-| **II** | 31,35 | 27,36 | 26,34 | 24,30 | 21,09 | 18,91 | 14,81 | 7,92 |
-| **III** | 32,59 | 30,40 | 29,26 | 27,00 | 23,43 | 21,01 | 16,45 | 8,80 |
-| **IV** | 36,21 | 33,78 | 32,51 | 30,00 | 26,03 | 23,34 | 18,28 | 9,78 |
-| **V** | 39,79 | 37,12 | 35,73 | 32,97 | 28,60 | 25,65 | 20,08 | 10,74 |
-| **VI** | 43,25 | 40,34 | 38,83 | 35,83 | 31,08 | 27,87 | 21,83 | 11,67 |
-| **VII** | 47,52 | 44,33 | 42,67 | 39,37 | 34,15 | 30,63 | 23,98 | 12,82 |
-
-Soweit dadurch im Einzelfall die Besoldung hinter derjenigen aus einer niedrigeren Besoldungsgruppe zurückbleibt, wird der Unterschiedsbetrag zusätzlich gewährt.
+### Anlage 11 (außer Kraft)

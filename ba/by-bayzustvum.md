@@ -3,14 +3,14 @@ land: BY
 abkuerzung: ZustV-UM
 titel: Verordnung zur Übertragung dienstrechtlicher Zuständigkeiten im Geschäftsbereich des Bayerischen Staatsministeriums für Umwelt und Verbraucherschutz
 kurztitel: StMUV-Zuständigkeitsverordnung
-stand: Fassung gültig ab 01.06.2022
-gilt_ab: '2022-06-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayZustVUM
 ---
 
 # Verordnung zur Übertragung dienstrechtlicher Zuständigkeiten im Geschäftsbereich des Bayerischen Staatsministeriums für Umwelt und Verbraucherschutz (ZustV-UM)
 
-Stand: Fassung gültig ab 01.06.2022
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayZustVUM>
 
@@ -135,9 +135,9 @@ Die Befugnis zur Anweisung des dienstlichen Wohnsitzes nach Art. 17 Abs. 2 des B
 Die Befugnis zur Entscheidung über die Anerkennung sonstiger für die Beamtentätigkeit förderlicher hauptberuflicher Beschäftigungszeiten nach Art. 31 Abs. 2 BayBesG wird den in § 1 Satz 1 genannten Behörden für die Beamten und Beamtinnen ihres Dienstbereichs übertragen.
 
 <!-- norm id="par10" -->
-### § 10 Leistungsbezüge
+### § 10 Leistungsprämien
 
-Die Befugnis zur Entscheidung über die Vergabe von Leistungsbezügen nach Art. 68 Abs. 2 Satz 1 BayBesG wird den unmittelbaren Dienstvorgesetzten für die ihnen unterstellten Beamten und Beamtinnen einschließlich der Leiter und Leiterinnen unmittelbar nachgeordneter Behörden übertragen.
+Die Befugnis zur Entscheidung über die Vergabe von Leistungsprämien nach Art. 68 Abs. 2 Satz 1 BayBesG wird den unmittelbaren Dienstvorgesetzten für die ihnen unterstellten Beamten und Beamtinnen einschließlich der Leiter und Leiterinnen unmittelbar nachgeordneter Behörden übertragen.
 
 <!-- norm id="par11" -->
 ### § 11 Anwärterbezüge

@@ -3,14 +3,14 @@ land: BY
 abkuerzung: FAGDV
 titel: Verordnung zur Durchführung des Gesetzes über den Finanzausgleich zwischen Staat, Gemeinden und Gemeindeverbänden
 kurztitel: Bayerische Durchführungsverordnung Finanzausgleichsgesetz
-stand: Fassung gültig ab 01.01.2026
-gilt_ab: '2026-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayFAGDV02
 ---
 
 # Verordnung zur Durchführung des Gesetzes über den Finanzausgleich zwischen Staat, Gemeinden und Gemeindeverbänden (FAGDV)
 
-Stand: Fassung gültig ab 01.01.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayFAGDV02>
 
@@ -86,7 +86,7 @@ Die Finanzzuweisungen nach Art. 7 Abs. 2 Nr. 2, 3, 4, 5 und Abs. 3 Halbsatz 2 so
 <!-- norm id="par8" -->
 ## § 8 Finanzzuweisungen für die Durchführung des Pflege- und Wohnqualitätsgesetzes
 
-¹Die neu hinzukommenden Einrichtungen und Einrichtungsplätze nach Art. 9 Abs. 2 Satz 3 BayFAG ergeben sich aus der Differenz zwischen dem Bestand an Einrichtungen und Einrichtungsplätzen im Bereich der Betreuung und Versorgung älterer Menschen und der Hilfe für volljährige Menschen mit Behinderung, für die die kreisfreien Gemeinden am 31. Dezember 2001 zuständige Behörden für die Durchführung des Heimgesetzes waren, und den bei Berechnung der jährlichen Pauschalen vorhandenen Einrichtungen und Einrichtungsplätzen im Sinn des Pflege- und Wohnqualitätsgesetzes nach Art. 9 Abs. 2 Satz 3 BayFAG. ²Der Bestand am 31. Dezember 2001 wurde durch Erhebung des Landesamts für Statistik und Datenverarbeitung festgestellt. ³Zur Berechnung der Zuweisungen erhebt das Landesamt für Statistik bei den Fachstellen für Pflege- und Behinderteneinrichtungen, Qualitätsentwicklung und Aufsicht der kreisfreien Gemeinden jährlich den Bestand an Einrichtungen und Einrichtungsplätzen im Sinn des Pflege- und Wohnqualitätsgesetzes nach Art. 9 Abs. 2 Satz 3 BayFAG zum 15. Dezember eines Jahres. ⁴Nachträgliche Berichtigungen werden in dem auf die Berichtigung folgenden Jahr berücksichtigt.
+¹Die neu hinzukommenden Einrichtungen und Einrichtungsplätze nach Art. 9 Abs. 2 Satz 4 BayFAG ergeben sich aus der Differenz zwischen dem Bestand an Einrichtungen und Einrichtungsplätzen im Bereich der Betreuung und Versorgung älterer Menschen und der Hilfe für volljährige Menschen mit Behinderung, für die die kreisfreien Gemeinden am 31. Dezember 2001 zuständige Behörden für die Durchführung des Heimgesetzes waren, und den bei Berechnung der jährlichen Pauschalen vorhandenen Einrichtungen und Einrichtungsplätzen im Sinn des Pflege- und Wohnqualitätsgesetzes nach Art. 9 Abs. 2 Satz 4 BayFAG. ²Der Bestand am 31. Dezember 2001 wurde durch Erhebung des Landesamts für Statistik und Datenverarbeitung festgestellt. ³Zur Berechnung der Zuweisungen erhebt das Landesamt für Statistik bei den Fachstellen für Pflege- und Behinderteneinrichtungen, Qualitätsentwicklung und Aufsicht der kreisfreien Gemeinden jährlich den Bestand an Einrichtungen und Einrichtungsplätzen im Sinn des Pflege- und Wohnqualitätsgesetzes nach Art. 9 Abs. 2 Satz 4 BayFAG zum 15. Dezember eines Jahres. ⁴Nachträgliche Berichtigungen werden in dem auf die Berichtigung folgenden Jahr berücksichtigt.
 
 <!-- norm id="par9" -->
 ## § 9 Finanzzuweisungen für die Wahrnehmung der Aufgaben der Veterinärämter und der Lebensmittelüberwachung

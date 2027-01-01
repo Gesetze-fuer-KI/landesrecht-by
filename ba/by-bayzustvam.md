@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: ZustV-AM
 titel: Verordnung über beamten-, richter-, disziplinar-, besoldungs- und reisekostenrechtliche Zuständigkeiten und die Einstufung von Dienstposten im Geschäftsbereich des Bayerischen Staatsministeriums für Familie, Arbeit und Soziales
-stand: Fassung gültig ab 01.07.2024
-gilt_ab: '2024-07-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayZustVAM
 ---
 
 # Verordnung über beamten-, richter-, disziplinar-, besoldungs- und reisekostenrechtliche Zuständigkeiten und die Einstufung von Dienstposten im Geschäftsbereich des Bayerischen Staatsministeriums für Familie, Arbeit und Soziales (ZustV-AM)
 
-Stand: Fassung gültig ab 01.07.2024
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayZustVAM>
 
@@ -85,7 +85,7 @@ Den in § 1 Abs. 1 genannten Gerichten und Behörden werden im Rahmen ihrer Erne
 
 (1) Die Befugnis nach Art. 31 Abs. 2 Satz 2 des Bayerischen Besoldungsgesetzes (BayBesG) zur Entscheidung über die Anerkennung sonstiger für die Beamtentätigkeit förderlicher Zeiten wird den in § 1 Abs. 1 Nr. 1 genannten Gerichten und Behörden für ihren jeweiligen Dienstbereich übertragen, soweit das für eine Anerkennung erforderliche Einvernehmen des Staatsministeriums der Finanzen und für Heimat vorliegt.
 
-(2) ¹Die Befugnis nach Art. 68 Abs. 2 BayBesG für Entscheidungen über die Vergabe von Leistungsbezügen wird für die Beamten und Beamtinnen des jeweiligen Dienstbereichs den unmittelbaren Dienstvorgesetzten übertragen; bei zum Entscheidungszeitpunkt bestehender Abordnung ist die abordnende Dienststelle für die Vergabe von Leistungsstufen nach Art. 66 BayBesG zuständig. ²§ 2 Abs. 2 gilt entsprechend.
+(2) ¹Die Befugnis nach Art. 68 Abs. 2 BayBesG für Entscheidungen über die Vergabe von Leistungsprämien wird für die Beamten und Beamtinnen des jeweiligen Dienstbereichs den unmittelbaren Dienstvorgesetzten übertragen. ²§ 2 Abs. 2 gilt entsprechend.
 
 (3) ¹Die Zuständigkeit für Entscheidungen nach Art. 75 Abs. 2 BayBesG über die Erteilung von Auflagen und für die Rückforderung von unter Auflagen gewährten Anwärterbezügen wird für die Beamten und Beamtinnen des jeweiligen Dienstbereichs den in § 1 Abs. 1 Nr. 1 genannten Gerichten und Behörden übertragen. ²§ 2 Abs. 2 gilt entsprechend.
 

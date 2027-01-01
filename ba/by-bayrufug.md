@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BayRG
 titel: Gesetz über die Errichtung und die Aufgaben einer Anstalt des öffentlichen Rechts „Der Bayerische Rundfunk“
 kurztitel: Bayerisches Rundfunkgesetz
-stand: Fassung gültig ab 01.08.2023
-gilt_ab: '2023-08-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayRuFuG
 ---
 
 # Gesetz über die Errichtung und die Aufgaben einer Anstalt des öffentlichen Rechts „Der Bayerische Rundfunk“ (BayRG)
 
-Stand: Fassung gültig ab 01.08.2023
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayRuFuG>
 
@@ -30,60 +30,55 @@ Nichtamtliche Fassung des Landesportals.
 
 (1) Aufgabe des Bayerischen Rundfunks ist die Herstellung und Verbreitung von Hörfunkprogrammen, Fernsehprogrammen und Telemedien.
 
-(2) Der Bayerische Rundfunk veranstaltet das Dritte Fernsehprogramm „Bayerisches Fernsehen“, das ARD-Gemeinschaftsprogramm sowie die sonstigen auf Grund staatsvertraglicher Ermächtigung veranstalteten Programme.
+(2) ¹Der Bayerische Rundfunk veranstaltet das Dritte Fernsehprogramm „Bayerisches Fernsehen“, das ARD-Gemeinschaftsprogramm sowie die sonstigen auf Grund staatsvertraglicher Ermächtigung veranstalteten Programme. ²Der Anteil der Inhalte, die Information, Bildung und Kultur im Sinne des § 2 Abs. 2 Nr. 25 bis 27 MStV zuzurechnen sind, muss im Dritten Fernsehprogramm „Bayerisches Fernsehen“ mindestens 60 % der jährlichen Sendezeit betragen.
 
-(3) ¹Der Bayerische Rundfunk veranstaltet bis zu zehn terrestrisch verbreitete Hörfunkprogramme. ²Davon werden bis zu fünf Hörfunkprogramme analog und fünf Hörfunkprogramme ausschließlich in digitaler Technik verbreitet. ³Jedes Programm muss einen der folgenden Schwerpunkte haben:
+(3) ¹Der Bayerische Rundfunk veranstaltet bis zu sechs Hörfunkprogramme. ²Jedes Kooperationsprogramm ist als ein Programm zu zählen; § 27 Abs. 2 MStV findet Anwendung. ³Mindestens drei der Programme haben folgende Schwerpunkte:
 
-- – populäre Musik und Unterhaltung,
-- – Kultur,
-- – Musik für ein jüngeres Publikum,
-- – klassische Musik,
-- – Nachrichten und Informationen,
-- – Inhalt für ein älteres Publikum,
-- – Bildung, Wissen und Gesellschaft,
-- – Service, Beratung und Ereignisse,
-- – Bayern und Regionales,
-- – Jugend.
+- 1\. Information, Nachrichten und Ereignisse,
+- 2\. Kultur, Bildung, Wissen und Gesellschaftsthemen,
+- 3\. Bayern, Regionales und Heimat.
 
-⁴Das Gesamtangebot muss alle Schwerpunkte abdecken. ⁵Der Rundfunkrat legt die Programmrichtlinien fest.
+⁴Das Gesamtangebot muss auch jüngere Publikumsgruppen angemessen berücksichtigen. ⁵Musik bayerischer, deutscher und europäischer Künstler soll in den Hörfunkprogrammen besonders vertreten sein. ⁶Der Rundfunkrat legt die Programmrichtlinien fest.
 
 (4) Der Austausch eines in digitaler Technik verbreiteten Hörfunkprogramms gegen ein in analoger Technik verbreitetes Hörfunkprogramm ist zulässig, wenn die Anzahl der analogen Hörfunkprogramme nicht vergrößert wird und dadurch insgesamt keine Mehrkosten entstehen.
 
 <!-- norm id="art3" -->
 ## Art. 3 Zusammenarbeit mit anderen Rundfunkveranstaltern und Dritten
 
-(1) Der Bayerische Rundfunk ist gehalten, mit den anderen deutschen Rundfunkanstalten in allen Bereichen zusammenzuarbeiten, welche die gemeinsame Durchführung von Aufgaben voraussetzen.
+(1) Der Bayerische Rundfunk ist verpflichtet, mit den anderen deutschen öffentlich-rechtlichen Rundfunkanstalten in allen Bereichen zusammenzuarbeiten, insbesondere in administrativen und technischen Bereichen.
 
-(2) ¹Zuständiges Gremium der Rundfunkanstalt im Sinn von § 40 Abs. 2 Satz 1, § 42 Abs. 1 Satz 2, Abs. 2 Satz 1 und § 43 Abs. 2 Satz 1 MStV ist der Verwaltungsrat. ²Vor einer Entscheidung nach § 40 Abs. 2 Satz 1 MStV ist dem Rundfunkrat Gelegenheit zur Stellungnahme zu geben.
+(2) ¹Der Bayerische Rundfunk soll in Erfüllung seiner Aufgaben durch Kooperationen gemäß § 30d Abs. 2 MStV oder in anderer Weise mit privaten Rundfunkanbietern umfassend zusammenarbeiten. ²Dies kann insbesondere die Verbreitung, die gemeinsame Nutzung technischer Infrastruktur, den Erwerb, die Herstellung und die wirtschaftliche Verwertung von Rundfunkproduktionen und der damit zusammenhängenden Rechte sowie Maßnahmen der Aus- und Fortbildung umfassen. ³Er kann darüber hinaus auch mit anderen Unternehmen zusammenarbeiten. ⁴Er darf Rundfunkproduktionen nicht hauptsächlich zum Zweck der wirtschaftlichen Verwertung erwerben, herstellen oder herstellen lassen.
 
-(3) ¹An bayerischen Anbietern mit lokal, regional oder landesweit verbreiteten Rundfunkprogrammen darf sich der Bayerische Rundfunk nur mit weniger als 25 v.H. der Kapital- und Stimmrechtsanteile beteiligen. ²Die für den Bayerischen Rundfunk maßgebenden Programmgrundsätze gelten in diesen Fällen entsprechend. ³Die Befugnisse der Bayerischen Landeszentrale für neue Medien nach den Art. 25 bis 28 des Bayerischen Mediengesetzes bleiben unberührt.
+(3) ¹Zuständiges Gremium der Rundfunkanstalt im Sinn von § 40 Abs. 3 Satz 1, § 41 Abs. 2 Satz 2 und Abs. 7 Satz 3, § 42 Abs. 1 Satz 2 und Abs. 2 Satz 1 sowie § 43 Abs. 2 Satz 1 MStV ist der Verwaltungsrat. ²Vor einer Entscheidung nach § 40 Abs. 3 Satz 1 MStV ist dem Rundfunkrat Gelegenheit zur Stellungnahme zu geben.
 
-(4) ¹Der Bayerische Rundfunk kann in Erfüllung seiner Aufgaben mit anderen Rundfunkveranstaltern oder Unternehmen zusammenarbeiten. ²Er kann insbesondere in Erfüllung seiner Aufgaben zum Erwerb, zur Herstellung und zur wirtschaftlichen Verwertung von Rundfunkproduktionen und der damit zusammenhängenden Rechte mit Dritten zusammenarbeiten. ³Er darf Rundfunkproduktionen nicht hauptsächlich zum Zweck der wirtschaftlichen Verwertung erwerben, herstellen oder herstellenlassen.
+(4) ¹An bayerischen Anbietern mit lokal, regional oder landesweit verbreiteten Rundfunkprogrammen darf sich der Bayerische Rundfunk nur mit weniger als 25 % der Kapital- und Stimmrechtsanteile beteiligen. ²Die für den Bayerischen Rundfunk maßgebenden Programmgrundsätze gelten in diesen Fällen entsprechend. ³Die Befugnisse der Bayerischen Landeszentrale für neue Medien nach den Art. 25 bis 28 des Bayerischen Mediengesetzes (BayMG) bleiben unberührt.
 
 <!-- norm id="art4" -->
 ## Art. 4 Programm und Werbung
 
-(1) ¹Die Sendungen des Bayerischen Rundfunks dienen der Bildung, Unterrichtung und Unterhaltung. ²Sie sollen von demokratischer Gesinnung, von kulturellem Verantwortungsbewusstsein, von Menschlichkeit und Objektivität getragen sein und der Eigenart Bayerns gerecht werden. ³Der Bayerische Rundfunk hat den Rundfunkteilnehmern einen objektiven und umfassenden Überblick über das internationale, das nationale und das bayerische Geschehen in allen Lebensbereichen zu geben.
+(1) ¹Die Sendungen des Bayerischen Rundfunks dienen der Bildung, Unterrichtung und Unterhaltung. ²Sie sollen von demokratischer Gesinnung, von kulturellem Verantwortungsbewusstsein sowie von Menschlichkeit und Objektivität getragen sein und der Eigenart Bayerns gerecht werden. ³Der Bayerische Rundfunk hat den Rundfunkteilnehmern einen objektiven und umfassenden Überblick über das internationale, das nationale und das bayerische Geschehen in allen Lebensbereichen zu geben.
 
 (2) Unbeschadet der §§ 3 und 7 Abs. 1 MStV ergeben sich hieraus insbesondere folgende Verpflichtungen:
 
-- 1\. In allen Angelegenheiten von öffentlichem Interesse sind die verschiedenen Auffassungen im Gesamtprogramm ausgewogen und angemessen zu berücksichtigen.
+- 1\. In allen Angelegenheiten von öffentlichem Interesse sind die verschiedenen Auffassungen im Gesamtprogramm ausgewogen und angemessen zu berücksichtigen; das Gesamtprogramm darf nicht einseitig einer Partei oder Gruppe, einer Interessengemeinschaft, einem Bekenntnis oder einer Weltanschauung dienen.
 - 2\. Politischen Parteien und Wählergruppen ist während ihrer Beteiligung an den Wahlen zum Bayerischen Landtag, zum Deutschen Bundestag und an den Wahlen der Abgeordneten aus der Bundesrepublik Deutschland für das Europäische Parlament angemessene Sendezeit einzuräumen, wenn sie in Bayern mit einem Wahlvorschlag zugelassen sind.
 - 3\. Den Vertretern der anerkannten Religionsgemeinschaften sind auf ihren Wunsch angemessene Sendezeiten einzuräumen. Das Gleiche gilt für Körperschaften des öffentlichen Rechts gemäß Art. 143 Abs. 2 Satz 2 der Verfassung.
 - 4\. Den Vertretern der Organisationen der Arbeitnehmer und der Arbeitgeber sind angemessene Sendezeiten gleichen Umfangs einzuräumen.
 - 5\. Die Mitglieder der Staatsregierung und die von ihnen bestellten Beauftragten haben das Recht, amtliche Verlautbarungen und andere wichtige, im öffentlichen Interesse gelegene Mitteilungen über den Rundfunk bekannt zu geben oder bekannt geben zu lassen. Darüber hinaus ist in Katastrophenfällen oder bei anderen Gefahren für die öffentliche Sicherheit den zuständigen Behörden und Stellen unverzüglich die erforderliche Sendezeit für amtliche Durchsagen einzuräumen.
 - 6\. Die Sendungen, die für den Unterricht in bayerischen Schulen bestimmt sind, haben die für diese Schulen gültigen Lehr- und Bildungspläne zu beachten.
 - 7\. Die Angestellten des Bayerischen Rundfunks dürfen bei der Programmgestaltung weder einseitig einer politischen Partei oder Gruppe noch Sonderinteressen, seien sie wirtschaftlicher oder persönlicher Art, dienen. Sie können jedoch in eigenen Kommentaren und in Sendungen, die kritisch Stellung nehmen, ihre persönliche Meinung äußern. Kommentare sind von der Berichterstattung deutlich zu trennen und unter Nennung des Verfassers als solche zu kennzeichnen.
-- 8\. Bei Beschäftigung der unter Nr. 7 genannten Personen ist Abs. 1 Satz 2 zu beachten.
+- 8\. Bei Beschäftigung der unter Nr. 7 genannten Personen sind Nr. 1 und Abs. 1 Satz 2 zu beachten.
 - 9\. Die Redakteure sind bei der Auswahl und Sendung der Nachrichten zu Objektivität und Überparteilichkeit verpflichtet.
 - 10\. Der Rundfunk kann im Rahmen des publizistischen Anstands sachliche Kritik an Personen sowie an Einrichtungen und Vorkommnissen des öffentlichen Lebens üben.
 - 11\. Die in der Verfassung festgelegten Grundrechte und Grundpflichten müssen Leitlinien der Programmgestaltung sein. Insbesondere sind Sendungen verboten, die Vorurteile gegen Einzelne oder Gruppen wegen ihrer Rasse, ihres Volkstums, ihrer Religion oder Weltanschauung verursachen oder zu deren Herabsetzung Anlass geben können, ferner solche Sendungen, die das sittliche oder religiöse Gefühl verletzen.
 
-(3) ¹Aus Anlass eines zugelassenen Volksbegehrens und eines Volksentscheids kann der Bayerische Rundfunk Sendezeit für Werbung einräumen. ²Er achtet darauf, dass Vertretern unterschiedlicher Auffassung auf Wunsch jeweils Sendezeit in einem angemessenen Verhältnis zur Verfügung steht.
+(3) ¹Beiträge mit dem Ziel der Faktenprüfung unterliegen in besonderer Weise den anerkannten journalistischen Grundsätzen. ²Insbesondere in diesen Beiträgen ist die Trennung von Meinung und Tatsachenbehauptung zu beachten.
 
-(4) ¹Unbeschadet des Abs. 3 kann der Bayerische Rundfunk Sendezeiten für Werbezwecke im Ersten Fernsehprogramm und in seinen Hörfunkprogrammen vergeben, soweit die Hörfunkprogramme nicht lediglich regional oder lokal verbreitet werden. ²Die Struktur der Werbung wird durch übereinstimmende Beschlüsse des Rundfunkrats und des Verwaltungsrats festgelegt. ³Die Hörfunkwerbung ist auf den am 1. Januar 1987 zulässigen Umfang beschränkt.
+(4) ¹Aus Anlass eines zugelassenen Volksbegehrens und eines Volksentscheids kann der Bayerische Rundfunk Sendezeit für Werbung einräumen. ²Er achtet darauf, dass Vertretern unterschiedlicher Auffassung auf Wunsch jeweils Sendezeit in einem angemessenen Verhältnis zur Verfügung steht.
 
-(5) ¹Der Bayerische Rundfunk ist berechtigt, bei seinen Fernsehprogrammen ganztägig die Leerzeilen des Fernsehsignals auch für Fernsehtext zu nutzen. ²Werbung und Sponsoring finden im Fernsehtext nicht statt.
+(5) ¹Unbeschadet des Abs. 4 kann der Bayerische Rundfunk Sendezeiten für Werbezwecke im Ersten Fernsehprogramm und in seinen Hörfunkprogrammen vergeben, soweit die Hörfunkprogramme nicht lediglich regional oder lokal verbreitet werden. ²Die Struktur der Werbung wird durch übereinstimmende Beschlüsse des Rundfunkrats und des Verwaltungsrats festgelegt. ³Die Hörfunkwerbung ist auf den am 1. Januar 1987 zulässigen Umfang beschränkt.
+
+(6) ¹Der Bayerische Rundfunk ist berechtigt, bei seinen Fernsehprogrammen ganztägig die Leerzeilen des Fernsehsignals auch für Fernsehtext zu nutzen. ²Werbung und Sponsoring finden im Fernsehtext nicht statt.
 
 <!-- norm id="art5" -->
 ## Art. 5 Organe
@@ -181,10 +176,14 @@ Die Organe des Bayerischen Rundfunks sind:
 
 - 1\. die Wahl von Mitgliedern und deren Stellvertreter für überregional errichtete Beratungs- und Kontrollorgane;
 - 2\. die Beratung des Intendanten in allen Rundfunkfragen, insbesondere bei der Gestaltung des Programms;
-- 3\. die Überwachung der Erfüllung des Auftrags gemäß § 31 Abs. 3 MStV sowie der Gestaltung des Programms gemäß Art. 2 und 4;
-- 4\. die Aufstellung und Überprüfung von Richtlinien nach § 31 Abs. 4 MStV sowie die Überwachung, dass diese eingehalten werden;
+- 3\. die Überwachung der Erfüllung des Auftrags gemäß § 31 Abs. 2 MStV sowie der Gestaltung des Programms gemäß Art. 2 und 4;
+- 4\. die Aufstellung und Überprüfung von Richtlinien nach § 31 Abs. 3 MStV sowie die Überwachung, dass diese eingehalten werden;
 - 5\. die Beschlussfassung über die Verwendung der aus dem Betrieb des Bayerischen Rundfunks sich ergebenden Überschüsse (Art. 14);
-- 6\. die Entscheidung über Telemedienkonzepte gemäß § 32 MStV und Angebotskonzepte gemäß § 32a MStV.
+- 6\. die Entscheidung über Telemedienkonzepte gemäß § 30a MStV und Angebotskonzepte gemäß § 30b MStV;
+- 7\. die Beratung und Genehmigung des Haushaltsplans;
+- 8\. die Genehmigung des nach § 31h MStV festgelegten Vergütungssystems für den Abschluss von Dienstverträgen mit außertariflich Beschäftigten;
+- 9\. die Zustimmung zu dem nach § 31f MStV entwickelten Kodex zu Standards für Leitung und Aufsicht;
+- 10\. der jährliche Austausch mit privaten Rundfunkanbietern und Verlagen mit Sitz in Bayern, um die Perspektiven der privaten Medien und deren Blick auf den Bayerischen Rundfunk zu erörtern; dabei sollen auch die Textangebote des Bayerischen Rundfunks und die Vereinbarkeit mit § 30 Abs. 7 MStV sowie die Möglichkeiten der Zusammenarbeit im Sinne des Art. 3 Abs. 2 behandelt werden.
 
 (4) ¹Der Rundfunkrat soll mindestens alle drei Monate zu einer ordentlichen Sitzung zusammentreten. ²Auf Antrag wenigstens eines Drittels der Mitglieder, der die zur Beratung vorgeschlagenen Punkte der Tagesordnung enthält, muss der Rundfunkrat zu einer außerordentlichen Sitzung einberufen werden. ³Der Intendant ist berechtigt und auf Verlangen wenigstens eines Drittels der Mitglieder des Rundfunkrats verpflichtet, an den Sitzungen teilzunehmen.
 
@@ -194,7 +193,7 @@ Die Organe des Bayerischen Rundfunks sind:
 
 (7) Stellt der Rundfunkrat in einer bereits verbreiteten Rundfunksendung einen Verstoß gegen die Grundsätze des Art. 4 fest, soll ein Beitrag verbreitet werden, der geeignet ist, den Verstoß auszugleichen.
 
-(8) ¹Zur Erfüllung seiner Aufgaben kann der Rundfunkrat vom Intendanten und vom Verwaltungsrat die erforderlichen Auskünfte verlangen und Einsicht in die Unterlagen der Anstalt nehmen. ²Hiermit kann er auch einzelne seiner Mitglieder beauftragen oder im Einzelfall beschließen, auch Sachverständige und Gutachten zu beauftragen.
+(8) ¹Zur Erfüllung seiner Aufgaben kann der Rundfunkrat vom Intendanten und vom Verwaltungsrat die erforderlichen Auskünfte verlangen und Einsicht in die Unterlagen der Anstalt nehmen. ²Zur Wahrnehmung dieser Befugnisse kann der Rundfunkrat einzelne seiner Mitglieder beauftragen; im Einzelfall kann er auch Sachverständige beauftragen und Gutachten einholen. ³Der Intendant unterrichtet den Rundfunkrat rechtzeitig vorab über wesentliche programmbezogene Planungen.
 
 <!-- norm id="art8" -->
 ## Art. 8 Ausschüsse des Rundfunkrats
@@ -237,8 +236,11 @@ Die Organe des Bayerischen Rundfunks sind:
 - 4\. den vom Intendanten aufgestellten Haushaltsplan und Jahresabschluss zu überprüfen;
 - 5\. jährlich die genehmigte Abrechnung sowie den vom Intendanten erstellten Betriebsbericht zu veröffentlichen;
 - 6\. die Zustimmung zum Abschluss, zur Abänderung oder zur Aufhebung von Dienstverträgen zu erteilen, soweit nicht der Intendant selbst zuständig ist. Das Nähere bestimmt die Satzung;
-- 7\. Maßstäbe zur Bewertung der Einhaltung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit sowie einer vergleichenden Kontrolle der Ressourceneffizienz gemäß § 31 Abs. 5 MStV aufzustellen und zu überwachen;
-- 8\. die Haushalts- und Wirtschaftsführung gemäß § 31 Abs. 3 MStV zu überwachen.
+- 7\. Maßstäbe zur Bewertung der Einhaltung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit sowie einer vergleichenden Kontrolle der Ressourceneffizienz gemäß § 31 Abs. 4 MStV aufzustellen und zu überwachen;
+- 8\. die Haushalts- und Wirtschaftsführung gemäß § 31 Abs. 2 MStV zu überwachen;
+- 9\. sicherzustellen, dass das Vergütungssystem für den Abschluss von Dienstverträgen mit außertariflich Beschäftigten den Grundsätzen des § 31h MStV entspricht;
+- 10\. die Zustimmung zu dem nach § 31f MStV entwickelten Kodex zu Standards für Leitung und Aufsicht zu erteilen;
+- 11\. den Intendanten bezüglich der gemäß § 35 Abs. 4 MStV zu erstellenden Personalkonzepte zur mittel- und langfristigen Steuerung des Personalaufwands zu beraten; der Intendant informiert den Rundfunkrat über wesentliche programmrelevante Auswirkungen.
 
 <!-- norm id="art11" -->
 ## Art. 11 Arbeitsweise des Verwaltungsrats
@@ -254,37 +256,43 @@ Die Organe des Bayerischen Rundfunks sind:
 
 (1) ¹Der Intendant wird vom Rundfunkrat auf fünf Jahre gewählt. ²Die Wahl erfolgt mit einfacher Mehrheit der abgegebenen Stimmen. ³Wiederwahl ist zulässig.
 
-(2) ¹Der Intendant führt die Geschäfte des Bayerischen Rundfunks. ²Er trägt die Verantwortung für den gesamten Betrieb und die Programmgestaltung. ³Zum Abschluss eines Rechtsgeschäfts, durch das eine Verbindlichkeit im Wert von 3 000 000 € oder mehr begründet wird, bedarf er der Zustimmung
+(2) ¹Der Intendant führt die Geschäfte des Bayerischen Rundfunks. ²Er trägt die Verantwortung für den gesamten Betrieb und die Programmgestaltung. ³Er ist insbesondere dafür verantwortlich, dass die gesetzlichen Regelungen einschließlich der Grundsätze der Objektivität und Ausgewogenheit und die vom Rundfunkrat festgelegten Programmrichtlinien eingehalten werden. ⁴Zum Abschluss eines Rechtsgeschäfts, durch das eine Verbindlichkeit im Wert von 3 000 000 € oder mehr begründet wird, bedarf er der Zustimmung
 
 - 1\. des Ältestenrats im Zusammenhang mit der Herstellung oder dem Erwerb von Programmteilen,
 - 2\. des Verwaltungsrats im Übrigen.
 
-(3) ¹Der Intendant vertritt den Bayerischen Rundfunk gerichtlich und außergerichtlich. ²Das Nähere bestimmt die Satzung.
+(3) ¹Die inhaltlichen Anforderungen an das Amt des Intendanten und das Wahlverfahren werden vom Verwaltungsrat und vom Rundfunkrat in einer gemeinsamen Satzung festgelegt. ²Sie ist Grundlage der öffentlichen Ausschreibung des Amtes, welche bei turnusgemäßer Wahl mindestens neun Monate vor Amtsbeginn erfolgen soll.
 
-(4) ¹Der Intendant beruft mit Zustimmung des Rundfunkrats
+(4) ¹Der Intendant vertritt den Bayerischen Rundfunk gerichtlich und außergerichtlich. ²Das Nähere bestimmt die Satzung.
+
+(5) ¹Der Intendant beruft mit Zustimmung des Rundfunkrats
 
 - 1\. die Programmdirektoren, einen Verwaltungsdirektor, einen technischen und einen juristischen Direktor – Justiziar – sowie aus ihrer Mitte seinen Stellvertreter,
-- 2\. die leitenden Angestellten – Hauptabteilungsleiter – und
+- 2\. den jedenfalls für die aktuelle Berichterstattung verantwortlichen Chefredakteur, dessen Aufgaben die Satzung nach Art. 7 Abs. 1 Satz 2 festlegt, sowie die weiteren leitenden Angestellten – Hauptabteilungsleiter – und
 - 3\. den Jugendschutzbeauftragten.
 
 ²Die Berufung erfolgt längstens auf fünf Jahre und kann wiederholt werden.
 
-(5) Der Bayerische Rundfunk veröffentlicht sämtliche erbrachten und zugesagten geldwerten Leistungen an den Intendanten und die in Abs. 4 Satz 1 genannten zustimmungspflichtigen Mitarbeiter sowie die Tarifstrukturen und außertariflichen Vereinbarungen, die vom Verwaltungsrat beschlossen wurden.
+(6) ¹Der Bayerische Rundfunk veröffentlicht die Tarifstrukturen sowie sämtliche erbrachten und zugesagten geldwerten Leistungen an den Intendanten, die in Abs. 5 Satz 1 genannten zustimmungspflichtigen Mitarbeiter und alle weiteren außer- oder übertariflich vergüteten Mitarbeiter im Volltext. ²Für den Intendanten und die Direktoren erfolgt die Veröffentlichung unter Namensnennung.
 
-(6) ¹Die Abberufung erfolgt in Fällen grober Pflichtverletzung oder aus sonstigen wichtigen Gründen. ²Als grobe Pflichtverletzung gilt insbesondere der Missbrauch des Rundfunks zur Verletzung der verfassungsmäßig festgelegten Grundrechte und der demokratischen Freiheiten. ³Zur Abberufung ist eine Zwei-Drittel-Mehrheit der gesetzlichen Mitglieder des Rundfunkrats erforderlich.
+(7) ¹Die Abberufung erfolgt in Fällen grober Pflichtverletzung oder aus sonstigen wichtigen Gründen. ²Als grobe Pflichtverletzung gilt insbesondere der Missbrauch des Rundfunks zur Verletzung der verfassungsmäßig festgelegten Grundrechte und der demokratischen Freiheiten. ³Zur Abberufung ist eine Zwei-Drittel-Mehrheit der gesetzlichen Mitglieder des Rundfunkrats erforderlich. ⁴Der Intendant ist vor der Beschlussfassung zu hören.
 
-(7) ¹Der Intendant kann gegen seine Abberufung das Schiedsgericht anrufen. ²Seine Tätigkeit ruht bis zum Erlass eines Schiedsspruchs. ³Das Schiedsgericht setzt sich aus fünf Schiedsrichtern zusammen, von denen drei, darunter der Vorsitzende, die Befähigung zum Richteramt haben müssen. ⁴Der Vorsitzende wird vom Präsidenten des Oberlandesgerichts München ernannt, je ein weiterer richterlicher Beisitzer von den Präsidenten der Oberlandesgerichte Nürnberg und Bamberg. ⁵Je ein Schiedsrichter wird von den streitenden Teilen ernannt.
+(8) Dem Intendanten steht gegen seine Abberufung der Rechtsweg offen.
 
 <!-- norm id="art13" -->
 ## Art. 13 Haushaltsplanung und Rechnungslegung
 
-(1) ¹Der Intendant muss alle Einnahmen und Ausgaben des Bayerischen Rundfunks für das kommende Haushaltsjahr veranschlagen und in den Haushaltsplan einstellen. ²Der Haushaltsplan bedarf nach Überprüfung durch den Verwaltungsrat der Genehmigung des Rundfunkrats. ³Der Rundfunkrat nimmt den Prüfungsbericht des Obersten Rechnungshofs entgegen.
+(1) Bei Aufstellung und Ausführung seines Haushaltsplans hat der Bayerische Rundfunk die Grundsätze der Wirtschaftlichkeit und Sparsamkeit nach § 35 MStV sowie den Leitgedanken der Beitragsstabilität zu beachten.
 
-(2) ¹Nach Ablauf des Haushaltsjahres legt der Intendant über die Einnahmen und Ausgaben Rechnung. ²Der Jahresabschluss wird vom Verwaltungsrat überprüft. ³Der Rundfunkrat stellt den Jahresabschluss fest und beschließt über die Entlastung des Intendanten. ⁴Die Rechnungsprüfung erfolgt durch den Obersten Rechnungshof.
+(2) ¹Der Intendant muss alle Einnahmen und Ausgaben des Bayerischen Rundfunks für das kommende Haushaltsjahr veranschlagen und in den Haushaltsplan einstellen. ²Der Haushaltsplan bedarf nach Überprüfung durch den Verwaltungsrat der Genehmigung des Rundfunkrats. ³Der Rundfunkrat nimmt den Prüfungsbericht des Obersten Rechnungshofs entgegen.
 
-(3) ¹Der Oberste Rechnungshof prüft entsprechend Art. 111 Abs. 1 der Bayerischen Haushaltsordnung die Haushalts- und Wirtschaftsführung bei solchen Unternehmen des privaten Rechts, an denen der Bayerische Rundfunk unmittelbar, mittelbar oder zusammen mit anderen Anstalten oder Körperschaften des öffentlichen Rechts mit der Mehrheit beteiligt ist und deren Gesellschaftsvertrag oder Satzung diese Prüfungen durch den Obersten Rechnungshof vorsieht. ²Der Bayerische Rundfunk ist verpflichtet, für die Aufnahme der erforderlichen Regelungen in den Gesellschaftsvertrag oder die Satzung der Unternehmen zu sorgen.
+(3) ¹Nach Ablauf des Haushaltsjahres legt der Intendant über die Einnahmen und Ausgaben Rechnung. ²Der Jahresabschluss wird vom Verwaltungsrat überprüft. ³Der Rundfunkrat stellt den Jahresabschluss fest und beschließt über die Entlastung des Intendanten. ⁴Die Rechnungsprüfung erfolgt durch den Obersten Rechnungshof.
 
-(4) ¹Der Oberste Rechnungshof unterrichtet die Rechtsaufsichtsbehörde und den Bayerischen Landtag über die wesentlichen Ergebnisse seiner Prüfung und die finanzielle Entwicklung des Bayerischen Rundfunks. ²Bei der Unterrichtung über die Ergebnisse von Prüfungen nach Abs. 3 achtet der Oberste Rechnungshof darauf, dass die Wettbewerbsfähigkeit der geprüften Unternehmen nicht beeinträchtigt wird und insbesondere Betriebs- oder Geschäftsgeheimnisse gewahrt werden.
+(4) ¹Der Oberste Rechnungshof prüft entsprechend Art. 111 Abs. 1 der Bayerischen Haushaltsordnung die Haushalts- und Wirtschaftsführung bei solchen Unternehmen des privaten Rechts, an denen der Bayerische Rundfunk unmittelbar, mittelbar oder zusammen mit anderen Anstalten oder Körperschaften des öffentlichen Rechts mit der Mehrheit beteiligt ist und deren Gesellschaftsvertrag oder Satzung diese Prüfungen durch den Obersten Rechnungshof vorsieht. ²Der Bayerische Rundfunk ist verpflichtet, für die Aufnahme der erforderlichen Regelungen in den Gesellschaftsvertrag oder die Satzung der Unternehmen zu sorgen.
+
+(5) ¹Der Oberste Rechnungshof unterrichtet die Rechtsaufsichtsbehörde und den Bayerischen Landtag über die wesentlichen Ergebnisse seiner Prüfung und die finanzielle Entwicklung des Bayerischen Rundfunks. ²Bei der Unterrichtung über die Ergebnisse von Prüfungen nach Abs. 4 achtet der Oberste Rechnungshof darauf, dass die Wettbewerbsfähigkeit der geprüften Unternehmen nicht beeinträchtigt wird und insbesondere Betriebs- oder Geschäftsgeheimnisse gewahrt werden.
+
+(6) Die erforderlichen Mittel für den gemeinsamen Rundfunkbeauftragten für den Datenschutz nach § 31j MStV sind jährlich, öffentlich und gesondert im Haushaltsplan des Bayerischen Rundfunks auszuweisen.
 
 <!-- norm id="art14" -->
 ## Art. 14 Verwendung von Überschüssen
@@ -346,7 +354,7 @@ Soweit der Bayerische Rundfunk nach Abzug der eigenen Ausgaben einschließlich d
 <!-- norm id="art19" -->
 ## Art. 19 Beschwerden
 
-¹Jedermann hat das Recht, sich mit einer Beschwerde an den Intendanten des Bayerischen Rundfunks zu wenden. ²Die Beschwerden sind zu verbescheiden. ³Macht der Beschwerdeführer gegen den Bescheid Einwendungen geltend, und ist der Intendant nicht bereit, diesen Rechnung zu tragen, so hat er den Rundfunkrat zu unterrichten.
+¹Jedermann hat das Recht, sich mit einer Beschwerde oder Anregung an den Bayerischen Rundfunk zu wenden. ²Der Intendant hat Beschwerden mit Bezug auf eine konkrete Sendung oder ein konkretes Telemedienangebot innerhalb angemessener Frist unter Angabe der wesentlichen Entscheidungsgründe schriftlich oder in Textform zu verbescheiden. ³Macht der Beschwerdeführer gegen den Bescheid Einwendungen geltend, und ist der Intendant nicht bereit, diesen Rechnung zu tragen, so hat er den Rundfunkrat zu unterrichten. ⁴Programmbeschwerden von grundsätzlicher Bedeutung sollen im Plenum des Rundfunkrats beraten werden. ⁵Näheres, insbesondere Voraussetzungen und Verfahren, regelt die Geschäftsordnung des Rundfunkrats. ⁶Sie kann insbesondere vorsehen, dass auf Verlangen einer bestimmten Anzahl an Mitgliedern des Rundfunkrats die Programmbeschwerde im Plenum behandelt wird.
 
 <!-- norm id="art20" -->
 ## Art. 20 Freienvertretung
@@ -354,55 +362,31 @@ Soweit der Bayerische Rundfunk nach Abzug der eigenen Ausgaben einschließlich d
 ¹Für alle arbeitnehmerähnlichen freien Mitarbeiter des Bayerischen Rundfunks im Sinn von § 12a des Tarifvertragsgesetzes wird eine institutionalisierte Interessenvertretung (Freienvertretung) geschaffen. ²Diese steht im regelmäßigen Austausch mit der Geschäftsleitung über alle Angelegenheiten von grundsätzlicher Bedeutung für die arbeitnehmerähnlichen freien Mitarbeiter. ³Die Freienvertretung ist dabei zur Durchführung ihrer Aufgaben umfassend zu unterrichten. ⁴Näheres regelt ein Statut, das mit den Mitgliedern der Freienvertretung erörtert und vom Intendanten erlassen wird. ⁵Es bedarf der Zustimmung des Rundfunkrats.
 
 <!-- norm id="art21" -->
-## Art. 21 Rundfunkdatenschutzbeauftragter
+## Art. 21 Datenschutzbeauftragter nach Art. 37 DSGVO
 
-(1) ¹Es besteht ein Rundfunkdatenschutzbeauftragter. ²Er ist zuständige Aufsichtsbehörde im Sinn des Art. 51 der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung – DSGVO) für
-
-- 1\. den Bayerischen Rundfunk und
-- 2\. dessen Beteiligungsunternehmen im Sinn des § 42 Abs. 3 Satz 1 MStV, wenn sie ihren Sitz in Bayern haben, soweit die beteiligten Rundfunkdatenschutzbeauftragten keine abweichende, eindeutige Zuständigkeitsregelung getroffen haben.
-
-³Die Ernennung erfolgt durch den Rundfunkrat mit Zustimmung des Verwaltungsrats für die Dauer von vier Jahren. ⁴Eine dreimalige Wiederernennung ist zulässig. ⁵Der Rundfunkdatenschutzbeauftragte muss über die für die Erfüllung seiner Aufgaben und Ausübung seiner Befugnisse erforderliche Qualifikation, nachgewiesen durch ein abgeschlossenes Hochschulstudium, sowie über Erfahrung und Sachkunde im Bereich des Schutzes personenbezogener Daten verfügen. ⁶Das Amt des Rundfunkdatenschutzbeauftragten kann nicht neben anderen Aufgaben innerhalb des Bayerischen Rundfunks oder einem seiner Beteiligungs- und Hilfsunternehmen wahrgenommen werden.
-
-(2) ¹Das Amt endet mit Ablauf der Amtszeit, mit Rücktritt oder Enthebung vom Amt oder mit Erreichen des gesetzlichen Renteneintrittsalters. ²Tarifvertragliche Regelungen bleiben unberührt. ³Der Rundfunkdatenschutzbeauftragte kann seines Amtes nur enthoben werden, wenn er eine schwere Verfehlung begangen hat oder die Voraussetzungen für die Wahrnehmung seiner Aufgaben nicht mehr erfüllt. ⁴Dies geschieht durch Beschluss des Rundfunkrats auf Vorschlag des Verwaltungsrats. ⁵Der Rundfunkdatenschutzbeauftragte ist vor der Entscheidung zu hören.
-
-(3) ¹Dem Rundfunkdatenschutzbeauftragten ist die für die Erfüllung seiner Aufgaben und Befugnisse notwendige Personal-, Finanz- und Sachausstattung zur Verfügung zu stellen. ²Die erforderlichen Mittel sind jährlich, öffentlich und gesondert im Haushaltsplan des Bayerischen Rundfunks auszuweisen und dem Rundfunkdatenschutzbeauftragten im Haushaltsvollzug zuzuweisen. ³Der Rundfunkdatenschutzbeauftragte ist in der Wahl seiner Mitarbeiter frei. ⁴Sie unterstehen allein seiner Leitung.
-
-(4) ¹Der Rundfunkdatenschutzbeauftragte ist in Ausübung seines Amtes unabhängig und nur dem Gesetz unterworfen. ²Er unterliegt keiner Rechts- oder Fachaufsicht. ³Der Dienstaufsicht des Verwaltungsrats sowie einer Finanzkontrolle untersteht er nur insoweit, als seine Unabhängigkeit bei der Ausübung seines Amtes dadurch nicht beeinträchtigt wird.
-
-(5) Das Nähere, insbesondere die Grundsätze der Vergütung, beschließt der Rundfunkrat mit Zustimmung des Verwaltungsrats durch Satzung.
-
-(6) ¹Der Rundfunkdatenschutzbeauftragte hat die Aufgaben und Befugnisse entsprechend den Art. 57, 58 Abs. 1 bis 5 DSGVO. ²Bei der Zusammenarbeit mit anderen Aufsichtsbehörden hat er den Informantenschutz zu wahren, soweit die Datenverarbeitung zu journalistischen Zwecken betroffen ist. ³Der Rundfunkdatenschutzbeauftragte verhängt keine Geldbußen gegenüber dem Bayerischen Rundfunk.
-
-(7) ¹Stellt der Rundfunkdatenschutzbeauftragte Verstöße gegen Vorschriften über den Datenschutz oder sonstige Mängel bei der Verarbeitung personenbezogener Daten fest, so beanstandet er dies gegenüber dem Intendanten und fordert ihn zur Stellungnahme innerhalb einer angemessenen Frist auf. ²Gleichzeitig unterrichtet er den Verwaltungsrat. ³Von einer Beanstandung und Unterrichtung kann abgesehen werden, wenn es sich um unerhebliche Mängel handelt oder wenn ihre unverzügliche Behebung sichergestellt ist.
-
-(8) ¹Die vom Intendanten nach Abs. 7 Satz 1 abzugebende Stellungnahme soll auch eine Darstellung der Maßnahmen enthalten, die auf Grund der Beanstandung des Rundfunkdatenschutzbeauftragten getroffen worden sind. ²Der Intendant leitet dem Verwaltungsrat gleichzeitig eine Abschrift der Stellungnahme gegenüber dem Rundfunkdatenschutzbeauftragten zu.
+Der Datenschutzbeauftragte des Bayerischen Rundfunks nach Art. 37 der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung – DSGVO) wird vom Intendanten mit Zustimmung des Verwaltungsrats benannt.
 
 <!-- norm id="art22" -->
-## Art. 22 Datenschutzbeauftragter nach Art. 37 DSGVO
-
-Der Datenschutzbeauftragte des Bayerischen Rundfunks nach Art. 37 DSGVO wird vom Intendanten mit Zustimmung des Verwaltungsrats benannt.
-
-<!-- norm id="art23" -->
-## Art. 23 Vermögensübernahme
+## Art. 22 Vermögensübernahme
 
 ¹Der Bayerische Rundfunk übernimmt die im Freistaat Bayern vorhandenen, dem Sendebetrieb dienenden Grundstücke, Gebäude, Einrichtungen und Vermögensteile der vormaligen Deutschen Reichspost. ²Das in Bayern befindliche Eigentum der Reichsrundfunkgesellschaft m.b.H. Berlin geht auf den Bayerischen Rundfunk über.
 
-<!-- norm id="art24" -->
-## Art. 24 Rechtsaufsicht
+<!-- norm id="art23" -->
+## Art. 23 Rechtsaufsicht
 
 ¹Der Bayerische Rundfunk unterliegt der Rechtsaufsicht des Staatsministeriums für Wissenschaft und Kunst. ²Rechtsaufsichtliche Maßnahmen sind erst zulässig, wenn die zuständigen Organe des Bayerischen Rundfunks die ihnen obliegenden Pflichten in angemessener Frist nicht oder nicht hinreichend erfüllen. ³Das Staatsministerium für Wissenschaft und Kunst ist berechtigt, dem Bayerischen Rundfunk im Einzelfall eine angemessene Frist zur Wahrnehmung seiner Pflichten zu setzen.
 
-<!-- norm id="art25" -->
-## Art. 25 Zuständigkeiten nach dem Medienstaatsvertrag
+<!-- norm id="art24" -->
+## Art. 24 Zuständigkeiten nach dem Medienstaatsvertrag
 
 (1) Die für den Bayerischen Rundfunk nach § 16 Abs. 1 Satz 1 MStV zuständige Behörde ist die Rechtsaufsichtsbehörde.
 
 (2) Zuständige Behörde nach § 16 Abs. 2 Satz 2 MStV ist für den Bereich des Bayerischen Rundfunks die Staatskanzlei.
 
-(3) ¹Die Rechtsaufsichtsbehörde entscheidet innerhalb von zwei Monaten nach einem Beschluss des Rundfunkrats nach § 32 MStV, ob Einwände hinsichtlich der Rechtmäßigkeit bestehen. ²Das Nähere regelt die Satzung.
+(3) ¹Die Rechtsaufsichtsbehörde entscheidet innerhalb von zwei Monaten nach einem Beschluss des Rundfunkrats nach § 30a MStV, ob Einwände hinsichtlich der Rechtmäßigkeit bestehen. ²Das Nähere regelt die Satzung.
 
-<!-- norm id="art26" -->
-## Art. 26 Inkrafttreten, Außerkrafttreten, Übergangsregelung
+<!-- norm id="art25" -->
+## Art. 25 Inkrafttreten, Außerkrafttreten, Übergangsregelung
 
 (1) Dieses Gesetz tritt am 1. Oktober 1948 in Kraft.¹⁾
 

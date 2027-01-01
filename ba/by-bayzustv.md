@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: ZustV
 titel: Zuständigkeitsverordnung
-stand: Fassung gültig ab 20.11.2026
-gilt_ab: '2026-11-20'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayZustV
 ---
 
 # Zuständigkeitsverordnung (ZustV)
 
-Stand: Fassung gültig ab 20.11.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayZustV>
 
@@ -190,9 +190,11 @@ Zuständige Behörden im Sinn des Namensänderungsgesetzes (NamÄndG) und abweic
 Für Entscheidungen nach § 5b Abs. 6 Satz 5 des Straßenverkehrsgesetzes (StVG) sind die Kreisverwaltungsbehörden zuständig.
 
 <!-- norm id="par10" -->
-### § 10 Parkgebühren
+### § 10 Parkgebühren, Bewohnerparkausweise
 
-¹Die örtlichen und die unteren Straßenverkehrsbehörden können in ihrem Zuständigkeitsbereich unter Beachtung nachfolgender Höchstsätze Gebührenordnungen für das Parken nach § 6a Abs. 6 und 7 StVG erlassen. ²Die Parkgebühren dürfen höchstens 0,50 €, in Gebieten mit besonderem Parkdruck höchstens 1,30 € je angefangener halber Stunde betragen. ³Elektrisch betriebene Fahrzeuge im Sinne von § 2 Nr. 1 des Elektromobilitätsgesetzes (EmoG), die nach § 4 EmoG gekennzeichnet sind, sind in den ersten drei Stunden eines Parkvorgangs bei Nutzung der Parkscheibe oder Nutzung der jeweils angeordneten Einrichtung zur Überwachung der Parkzeit von der Entrichtung von Parkgebühren befreit. ⁴§ 3 Abs. 2 und 3 EmoG bleibt unberührt.
+(1) ¹Für das Parken auf öffentlichen Wegen und Plätzen nach § 6a Abs. 6 StVG können in Ortsdurchfahrten die Gemeinden, im Übrigen die Träger der Straßenbaulast, in ihrem Zuständigkeitsbereich Gebührenordnungen erlassen. ²Gleiches gilt für die Erhebung von Gebühren für die Benutzung bei Großveranstaltungen im Interesse der Ordnung und Sicherheit des Verkehrs eingerichteter gebührenpflichtiger Parkplätze nach § 6a Abs. 7 StVG. ³Elektrisch betriebene Fahrzeuge im Sinne von § 2 Nr. 1 des Elektromobilitätsgesetzes (EmoG), die nach § 4 EmoG gekennzeichnet sind, sind in den ersten drei Stunden eines Parkvorgangs bei Nutzung der Parkscheibe oder Nutzung der jeweils angeordneten Einrichtung zur Überwachung der Parkzeit von der Entrichtung von Parkgebühren befreit. ⁴§ 3 Abs. 2 und 3 EmoG bleibt unberührt.
+
+(2) Die Gemeinden können in ihrem Zuständigkeitsbereich für Gebiete nach § 6 Abs. 1 Satz 1 Nr. 15 Buchst. b StVG für die Erteilung von Parkberechtigungen Gebührenordnungen nach § 6a Abs. 5a Satz 1 bis 4 StVG erlassen.
 
 <!-- norm id="par10a" -->
 ### § 10a Carsharinggesetz
@@ -1457,7 +1459,7 @@ sind je nach Zuständigkeit zur Listenführung die Bayerische Architektenkammer 
 
 (1) Diese Verordnung tritt am 1. Juli 2015 in Kraft.
 
-(2) § 47b tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
+(2) § 47b tritt mit Ablauf des 31. Dezember 2030 außer Kraft.
 
 (3) § 64c tritt mit Ablauf des 30. Juni 2028 außer Kraft.
 

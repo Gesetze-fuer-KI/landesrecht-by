@@ -3,14 +3,14 @@ land: BY
 abkuerzung: ZustV-FM
 titel: Verordnung über dienstrechtliche Zuständigkeiten im Geschäftsbereich des Bayerischen Staatsministeriums der Finanzen und für Heimat
 kurztitel: StMFH-Zuständigkeitsverordnung
-stand: Fassung gültig ab 01.01.2025
-gilt_ab: '2025-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayZustVFM
 ---
 
 # Verordnung über dienstrechtliche Zuständigkeiten im Geschäftsbereich des Bayerischen Staatsministeriums der Finanzen und für Heimat (ZustV-FM)
 
-Stand: Fassung gültig ab 01.01.2025
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayZustVFM>
 
@@ -133,7 +133,7 @@ Die Entscheidung über die Gewährung und Versagung von Jubiläumszuwendungen na
 
 (4) Die Befugnis nach Art. 60a Abs. 5 BayBesG zur Entscheidung über die Gewährung von Zuschlägen wird den in § 1 Abs. 1 genannten Behörden für die Beamtinnen und Beamten ihres Dienstbereichs übertragen.
 
-(5) Die Befugnis nach Art. 68 Abs. 2 BayBesG zur Entscheidung über die Vergabe von Leistungsbezügen wird den unmittelbaren Dienstvorgesetzten für die ihnen unterstellten Beamtinnen und Beamten einschließlich der Leiterinnen und Leiter unmittelbar nachgeordneter Behörden übertragen; bei abgeordneten Beamtinnen und Beamten ist die abordnende Dienststelle für die Vergabe von Leistungsstufen nach Art. 66 BayBesG maßgeblich.
+(5) Die Befugnis nach Art. 68 Abs. 2 BayBesG zur Entscheidung über die Vergabe von Leistungsprämien wird den unmittelbaren Dienstvorgesetzten für die ihnen unterstellten Beamtinnen und Beamten einschließlich der Leiterinnen und Leiter unmittelbar nachgeordneter Behörden übertragen.
 
 (6) Die Zuständigkeit für Entscheidungen nach Art. 75 Abs. 2 BayBesG über die Erteilung von Auflagen und die Rückforderung von unter Auflagen gewährten Anwärterbezügen wird den in § 1 Abs. 1 genannten Behörden für die Beamtinnen und Beamten ihres Dienstbereichs übertragen.
 

@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayBeamtVG
 titel: Bayerisches Beamtenversorgungsgesetz
-stand: Fassung gültig ab 01.01.2026
-gilt_ab: '2026-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBeamtVG
 ---
 
 # Bayerisches Beamtenversorgungsgesetz (BayBeamtVG)
 
-Stand: Fassung gültig ab 01.01.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBeamtVG>
 
@@ -719,14 +719,14 @@ für einen der Dauer dieser Dienste oder der Tätigkeit entsprechenden Zeitraum,
 
 |  |  |  |
 |---|---|---|
-| 1. | 30 v. H. | 181,26 €, |
-| 2. | 40 v. H. | 246,46 €, |
-| 3. | 50 v. H. | 366,93 €, |
-| 4. | 60 v. H. | 456,46 €, |
-| 5. | 70 v. H. | 626,66 €, |
-| 6. | 80 v. H. | 747,13 €, |
-| 7. | 90 v. H. | 899,65 €, |
-| 8. | 100 v. H. | 1 000,22 €. |
+| 1. | 30 v. H. | 186,37 €, |
+| 2. | 40 v. H. | 253,41 €, |
+| 3. | 50 v. H. | 377,28 €, |
+| 4. | 60 v. H. | 469,33 €, |
+| 5. | 70 v. H. | 644,33 €, |
+| 6. | 80 v. H. | 768,20 €, |
+| 7. | 90 v. H. | 925,02 €, |
+| 8. | 100 v. H. | 1 028,43 €. |
 
 ³Eine um 5 v. H. geringere Minderung der Erwerbsfähigkeit wird vom höheren Zehnergrad mit umfasst. ⁴Ein Anspruch auf Unfallausgleich besteht auch während einer Beurlaubung ohne Besoldung.
 
@@ -954,7 +954,7 @@ einen Dienstunfall mit den in Abs. 1 genannten Folgen erleidet.
 
 (3) Für die Zuordnung der Kindererziehungszeit zu einem Elternteil (§ 56 Abs. 1 Satz 1 Nr. 3 und Abs. 3 Nr. 2 und 3 des Ersten Buches Sozialgesetzbuch) gilt § 56 Abs. 2 SGB VI entsprechend.
 
-(4) ¹Der Kindererziehungszuschlag beträgt für jeden Monat der Kindererziehung 4,40 €. ²Er darf zusammen mit dem auf die Kindererziehungszeit entfallenden Anteil des Ruhegehalts das Ruhegehalt nicht übersteigen, das sich bei Berücksichtigung des Zeitraums der Kindererziehung als ruhegehaltfähige Dienstzeit für diesen Zeitraum ergeben würde.
+(4) ¹Der Kindererziehungszuschlag beträgt für jeden Monat der Kindererziehung 4,52 €. ²Er darf zusammen mit dem auf die Kindererziehungszeit entfallenden Anteil des Ruhegehalts das Ruhegehalt nicht übersteigen, das sich bei Berücksichtigung des Zeitraums der Kindererziehung als ruhegehaltfähige Dienstzeit für diesen Zeitraum ergeben würde.
 
 (5) Für Zeiten, für die kein Kindererziehungszuschlag zusteht, erhöht sich das Ruhegehalt um einen Kindererziehungsergänzungszuschlag, wenn
 
@@ -968,8 +968,8 @@ einen Dienstunfall mit den in Abs. 1 genannten Folgen erleidet.
 
 |  |  |  |
 |---|---|---|
-| 1. | im Fall des Abs. 5 Nr. 1 Buchst. a | 1,12 € |
-| 2. | im Fall des Abs. 5 Nr. 1 Buchst. b | 0,83 €. |
+| 1. | im Fall des Abs. 5 Nr. 1 Buchst. a | 1,15 € |
+| 2. | im Fall des Abs. 5 Nr. 1 Buchst. b | 0,85 €. |
 
 ²Abs. 4 Satz 2 gilt entsprechend.
 
@@ -982,7 +982,7 @@ einen Dienstunfall mit den in Abs. 1 genannten Folgen erleidet.
 <!-- norm id="art72" -->
 ##### Art. 72 Pflegezuschlag und Kinderpflegeergänzungszuschlag
 
-(1) ¹War ein Beamter oder eine Beamtin wegen nicht erwerbsmäßiger Pflege von Pflegebedürftigen nach § 3 Satz 1 Nr. 1a SGB VI versicherungspflichtig, wird für die Zeit der Pflege ein Pflegezuschlag zum Ruhegehalt in Höhe von 2,96 € für jeden Monat der Pflege gezahlt. ²Dies gilt nicht, wenn die allgemeine Wartezeit in der gesetzlichen Rentenversicherung erfüllt ist.
+(1) ¹War ein Beamter oder eine Beamtin wegen nicht erwerbsmäßiger Pflege von Pflegebedürftigen nach § 3 Satz 1 Nr. 1a SGB VI versicherungspflichtig, wird für die Zeit der Pflege ein Pflegezuschlag zum Ruhegehalt in Höhe von 3,04 € für jeden Monat der Pflege gezahlt. ²Dies gilt nicht, wenn die allgemeine Wartezeit in der gesetzlichen Rentenversicherung erfüllt ist.
 
 (2) ¹Wenn der oder die Pflegebedürftige nach Abs. 1 ein nach Art. 71 Abs. 3 zuzuordnendes Kind war, wird zusätzlich ein Kinderpflegeergänzungszuschlag in Höhe des Betrags nach Art. 71 Abs. 6 Satz 1 Nr. 1 für jeden Monat der Pflege gewährt. ²Der Kinderpflegeergänzungszuschlag wird längstens bis zur Vollendung des 18. Lebensjahres des Kindes und nicht neben Leistungen nach Art. 71 oder § 70 Abs. 3a SGB VI gewährt.
 
@@ -1016,7 +1016,7 @@ einen Dienstunfall mit den in Abs. 1 genannten Folgen erleidet.
 <!-- norm id="art74" -->
 ##### Art. 74 Kinderzuschlag zum Witwengeld
 
-(1) ¹Das Witwengeld nach Art. 36 Abs. 1 erhöht sich für jeden Monat einer nach Art. 71 Abs. 3 dem Witwer oder der Witwe zuzuordnenden Kindererziehungszeit bis zum Ablauf des Monats, in dem das Kind das dritte Lebensjahr vollendet hat, um einen Kinderzuschlag. ²Er beträgt für die ersten 36 Monate der Kindererziehungszeit 2,19 € je Monat und für jeden weiteren Monat 1,11 €. ³Satz 1 gilt nicht bei Bezügen nach Art. 36 in Verbindung mit Art. 26 Abs. 5 Satz 2.
+(1) ¹Das Witwengeld nach Art. 36 Abs. 1 erhöht sich für jeden Monat einer nach Art. 71 Abs. 3 dem Witwer oder der Witwe zuzuordnenden Kindererziehungszeit bis zum Ablauf des Monats, in dem das Kind das dritte Lebensjahr vollendet hat, um einen Kinderzuschlag. ²Er beträgt für die ersten 36 Monate der Kindererziehungszeit 2,25 € je Monat und für jeden weiteren Monat 1,14 €. ³Satz 1 gilt nicht bei Bezügen nach Art. 36 in Verbindung mit Art. 26 Abs. 5 Satz 2.
 
 (2) ¹War die Kindererziehungszeit dem oder der vor Vollendung des dritten Lebensjahres des Kindes Verstorbenen zugeordnet, erhalten Witwer und Witwen den Kinderzuschlag anteilig mindestens für die Zeit, die bis zum Ablauf des Monats, in dem das Kind das dritte Lebensjahr vollendet hat, fehlt. ²Stirbt ein Beamter oder eine Beamtin vor der Geburt des Kindes, sind der Berechnung des Kinderzuschlags 36 Kalendermonate zugrunde zu legen, wenn das Kind innerhalb von 300 Tagen nach dem Tod geboren wird. ³Ist das Kind später geboren, wird der Zuschlag erst nach Ablauf des in Art. 71 Abs. 2 Satz 1 genannten Zeitraums gewährt. ⁴Verstirbt das Kind vor der Vollendung des dritten Lebensjahres, ist der Kinderzuschlag anteilig zu gewähren.
 
@@ -1124,7 +1124,7 @@ verurteilt worden sind, verlieren mit der Rechtskraft der Entscheidung ihre Rech
 - 1\. Aufwandsentschädigungen,
 - 2\. Unfallausgleich (Art. 52),
 - 3\. steuerfreie Leistungen zur Grundpflege oder hauswirtschaftlichen Versorgung,
-- 4\. Leistungsbezüge im öffentlichen Dienst im Sinn der Art. 66 und 67 BayBesG und vergleichbare tarifliche Leistungen im öffentlichen Dienst,
+- 4\. Leistungsprämien im öffentlichen Dienst im Sinn des Art. 67 und des Art. 108 Abs. 15 BayBesG und vergleichbare tarifliche Leistungen im öffentlichen Dienst,
 - 5\. Jubiläumszuwendungen im Sinn des Art. 101 BayBG und
 - 6\. Einkünfte aus Tätigkeiten im Sinn des Art. 82 Abs. 1 Satz 1 Nr. 4 BayBG.
 
@@ -1756,10 +1756,6 @@ gelten mit den am 31. Dezember 2019 geltenden Beträgen fort; sie nehmen ab 1. J
 
 ²Der Differenzbetrag vermindert sich jeweils um den Betrag, um den sich ein daneben zustehender Orts- und Familienzuschlag erhöht. ³Der Anspruch entfällt, wenn die jeweiligen Anspruchsvoraussetzungen nach dem am 31. März 2023 geltenden Recht nicht mehr vorliegen oder der Orts- und Familienzuschlag die betragsmäßige Summe der Familienzuschläge nach dem am 31. März 2023 geltenden Recht übersteigt. ⁴Abs. 1 Satz 2 gilt entsprechend.
 
-(3) Für Beamte und Beamtinnen, die nach dem 1. Januar 2020 in den Ruhestand traten oder versetzt wurden, gilt Art. 109 Abs. 1 Satz 1 bis 3 sowie Abs. 2 Satz 1 BayBesG entsprechend mit der Maßgabe, dass für die Ermittlung des Differenzbetrages der Orts- und Familienzuschlag erst ab der Stufe 1 anzusetzen ist.
-
-(4) Für Versorgungsempfänger gilt Art. 109 Abs. 4 BayBesG entsprechend.
-
 <!-- norm id="art114h" -->
 #### Art. 114h Übergangsvorschrift aufgrund Anpassung der Lehrerbesoldung
 
@@ -1824,7 +1820,7 @@ Das Staatsministerium der Finanzen und für Heimat erlässt die zur Durchführun
 <!-- norm id="art117" -->
 ### Art. 117 Anpassung der Versorgung
 
-¹Bei Ruhestandsbeamten und Ruhestandsbeamtinnen, deren Versorgungsbezügen ein Grundgehalt der Besoldungsgruppen A 1 bis A 8 zugrunde liegt, vermindert sich das Grundgehalt um 74,89 €, wenn den ruhegehaltfähigen Bezügen die Stellenzulage nach Anlage I Besoldungsordnungen A und B Vorbemerkung Nr. 27 Abs. 1 Buchst. a oder b des Bundesbesoldungsgesetzes in der bis zum 31. Dezember 1989 geltenden Fassung bei Eintritt in den Ruhestand nicht zugrunde gelegen hat. ²Satz 1 ist entsprechend auf die Hinterbliebenenversorgung anzuwenden.
+¹Bei Ruhestandsbeamten und Ruhestandsbeamtinnen, deren Versorgungsbezügen ein Grundgehalt der Besoldungsgruppen A 1 bis A 8 zugrunde liegt, vermindert sich das Grundgehalt um 77,00 €, wenn den ruhegehaltfähigen Bezügen die Stellenzulage nach Anlage I Besoldungsordnungen A und B Vorbemerkung Nr. 27 Abs. 1 Buchst. a oder b des Bundesbesoldungsgesetzes in der bis zum 31. Dezember 1989 geltenden Fassung bei Eintritt in den Ruhestand nicht zugrunde gelegen hat. ²Satz 1 ist entsprechend auf die Hinterbliebenenversorgung anzuwenden.
 
 <!-- norm id="art118" -->
 ### Art. 118 Inkrafttreten, Außerkrafttreten

@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BoFiV
 titel: Verordnung über die Ausübung der Fischerei im Bodensee
 kurztitel: Bodenseefischereiverordnung
-stand: Fassung gültig ab 01.12.2025
-gilt_ab: '2025-12-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBoFiV
 ---
 
 # Verordnung über die Ausübung der Fischerei im Bodensee (BoFiV)
 
-Stand: Fassung gültig ab 01.12.2025
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBoFiV>
 
@@ -100,14 +100,25 @@ Auf Grund des Art. 72 Abs. 1 Satz 1 des Fischereigesetzes für Bayern (BayRS 793
 <!-- norm id="par7" -->
 ### § 7 Freitreibende Schwebsätze
 
-(1) Für das freitreibende Schwebnetz (Anhang II Nrn. 2 und 3) gelten folgende Höchst- und Mindestmaße:
+(1) Für das freitreibende Schwebnetz (Anhang II Nr. 2 und 3) gelten folgende Höchst- und Mindestmaße:
 
-- 1\. Maschenweite nach Maßgabe des Abs. 4 Satz 2 mindestens 38 mm,
+- 1\. Maschenweite nach Maßgabe des Abs. 4 Satz 2 mindestens 40 mm,
 - 2\. Netzlänge höchstens 120 m,
 - 3\. Netzhöhe höchstens 7 m,
 - 4\. Fadenstärke mindestens 0,12 mm.
 
-(2) Freitreibende Schwebsätze dürfen bis auf den Laichfischfang auf Blaufelchen nicht verwendet werden.
+(2) ¹Freitreibende Schwebsätze dürfen vom 1. Mai bis 31. August, 12.00 Uhr, verwendet werden. ²Die Schnurlänge des freitreibenden Schwebsatzes muss mindestens 15 m betragen.
+
+(3) ¹Freitreibende Schwebsätze dürfen von Dienstag bis Mittwoch gesetzt werden; sie dürfen nur während einer Nacht gesetzt bleiben. ²Vom 1. Mai bis 31. Mai dürfen die Netze frühestens um 15.00 Uhr, vom 1. Juni bis 30. August frühestens um 16.00 Uhr gesetzt werden.
+
+(4) ¹Je Patent dürfen gleichzeitig höchstens vier Netze verwendet werden, die zu einem Satz zu verbinden sind. ²Abweichend von Abs. 1 Nr. 1 müssen von
+
+- 1\. 1. Mai bis 1. Juni, 12.00 Uhr, ein Netz,
+- 2\. 1. Juni bis 1. Juli, 12.00 Uhr, zwei Netze,
+- 3\. 1. Juli bis 1. August, 12.00 Uhr, drei Netze,
+- 4\. 1. August bis 31. August, 12.00 Uhr, vier Netze,
+
+eine Mindestmaschenweite von 44 mm aufweisen.
 
 <!-- norm id="par8" -->
 ### § 8 Verankerte Schwebsätze
@@ -176,12 +187,12 @@ Auf Grund des Art. 72 Abs. 1 Satz 1 des Fischereigesetzes für Bayern (BayRS 793
 
 - 1\. Barschnetze vom 10. Februar 12.00 Uhr bis 20. April 12.00 Uhr und vom 10. Mai 12.00 Uhr bis 14. November. Barschnetze dürfen in der Zeit vom 10. Mai bis 30. September nur bis zu einer Wassertiefe von maximal 20 m gesetzt werden,
 - 2\. Rotaugennetze vom 10. Januar 12.00 Uhr bis 20. April 12.00 Uhr und vom 10. Mai 12.00 Uhr bis 15. Oktober 12.00 Uhr; abweichend von Abs. 1 Nr. 1 Buchst. b Doppelbuchst. aa dürfen ab 10. Mai 12.00 Uhr monofile Netze mit 38 bis 44 mm Maschenweite bis zu einer Wassertiefe von maximal 20 m eingesetzt werden; zusätzlich dürfen nach Genehmigung durch das Landratsamt Lindau (Bodensee) während der letzten vier Fangnächte vor Weihnachten – Weihnachtsfischerei – letzter Hebetag spätestens 23. Dezember – sechs multimonofile Rotaugennetze mit einer Maschenweite von 38 bis 44 mm verwendet werden; Genehmigung wird nur bei vorheriger Beteiligung am Felchenlaichfischfang erteilt; dabei gefangene, laichbereite Seeforellen sind an die jeweiligen Brutanstalten abzuliefern,
-- 3\. Großfischnetze, vom 1. November bis 10. Januar, 12 Uhr nur im Hohen See.
+- 3\. Großfischnetze, vom 1. November bis 10. Januar, 12.00 Uhr nur im Hohen See.
 
 (3) Ein Patentinhaber darf gleichzeitig höchstens verwenden:
 
 - 1\. insgesamt sechs Barsch- und sechs Rotaugennetze und
-- 2\. acht Großfischnetze, die vom 1. April 12:00 Uhr bis 31. Mai 12:00 Uhr nur ohne Gefährdung ausgewiesener Zanderlaichplätze gesetzt werden dürfen.
+- 2\. acht Großfischnetze, die vom 1. April 12.00 Uhr bis 31. Mai 12.00 Uhr nur ohne Gefährdung ausgewiesener Zanderlaichplätze gesetzt werden dürfen.
 
 (4) ¹Abweichend von den vorstehenden Bestimmungen können vom 10. Januar bis 31. März zum gezielten Fang von Trüschen im Hohen See höchstens sechs dreiwandige Bodennetze (Spiegelnetze – Anhang II Nr. 5a) verwendet werden. ²Jeweils zwei Spiegelnetze ersetzen ein Bodennetz. ³Für die Spiegelnetze gelten folgende Höchst- und Mindestmaße:
 
@@ -223,7 +234,7 @@ Legschnüre (Anhang II Nr. 9) dürfen während des ganzen Jahres in unbegrenzter
 <!-- norm id="par15" -->
 ### § 15 Angelgeräte
 
-(1) ¹Die Angel (Anbißstelle und Schnur mit oder ohne Rute) darf höchstens zwei Anbißstellen (Angelhaken) haben, die beim Fang mit natürlichen oder künstlichen Ködern versehen sein müssen; Kunstköder und Systeme gelten als eine Anbissstelle. ²Die Hegene darf bis zu fünf Anbissstellen (Einfachhaken) haben. ³Neben der Hegene darf gleichzeitig keine weitere Angel verwendet werden. ⁴Bei der Ausübung der Angelfischerei vom Boot aus muss an Angeln mit mehr als einer Anbissstelle die Hakenweite an Einzelhaken mindestens 6 mm betragen.
+(1) ¹Die Angel (Anbißstelle und Schnur mit oder ohne Rute) darf höchstens zwei Anbißstellen (Angelhaken) haben, die beim Fang mit natürlichen oder künstlichen Ködern versehen sein müssen; Kunstköder und Systeme gelten als eine Anbissstelle. ²Die Hegene darf bis zu fünf Anbissstellen (Einfachhaken) haben. ³Neben der Hegene darf gleichzeitig keine weitere Angel verwendet werden. ⁴Bei der Ausübung der Angelfischerei vom Boot aus muss vom 31. August, 12.00 Uhr bis 1. Mai, 12.00 Uhr an Angeln mit mehr als einer Anbissstelle die Hakenweite an Einzelhaken mindestens 6 mm betragen.
 
 (2) ¹Bei der Schleppangelfischerei dürfen von einem Boot aus insgesamt höchstens acht Anbißstellen (Angelhaken) verwendet werden, wobei nur Einfachhaken mit oder ohne Widerhaken sowie Zweifach- und Dreifachhaken ohne Widerhaken zugelassen sind; Abs. 1 Satz 1 Halbsatz 2 gilt entsprechend. ²Vom 1. November 12.00 Uhr bis 10. Januar 12.00 Uhr ist die Schleppangelfischerei untersagt. ³Von einem unter Segel fahrenden Boot aus darf die Schleppangelfischerei nicht ausgeübt werden.
 
@@ -265,22 +276,23 @@ In dem Teil des Bodensees, der zwischen dem Eisenbahndamm und der Landtorbrücke
 
 | Fischart | Schonzeit | Schonmaß |
 |---|---|---|
-| Felchen | ganzjährig | - |
+| Felchen | 31. August bis 1. Mai | – |
 | Äsche | 1. Februar bis 30. April | 35 |
-| Regenbogenforelle | - | - |
+| Regenbogenforelle | – | – |
 | Seeforelle und andere Forellen | 1. November bis 10. Januar | 60 cm |
-| Seesaibling (Rötel) | 1. November bis 31. Dezember | - |
+| Seesaibling (Rötel) | 1. November bis 31. Dezember | – |
 | Zander | 1. April bis 31. Mai | 40 cm |
-| Barsch | 20. April bis 10. Mai | - |
-| Karpfen | - | 25 cm |
-| Schleie | - | 20 cm |
-| Aal | - | 50 cm. |
+| Barsch | 20. April bis 10. Mai | – |
+| Karpfen | – | 25 cm |
+| Schleie | – | 20 cm |
+| Aal | – | 50 cm |
+| Hecht | – | –. |
 
 (2) ¹Die Schonzeiten beginnen und enden am angegebenen Tag jeweils um 12.00 Uhr. ²Als Schonmaß gilt der Abstand von der Kopfspitze bis zum Ende der zusammengelegten Schwanzflosse bzw. des Flossensaums.
 
 (3) Der Fischer muß bei der Ausübung des Fischfangs mit Angelfischergeräten, Reusen, Trappnetzen und Legschnüren geeignete Hilfsmittel zur genauen Feststellung des Schonmaßes mit sich führen.
 
-(4) ¹Mit Angelgeräten (§ 15) darf ein Fischer je Tag höchstens 30 Barsche und 5 Seesaiblinge fangen. ²Gefangene Barsche und Seesaiblinge sind anzulanden; in der Zeit vom 10. Mai bis 15. September gilt dies für Barsche erst ab einer Länge von 13 cm.
+(4) ¹Mit Angelgeräten (§ 15) darf ein Fischer je Tag höchstens 30 Barsche, drei Felchen und fünf Seesaiblinge fangen. ²Gefangene Barsche, Felchen und Seesaiblinge sind anzulanden; in der Zeit vom 10. Mai bis 15. September gilt dies für Barsche erst ab einer Länge von 13 cm.
 
 (5) Gefangene Kaulbarsche sind anzulanden.
 
@@ -296,26 +308,24 @@ Als Köderfische dürfen nur Weißfische und Kaulbarsche verwendet werden, die a
 <!-- norm id="par22" -->
 ### § 22 Massenfänge und Beifänge
 
-(1) ¹Bei Massenfängen (50 kg oder mehr je Patentinhaber und Tag) in verankerten Schwebsätzen (§ 8) und Spannsätzen (§ 9) kann das Landratsamt Lindau (Bodensee) insbesondere
+(1) ¹Bei Massenfängen von Felchen, ab 25 kg je Patentinhaber und Tag, in freitreibenden Schwebsätzen (§ 7) und Spannsätzen (§ 9) kann das Landratsamt Lindau (Bodensee) insbesondere
 
 - 1\. die zulässige Zahl der Netze verringern,
 - 2\. zusätzliche Schontage pro Woche einführen,
-- 3\. die Schnurlänge der Netze festlegen und
-- 4\. die Anpassung der Maschenweiten von Netzen und deren Verwendung anordnen.
+- 3\. die Schnurlänge der Netze festlegen,
+- 4\. die Erhöhung der Maschenweite von Netzen und deren Verwendung anordnen.
 
-²Diese Maßnahmen können miteinander verbunden werden. ³Zur Begrenzung von Massenfängen getroffene Anordnungen sind aufzuheben, wenn der Fangertrag je Schwebsatz und Tag auf 20 kg absinkt.
+²Diese Maßnahmen können miteinander verbunden werden. ³Die zur Begrenzung von Massenfängen angeordneten Maßnahmen sind aufzuheben, wenn die Fangergebnisse auf unter 10 kg je Satz und Tag absinken.
 
-(2) Bei Massenfängen von Barschen oder anderen für die fischereiliche Bewirtschaftung des Bodensees bedeutsamen Fischarten kann das Landratsamt Lindau (Bodensee) zur Sicherung des Fischbestands und der Nachhaltigkeit des Fangertrags) befristete Fangbeschränkungen verfügen.
-
-(3) ¹Den Beifang bilden alle Felchen und Fische, die vor Erreichen des Schonmaßes oder während der Schonzeit gefangen worden sind und in Spannsätzen gefangene Seeforellen. ²Um erhebliche Beifänge zu verhüten oder zu unterbinden, kann der Staatliche Fischereiaufseher (§ 27) insbesondere
+(2) ¹Den Beifang bilden alle Felchen und Fische, die vor Erreichen des Schonmaßes oder während der Schonzeit gefangen worden sind und in Spannsätzen gefangene Seeforellen. ²Um erhebliche Beifänge zu verhüten oder zu unterbinden, kann der Staatliche Fischereiaufseher (§ 27) insbesondere
 
 - 1\. die Einstellung der Fischerei im betreffenden Seebereich anordnen (Platzverweisung),
-- 2\. ein Verbot der Fischerei in Laichgebieten anordnen und
+- 2\. ein Verbot der Fischerei in Laichgebieten anordnen,
 - 3\. die Verwendung von Netzen mit bestimmten Maschenweiten anordnen, einschränken oder untersagen.
 
 ³Die Maßnahmen können miteinander verbunden werden.
 
-(4) ¹Felchenbeifänge in Barschnetzen (§ 11 Abs. 1 Nr. 1 Buchst. a) in der Zeit vom 10. Februar bis 19. April sind zu verhüten oder zu unterbinden. ²Wird im genannten Zeitraum ein Beifang von durchschnittlich 50 Felchen je Patentinhaber und Tag überschritten, ordnet das Landratsamt Lindau (Bodensee) die Ersetzung der Barschnetze durch Rotaugennetze (§ 11 Abs. 1 Nr. 1 Buchst. b) an.
+(3) ¹Felchenbeifänge in Barschnetzen (§ 11 Abs. 1 Nr. 1 Buchst. a) in der Zeit vom 31. August bis 1. Mai sind zu verhüten oder zu unterbinden. ²Wird im genannten Zeitraum ein Beifang von durchschnittlich 50 Felchen je Patentinhaber und Tag überschritten, ordnet das Landratsamt Lindau (Bodensee) die Ersetzung der Barschnetze durch Rotaugennetze (§ 11 Abs. 1 Nr. 1 Buchst. b) an.
 
 <!-- gliederung id="vierterteil" ebene="1" -->
 ## Vierter Teil Besondere Vorschriften während der Schonzeiten
@@ -380,13 +390,13 @@ Nach Art. 66 Abs. 1 Nr. 4 des Bayerischen Fischereigesetzes kann mit Geldbuße b
 - 6\. entgegen
   - a) § 20 Abs. 1, Abs. 2 Satz 1 und Abs. 6 während der Schonzeit den Fischfang auf eine geschonte Fischart ausübt,
   - b) § 20 Abs. 3 bei der Ausübung des Fischfangs keine geeigneten Hilfsmittel mit sich führt,
-  - c) § 20 Abs. 4 mehr als 30 Barsche und fünf Seesaiblinge fängt oder gefangene Barsche und Seesaiblinge nicht anlandet,
+  - c) § 20 Abs. 4 mehr als 30 Barsche, drei Felchen und fünf Seesaiblinge fängt oder gefangene Barsche, Felchen und Seesaiblinge nicht anlandet,
   - d) § 20 Abs. 5 gefangene Kaulbarsche nicht anlandet oder
   - e) § 20 Abs. 7 gefangene Fische nicht, nicht rechtzeitig oder nicht dauerhaft und unauslöschlich im Fangbuch einträgt,
 - 7\. entgegen § 21 als Köderfische nicht zugelassene Fische verwendet,
 - 8\. einer vollziehbaren Anordnung nach
-  - a) § 22 Abs. 1 Satz 1 oder Abs. 2 zur Begrenzung von Massenfängen oder
-  - b) § 22 Abs. 3 Satz 2 oder Abs. 4 Satz 2 zur Verhütung oder Unterbindung von Beifängen
+  - a) § 22 Abs. 1 Satz 1 zur Begrenzung von Massenfängen oder
+  - b) § 22 Abs. 2 Satz 2 oder Abs. 3 Satz 2 zur Verhütung oder Unterbindung von Beifängen
   zuwiderhandelt,
 - 9\. einer Vorschrift oder einer vollziehbaren Anordnung nach
   - a) § 24 über den Laichfischfang auf Blaufelchen,

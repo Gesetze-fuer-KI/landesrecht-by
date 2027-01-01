@@ -3,14 +3,14 @@ land: BY
 abkuerzung: BayNatSchG
 titel: Gesetz über den Schutz der Natur, die Pflege der Landschaft und die Erholung in der freien Natur
 kurztitel: Bayerisches Naturschutzgesetz
-stand: Fassung gültig ab 01.04.2026
-gilt_ab: '2026-04-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayNatSchG
 ---
 
 # Gesetz über den Schutz der Natur, die Pflege der Landschaft und die Erholung in der freien Natur (BayNatSchG)
 
-Stand: Fassung gültig ab 01.04.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayNatSchG>
 
@@ -49,31 +49,39 @@ Der Landtag des Freistaates Bayern hat das folgende Gesetz beschlossen, das hier
 
 (1) Bei Maßnahmen des Naturschutzes und der Landschaftspflege ist die besondere Bedeutung einer natur- und landschaftsverträglichen Land-, Forst- und Fischereiwirtschaft für die Erhaltung der Kultur- und Erholungslandschaft zu berücksichtigen.
 
-(2) ¹Die Land- und Fischereiwirtschaft hat im Rahmen der guten fachlichen Praxis die Anforderungen der für sie geltenden Vorschriften, des § 17 Abs. 2 des Bundes-Bodenschutzgesetzes (BBodSchG), der sonstigen Vorschriften des Bundesnaturschutzgesetzes und dieses Gesetzes zu beachten. ²Die Forstwirtschaft hat die Vorschriften des Waldgesetzes für Bayern und die sonstigen für sie geltenden Regelungen zu beachten, wobei im Staatswald das vorrangige Ziel zu verfolgen ist, die biologische Vielfalt des Waldes zu erhalten oder zu erreichen. ³Dabei sollen die Nutz-, Schutz- und Erholungsfunktionen der Wälder erhalten bleiben.
+(2) ¹Die Land- und Fischereiwirtschaft hat im Rahmen der guten fachlichen Praxis die Anforderungen der für sie geltenden Vorschriften, des § 17 Abs. 2 des Bundes-Bodenschutzgesetzes (BBodSchG), der sonstigen Vorschriften des Bundesnaturschutzgesetzes und dieses Gesetzes zu beachten. ²Die Forstwirtschaft hat die Vorschriften des Bayerischen Waldgesetzes (BayWaldG) und die sonstigen für sie geltenden Regelungen zu beachten, wobei im Staatswald das vorrangige Ziel zu verfolgen ist, die biologische Vielfalt des Waldes zu erhalten oder zu erreichen. ³Dabei sollen die Nutz-, Schutz- und Erholungsfunktionen der Wälder erhalten bleiben.
 
-(3) ¹Auf erosionsgefährdeten Hängen, in Überschwemmungsgebieten, auf Standorten mit hohem Grundwasserstand sowie auf Moorstandorten soll Grünland erhalten bleiben. ²Dazu sollen vorrangig vertragliche Vereinbarungen und Förderprogramme genutzt werden. ³§ 17 Abs. 8 BNatSchG gilt entsprechend.
+(3) ¹Auf erosionsgefährdeten Hängen, in Überschwemmungsgebieten sowie in Feuchtgebieten und Mooren im Sinne des § 11 der GAP-Konditionalitäten-Verordnung (GAPKondV) in Verbindung mit § 9 der Verordnung zur Umsetzung der Gemeinsamen Agrarpolitik (BayGAPV) darf Dauergrünland im Sinne von § 7 der GAP-Direktzahlungen-Verordnung (GAPDZV) bei der landwirtschaftlichen Nutzung nur umgewandelt werden, wenn die Beeinträchtigungen dieser Schutzgüter ausgeglichen werden. ²Satz 1 gilt nicht für Dauergrünland, das
+
+- 1\. ab dem 1. Januar 2021 neu entstanden ist oder
+- 2\. während der Laufzeit der Teilnahme an öffentlichen Programmen zur Bewirtschaftungsbeschränkung oder aufgrund der Einhaltung agrarförderrechtlicher Vorgaben entstanden ist, soweit dieses innerhalb einer Frist von fünfzehn Jahren nach Beendigung der Teilnahme an den öffentlichen Programmen oder dem Unterliegen unter agrarförderrechtlichen Vorgaben wieder einer land-, forst- und fischereiwirtschaftlichen Bodennutzung zugeführt wird.
+
+³Die Umwandlung nach Satz 1 bedarf der Erlaubnis durch die untere Naturschutzbehörde, sofern sie keiner förderrechtlichen Genehmigung bedarf. ⁴Die Umwandlung von Grünland stellt in der Regel keinen Eingriff in Natur und Landschaft im Sinne des § 14 Abs. 1 BNatSchG dar, ausgenommen Dauergrünland, das bei der Umwandlung den Ausgleichsverpflichtungen nach Satz 1 unterliegt. ⁵Zur Erhaltung von Dauergrünland sollen vorrangig vertragliche Vereinbarungen und Förderprogramme genutzt werden.
 
 (4) ¹Bei der landwirtschaftlichen Nutzung ist es verboten
 
-- 1\. Dauergrünland und Dauergrünlandbrachen umzuwandeln; davon unberührt bleibt die Umwandlung von Dauergrünland oder Dauergrünlandbrachen, die ab dem 1. Januar 2021 im Sinn des § 6 Satz 1 des GAP-Konditionalitäten-Gesetzes neu entstanden sind,
-- 2\. den Grundwasserstand in Nass- und Feuchtgrünland sowie -brachen und auf Moor- und Anmoorstandorten abzusenken, davon unberührt bleiben bestehende Absenkungs- und Drainagemaßnahmen,
-- 3\. Feldgehölze, Hecken, Säume, Baumreihen, Lesesteinhaufen, Natursteinmauern, natürliche Totholzansammlungen, Feldraine und Kleingewässer als naturbetonte Strukturelemente der Feldflur zu beeinträchtigen; eine solche Beeinträchtigung ist jede Schädigung oder Minderung der Substanz dieser Elemente, insbesondere das Unterpflügen oder Verfüllen; unberührt von diesem Verbot bleiben gewerbliche Anpflanzungen im Rahmen des Gartenbaus,
-- 4\. Dauergrünlandpflegemaßnahmen durch umbrechende Verfahren wie Pflügen oder umbruchlose Verfahren wie Drill-, Schlitzoder Übersaat auf landwirtschaftlich genutzten Flächen, die als gesetzliche Biotope nach § 30 Abs. 2 Nr. 2 BNatSchG sowie nach Art. 23 Abs. 1 eingestuft sind, durchzuführen,
-- 5\. bei der Mahd auf Grünlandflächen ab 1 Hektar von außen nach innen zu mähen, davon unberührt bleibt stark hängiges Gelände,
-- 6\. ab dem Jahr 2020 auf 10 % der Grünlandflächen der Landesfläche Bayerns die erste Mahd vor dem 15. Juni durchzuführen,
-- 7\. ab dem Jahr 2020 Grünlandflächen nach dem 15. März zu walzen und
-- 8\. ab dem 1. Januar 2022 auf Dauergrünlandflächen flächenhaft Pflanzenschutzmittel einzusetzen.
+- 1\. den Grundwasserstand in Nass- und Feuchtgrünland sowie -brachen und in Feuchtgebieten und Mooren im Sinne des § 11 GAPKondV in Verbindung mit § 9 BayGAPV abzusenken, davon unberührt bleiben bestehende Absenkungs- und Drainagemaßnahmen,
+- 2\. Feldgehölze, Hecken, Säume, Baumreihen, Lesesteinhaufen, Natursteinmauern, natürliche Totholzansammlungen, Feldraine und Kleingewässer als naturbetonte Strukturelemente der Feldflur zu beeinträchtigen; eine solche Beeinträchtigung ist jede Schädigung oder Minderung der Substanz dieser Elemente, insbesondere das Unterpflügen oder Verfüllen; unberührt von diesem Verbot bleiben gewerbliche Anpflanzungen im Rahmen des Gartenbaus,
+- 3\. Dauergrünlandpflegemaßnahmen durch umbrechende Verfahren wie Pflügen oder umbruchlose Verfahren wie Drill-, Schlitzoder Übersaat auf landwirtschaftlich genutzten Flächen, die als gesetzliche Biotope nach § 30 Abs. 2 Nr. 2 BNatSchG sowie nach Art. 23 Abs. 1 eingestuft sind, durchzuführen,
+- 4\. ab dem Jahr 2020 auf 10 % der Grünlandflächen der Landesfläche Bayerns die erste Mahd vor dem 15. Juni durchzuführen,
+- 5\. auf Grünlandflächen innerhalb der Wiesenbrüterkulisse im Zeitraum vom 15. März bis zum ersten Schnitt Gelege zerstörende Bewirtschaftungsmaßnahmen vorzunehmen und
+- 6\. ab dem 1. Januar 2022 auf Dauergrünlandflächen flächenhaft Pflanzenschutzmittel einzusetzen.
 
-²Dauergrünland im Sinne dieses Gesetzes sind alle auf natürliche Weise entstandenen Grünlandflächen sowie angelegte und dauerhaft als Wiese, Mähweide oder Weide genutzte Grünlandflächen und deren Brachen. ³Nicht auf Dauer angelegte Ackerfutterflächen sind kein Dauergrünland im Sinne dieses Gesetzes. ⁴Das in Satz 1 Nr. 6 für den Grünlandanteil der Landesfläche Bayerns insgesamt geregelte Schutzziel soll nach Maßgabe der verfügbaren Haushaltsmittel im Rahmen von vertraglichen Vereinbarungen oder der Teilnahme an Förderprogrammen auf Flächen einzelner Betriebe in allen Landesteilen umgesetzt werden.
+²Das in Satz 1 Nr. 4 für den Grünlandanteil der Landesfläche Bayerns insgesamt geregelte Schutzziel soll nach Maßgabe der verfügbaren Haushaltsmittel im Rahmen von vertraglichen Vereinbarungen oder der Teilnahme an Förderprogrammen auf Flächen einzelner Betriebe in allen Landesteilen umgesetzt werden. ³Die höheren Naturschutzbehörden legen auf Grundlage von geeigneten Nachweisen der relevanten Wiesenbrüterarten Uferschnepfe, Rotschenkel, Brachvogel, Bekassine, Kiebitz, Wachtelkönig, Wiesenpieper, Braunkehlchen und Grauammer Grünlandflächen als Wiesenbrüterkulisse durch Rechtsverordnung fest, wenn gesicherte Artnachweise für Brut- oder Revierpaare vorliegen oder wenn die Grünlandflächen über ein hohes Wiederbesiedlungspotenzial verfügen.
 
-(5) ¹Von dem Verbot des Abs. 4 Nr. 1 sind auf Antrag Ausnahmen zuzulassen, wenn die Beeinträchtigungen ausgeglichen werden. ² Von den Verboten des Abs. 4 Nrn. 2 bis 4 können auf Antrag Ausnahmen zugelassen werden, wenn die Beeinträchtigungen ausgeglichen oder ersetzt werden. ³Für die punktuelle Beseitigung giftiger, invasiver oder bei vermehrtem Auftreten für die Grünlandnutzung problematischen Pflanzenarten können von dem Verbot des Abs. 4 Nr. 8 auf Antrag Ausnahmen zugelassen werden.
+(5) ¹ Von den Verboten des Abs. 4 Satz 1 Nr. 1 bis 3 können auf Antrag Ausnahmen zugelassen werden, wenn die Beeinträchtigungen ausgeglichen oder ersetzt werden. ²Für die punktuelle Beseitigung giftiger, invasiver oder bei vermehrtem Auftreten für die Grünlandnutzung problematischen Pflanzenarten können von dem Verbot des Abs. 4 Satz 1 Nr. 7 auf Antrag Ausnahmen zugelassen werden.
 
-(6) ¹Soweit auf Grund der örtlichen Witterungsverhältnisse voraussichtlich in einer erheblichen Zahl von Fällen die Voraussetzungen für die Erteilung einer Befreiung nach § 67 Abs. 1 Satz 1 BNatSchG gegeben wären, kann die Staatsregierung durch Rechtsverordnung gebietsbezogen gestatten, durch Allgemeinverfügung einen späteren als den in Abs. 4 Satz 1 Nr. 7 genannten Zeitpunkt zu bestimmen, ab dem Grünflächen nicht mehr gewalzt werden dürfen. ²Zuständig für den Erlass der Allgemeinverfügung sind die Regierungen. ³Hinsichtlich des Prüfungsmaßstabs gilt Satz 1 entsprechend.
-
-(7) Die Beseitigung von Unwetter-, Wild- und Weideschäden bleibt von den Verboten des Abs. 4 Satz 1 Nr. 4 und 7 unberührt.
+(6) Die Beseitigung von Unwetter-, Wild- und Weideschäden bleibt von den Verboten des Abs. 4 Satz 1 Nr. 3 und 6 unberührt.
 
 <!-- norm id="art3a" -->
-### Art. 3a (aufgehoben)
+### Art. 3a Moorschutz
+
+¹Für Maßnahmen zur Wiederherstellung und Wiedervernässung entwässerter Feuchtgebiete und Moore im Sinne des § 11 GAPKondV in Verbindung mit § 9 BayGAPV, insbesondere zur Umsetzung der Verordnung (EU) 2024/1991, sollen vorrangig vertragliche Vereinbarungen, Maßnahmen der ländlichen Entwicklung, Förderprogramme und Klimazertifikate genutzt werden. ²Dem Freistaat Bayern kommt bei der Bewirtschaftung seiner Feuchtgebiete und Moore auch im Hinblick auf die Ziele des Naturschutzes eine Vorbildfunktion zu. ³Art. 3 Abs. 3 Satz 2 des Bayerischen Klimaschutzgesetzes (BayKlimaG) gilt entsprechend.
+
+<!-- norm id="art3b" -->
+### Art. 3b Nutzung vorhandener naturschutzfachlicher Daten (zu § 6 BNatSchG)
+
+¹Die Naturschutzbehörden übermitteln dem Landesamt für Umwelt die im Rahmen einer artenschutzrechtlichen Prüfung oder einer Umweltprüfung selbst oder durch Dritte ab dem 1. Januar 2027 erhobenen Daten zu Tieren und Pflanzen, wenn diese bei ihnen in einem maschinenlesbaren Tabellen- oder Geodatenformat vorhanden sind oder für sie bereitgehalten werden. ²Die Übermittlung soll innerhalb von drei Monaten nach Erhebung oder Eingang der Daten erfolgen. ³Vor dem 1. Januar 2027 erhobene Daten zu Tieren und Pflanzen können an das Landesamt für Umwelt in einem maschinenlesbaren Tabellen- oder Geodatenformat übermittelt werden. ⁴Soweit bei einem Verfahren keine Beteiligung der Naturschutzbehörden vorgesehen ist, gelten die Sätze 1 bis 3 für die Genehmigungsbehörden und öffentlichen Planungsträger. ⁵Das Landesamt für Umwelt führt die Daten zum Zwecke der Beobachtung von Natur und Landschaft nach § 6 BNatSchG, der Beurteilung von artenschutzrechtlichen Verboten und zur kooperativen Umsetzung natur- und artenschutzfachlicher Ziele zusammen.
 
 <!-- gliederung id="teil2" ebene="1" -->
 ## Teil 2 Landschaftsplanung, Landschaftspflege und allgemeiner Schutz von Natur und Landschaft
@@ -145,7 +153,7 @@ Zur kooperativen Umsetzung natur- und artenschutzschutzfachlicher Ziele im Priva
 
 (3) Auf Antrag des Verursachers eines Eingriffs wird ein Genehmigungsverfahren nach § 17 Abs. 3 BNatSchG durchgeführt.
 
-(4) ¹Die land-, forst- und fischereiwirtschaftliche Bodennutzung ist ordnungsgemäß und nicht als Eingriff anzusehen, soweit dabei die Ziele des Naturschutzes und der Landschaftspflege berücksichtigt werden. ²Die den in Art. 3 Abs. 2 genannten Anforderungen sowie den Regeln der guten fachlichen Praxis, die sich aus dem Recht der Land-, Forst- und Fischereiwirtschaft und § 17 Abs. 2 BBodSchG ergeben, entsprechende land-, forst- und fischereiwirtschaftliche Bodennutzung widerspricht in der Regel nicht den in Satz 1 genannten Zielen. ³Als ordnungsgemäß gilt die nach dem Waldgesetz für Bayern zulässige und vorgeschriebene Waldbewirtschaftung.
+(4) ¹Die land-, forst- und fischereiwirtschaftliche Bodennutzung ist ordnungsgemäß und nicht als Eingriff anzusehen, soweit dabei die Ziele des Naturschutzes und der Landschaftspflege berücksichtigt werden. ²Die den in Art. 3 Abs. 2 genannten Anforderungen sowie den Regeln der guten fachlichen Praxis, die sich aus dem Recht der Land-, Forst- und Fischereiwirtschaft und § 17 Abs. 2 BBodSchG ergeben, entsprechende land-, forst- und fischereiwirtschaftliche Bodennutzung widerspricht in der Regel nicht den in Satz 1 genannten Zielen. ³Als ordnungsgemäß gilt die nach dem Bayerischen Waldgesetz zulässige und vorgeschriebene Waldbewirtschaftung.
 
 (5) Nicht als Eingriff gilt die Wiederaufnahme einer land-, forst- und fischereiwirtschaftlichen Bodennutzung, wenn sie zeitweise eingeschränkt oder unterbrochen war
 
@@ -153,9 +161,9 @@ Zur kooperativen Umsetzung natur- und artenschutzschutzfachlicher Ziele im Priva
 - 2\. auf Grund der Durchführung von vorgezogenen Kompensationsmaßnahmen, die vorgezogene Maßnahme aber nicht für eine Kompensation in Anspruch genommen wird.
 
 <!-- norm id="art7" -->
-### Art. 7 Ausgleichsmaßnahmen, Ersatzzahlungen
+### Art. 7 Ausgleichsmaßnahmen, Ersatzmaßnahmen, Ersatzzahlungen (Art. 7 Satz 2 abweichend von § 15 Abs. 2 Satz 3 BNatSchG)
 
-¹Ausgleichsmaßnahmen im Sinne des § 15 BNatSchG sollen im Sinne der Artenvielfalt festgelegt werden, wobei insbesondere auch auf die Förderung alter Kultursorten geachtet werden soll. ²Ersatzzahlungen im Sinn des § 15 Abs. 6 BNatSchG sind an den Bayerischen Naturschutzfonds zu entrichten und von diesem im Bereich der vom Eingriff räumlich betroffenen unteren Naturschutzbehörde nach deren näherer Bestimmung für Maßnahmen des Naturschutzes und der Landschaftspflege zu verwenden. ³Eine Verwendung in anderen Bereichen ist möglich, wenn die betroffenen unteren Naturschutzbehörden ihr Einvernehmen erteilt haben oder nach Bestimmung der obersten Naturschutzbehörde, sofern Mittel nach zwei Jahren nicht für konkrete Maßnahmen verwendet worden sind.
+¹Ausgleichsmaßnahmen im Sinne des § 15 BNatSchG sollen im Sinne der Artenvielfalt festgelegt werden, wobei insbesondere auch auf die Förderung alter Kultursorten geachtet werden soll. ²Eine Ersatzmaßnahme gilt auch dann als im betroffenen Naturraum gelegen, wenn sie auf dem Gebiet der von dem Eingriff betroffenen Gemeinde oder in dem nächstgelegenen benachbarten Naturraum dritter Ordnung durchgeführt wird. ³Ersatzzahlungen im Sinn des § 15 Abs. 6 BNatSchG sind an den Bayerischen Naturschutzfonds zu entrichten und von diesem im Bereich der vom Eingriff räumlich betroffenen unteren Naturschutzbehörde nach deren näherer Bestimmung für Maßnahmen des Naturschutzes und der Landschaftspflege zu verwenden. ⁴Eine Verwendung in anderen Bereichen ist möglich, wenn die betroffenen unteren Naturschutzbehörden ihr Einvernehmen erteilt haben oder nach Bestimmung der obersten Naturschutzbehörde, sofern Mittel nach zwei Jahren nicht für konkrete Maßnahmen verwendet worden sind.
 
 <!-- norm id="art8" -->
 ### Art. 8 Kompensationsmaßnahmen (Art. 8 Abs. 1 Satz 2 abweichend von § 14 Abs. 3 BNatSchG; Art. 8 Abs. 3 abweichend von § 15 Abs. 7 und 8 BNatSchG)
@@ -186,7 +194,7 @@ Zur kooperativen Umsetzung natur- und artenschutzschutzfachlicher Ziele im Priva
 - 1\. der durch die Erweiterung hinzukommende Teil für sich betrachtet oder
 - 2\. das durch die Änderung oder Erweiterung entstehende Vorhaben bei einheitlicher Betrachtung erstmals die in Satz 1 genannten Schwellenwerte erfüllt.
 
-³Im Fall des Satzes 2 Nr. 2 ist dem geänderten oder erweiterten Vorhaben derjenige Teil des Bestands nicht mehr zuzurechnen, der früher als zwei Jahre vor Eingang des Antrags auf Zulassung des Änderungs- oder Erweiterungsvorhabens bei der zuständigen Behörde in Betrieb genommen worden ist.
+³Im Fall des Satzes 2 Nr. 2 ist dem geänderten oder erweiterten Vorhaben derjenige Teil des Bestands nicht mehr zuzurechnen, der früher als zwei Jahre vor Eingang des Antrags auf Zulassung des Änderungs- oder Erweiterungsvorhabens bei der zuständigen Behörde in Betrieb genommen worden ist. ⁴Bei der Ermittlung der Fläche im Sinne des Satzes 1 oder des Satzes 2 sind einzelne Flächen zusammenzurechnen, wenn sie in einem engen Zusammenhang gemäß § 10 Abs. 4 Satz 2 des Gesetzes über die Umweltverträglichkeitsprüfung (UVPG) stehen.
 
 <!-- norm id="art11" -->
 ### Art. 11 Zuständigkeit für die Eingriffsregelung
@@ -198,7 +206,7 @@ Zur kooperativen Umsetzung natur- und artenschutzschutzfachlicher Ziele im Priva
 <!-- norm id="art11a" -->
 ### Art. 11a Himmelstrahler und Beleuchtungsanlagen
 
-¹Eingriffe in die Insektenfauna durch künstliche Beleuchtung im Außenbereich sind zu vermeiden. ²Himmelstrahler und Einrichtungen mit ähnlicher Wirkung sind unzulässig. ³Beim Aufstellen von Beleuchtungsanlagen im Außenbereich müssen die Auswirkungen auf die Insektenfauna, insbesondere deren Beeinträchtigung und Schädigung, überprüft und die Ziele des Artenschutzes berücksichtigt werden. ⁴Beleuchtungen in unmittelbarer Nähe von geschützten Landschaftsbestandteilen und Biotopen sind nur in Ausnahmefällen von der zuständigen Behörde oder mit deren Einvernehmen zu genehmigen.
+¹Eingriffe in die Insektenfauna durch künstliche Beleuchtung im Außenbereich sind zu vermeiden. ²Beim Aufstellen von Beleuchtungsanlagen im Außenbereich müssen die Auswirkungen auf die Insektenfauna, insbesondere deren Beeinträchtigung und Schädigung, überprüft und die Ziele des Artenschutzes berücksichtigt werden. ³Beleuchtungen in unmittelbarer Nähe von geschützten Landschaftsbestandteilen und Biotopen sind nur in Ausnahmefällen von der zuständigen Behörde oder mit deren Einvernehmen zu genehmigen. ⁴Besondere Vorschriften für die Neuerrichtung von Beleuchtungen an Straßen und Wegen sowie von beleuchteten oder lichtemittierenden Werbeanlagen in Naturschutzgebieten, Nationalparken und den Kern- und Pflegezonen von Biosphärenreservaten bleiben unberührt.
 
 <!-- norm id="art11b" -->
 ### Art. 11b Gentechnikanbauverbot
@@ -243,7 +251,7 @@ Nationalparke sollen ergänzend zu § 24 Abs. 1 Nr. 1 BNatSchG eine Mindestfläc
 
 (1) Großräumige, der naturräumlichen Gliederung entsprechende Gebiete von in der Regel mindestens 20 000 ha Fläche, die
 
-- 1\. überwiegend als Landschaftsschutzgebiete oder Naturschutzgebiete festgesetzt sind,
+- 1\. überwiegend als Landschaftsschutzgebiete, Naturschutzgebiete oder als Natura 2000-Gebiete festgesetzt sind,
 - 2\. sich wegen ihrer landschaftlichen Voraussetzungen für umweltverträgliche Erholungsformen besonders eignen,
 - 3\. der Erhaltung, Entwicklung oder Wiederherstellung einer durch vielfältige Nutzungsformen geprägten Landschaft und ihrer Arten- und Biotopvielfalt dienen und in denen zu diesem Zweck eine dauerhaft umweltgerechte Landnutzung angestrebt wird,
 - 4\. besonders dazu geeignet sind, eine nachhaltige Regionalentwicklung zu fördern und
@@ -264,7 +272,7 @@ können von der obersten Naturschutzbehörde zu Naturparken erklärt werden.
 - 4\. Bodensenken im Außenbereich im Sinne des § 35 des Baugesetzbuches zu verfüllen,
 - 5\. Alleen an öffentlichen oder privaten Verkehrsflächen und Wirtschaftswegen zu beseitigen, beschädigen oder auf sonstige Weise erheblich zu beeinträchtigen.
 
-²Das Verbot nach Satz 1 Nr. 1 gilt nicht für
+²Die Verbote nach Satz 1 Nr. 1 und 5 gelten nicht für
 
 - 1\. die ordnungsgemäße Nutzung und Pflege im Zeitraum vom 1. Oktober bis 28. Februar, die den Bestand erhält,
 - 2\. schonende Form- und Pflegeschnitte zur Beseitigung des Zuwachses,
@@ -298,15 +306,13 @@ können von der obersten Naturschutzbehörde zu Naturparken erklärt werden.
 
 ³Für die Auswahl von Flächen hat der funktionale Zusammenhang innerhalb des Biotopverbunds besonderes Gewicht. ⁴Zur Umsetzung sollen unter anderem entlang von Gewässern, Waldrändern und Verkehrswegen Vernetzungskorridore geschaffen werden. ⁵Die Umsetzung erfolgt im Wege kooperativer Maßnahmen. ⁶Das Arten- und Biotopschutzprogramm unterliegt als Fachkonzept der ständigen Fortentwicklung. ⁷Die Verwirklichung der Ziele und Maßnahmen des Arten- und Biotopschutzprogramms erfolgt insbesondere in Biotopverbundprojekten.
 
-(3) Zur Renaturierung von Mooren sowie für eine moorverträgliche land- und forstwirtschaftliche Nutzung erstellt die oberste Naturschutzbehörde im Einvernehmen mit dem Staatsministerium für Ernährung, Landwirtschaft, Forsten und Tourismus einen Fachplan Moore und schreibt diesen bei Bedarf fort.
-
 <!-- gliederung id="teil4" ebene="1" -->
 ## Teil 4 Schutz des Europäischen ökologischen Netzes „Natura 2000“, gesetzlicher Schutz von Biotopen
 
 <!-- norm id="art20" -->
 ### Art. 20 Auswahl und Festlegung von Natura 2000-Gebieten; besonderer Schutz der Gebiete (Art. 20 Abs. 2 abweichend von § 32 Abs. 4 BNatSchG)
 
-(1) ¹Die Staatsregierung wählt die Natura 2000-Gebiete unter Beteiligung der Betroffenen aus. ²Die oberste Naturschutzbehörde wird ermächtigt, die Natura 2000-Gebiete sowie die Gebietsbegrenzungen und die Erhaltungsziele dieser Gebiete durch Rechtsverordnung festzulegen; die Rechtsverordnung ergeht im Einvernehmen mit den Staatsministerien für Wohnen, Bau und Verkehr sowie für Ernährung, Landwirtschaft, Forsten und Tourismus.
+(1) ¹Die Staatsregierung wählt die Natura 2000-Gebiete unter Beteiligung der Betroffenen aus. ²Die oberste Naturschutzbehörde wird ermächtigt, die Natura 2000-Gebiete sowie die Gebietsbegrenzungen und die Erhaltungsziele dieser Gebiete durch Rechtsverordnung festzulegen; die Rechtsverordnung ergeht im Einvernehmen mit den Staatsministerien für Wohnen, Bau und Verkehr, für Wirtschaft, Landesentwicklung und Energie sowie für Ernährung, Landwirtschaft, Forsten und Tourismus.
 
 (2) Die Unterschutzstellung nach § 32 Abs. 4 BNatSchG kann auch dann unterbleiben, wenn Maßnahmen auf Grund von Förderprogrammen einen gleichwertigen Schutz gewährleisten.
 
@@ -332,6 +338,15 @@ sind § 34 Abs. 1 und 2 BNatSchG entsprechend anzuwenden; im Fall der Nr. 2 gilt
 (4) Die Verträglichkeitsprüfung erfolgt durch die verfahrensführende Behörde im Benehmen mit der Naturschutzbehörde der vergleichbaren Verwaltungsstufe.
 
 (5) Zuständige Behörde nach § 34 Abs. 4 Satz 2 und Abs. 5 Satz 2 BNatSchG ist die oberste Naturschutzbehörde.
+
+(6) ¹Zuständig für die Erstellung und Fortschreibung der Bewirtschaftungspläne im Sinne des § 32 Abs. 5 BNatSchG ist
+
+- 1\. die untere Forstbehörde im Benehmen mit der höheren Naturschutzbehörde, wenn das Natura 2000-Gebiet ausschließlich aus Wald und gleichgestellten Flächen im Sinne des Art. 2 BayWaldG oder aus Waldlebensraumtypen, die kein Wald gemäß Art. 2 BayWaldG sind, besteht,
+- 2\. die untere Forstbehörde im Einvernehmen mit der höheren Naturschutzbehörde, wenn das Natura 2000-Gebiet überwiegend aus Wald und gleichgestellten Flächen oder aus Waldlebensraumtypen nach Nr. 1 besteht,
+- 3\. die höhere Naturschutzbehörde im Einvernehmen mit der unteren Forstbehörde, wenn das Natura 2000-Gebiet zur Hälfte oder weniger aus Wald und gleichgestellten Flächen oder aus Waldlebensraumtypen nach Nr. 1 besteht,
+- 4\. im Übrigen die höhere Naturschutzbehörde.
+
+²Für die Durchführung der Bewirtschaftungspläne sind auf den dort festgelegten Flächen mit Wald oder Waldlebensraumtypen die unteren Forstbehörden und auf den übrigen Flächen einschließlich im Wald liegender Offenlandlebensraumtypen die unteren Naturschutzbehörden zuständig. ³Sind keine Flächen mit Wald oder Waldlebensraumtypen festgelegt, ist die untere Naturschutzbehörde zuständig, ansonsten ergeht die Entscheidung nach Satz 2 im gegenseitigen Benehmen. ⁴Die höhere Naturschutzbehörde und die untere Forstbehörde können im Einzelfall eine von Satz 1, die untere Naturschutzbehörde und die untere Forstbehörde im Einzelfall eine von Satz 2 abweichende Aufgabenverteilung vereinbaren.
 
 <!-- norm id="art23" -->
 ### Art. 23 Gesetzlich geschützte Biotope (Art. 23 Abs. 2 abweichend von § 30 Abs. 2, 3 und 5 BNatSchG, Art. 23 Abs. 3 abweichend von §§ 30 Abs. 3, 67 Abs. 1 BNatSchG, Art. 23 Abs. 4 abweichend von §§ 30 Abs. 3, 67 Abs. 1 BNatSchG)
@@ -360,11 +375,11 @@ sind § 34 Abs. 1 und 2 BNatSchG entsprechend anzuwenden; im Fall der Nr. 2 gilt
 
 (3) ¹Für eine Maßnahme kann auf Antrag eine Ausnahme zugelassen werden, wenn die Beeinträchtigungen ausgeglichen werden können oder wenn die Maßnahme aus Gründen des überwiegenden öffentlichen Interesses notwendig ist. ²Die Entscheidung über die Ausnahme wird durch eine nach anderen Vorschriften erforderliche behördliche Gestattung ersetzt; diese Entscheidung wird im Benehmen mit der zuständigen Naturschutzbehörde getroffen.
 
-(4) ¹Abweichend von § 30 Abs. 3 und § 67 Abs. 1 BNatSchG bedürfen Maßnahmen auf Grund der öffentlich-rechtlichen Verpflichtung zur Unterhaltung der Gewässer keiner behördlichen Ausnahme- oder Befreiungsentscheidung vom Verbot des § 30 Abs. 2 Satz 1 BNatSchG. ²Sie dürfen nur unter den Voraussetzungen des Art. 23 Abs. 3 Satz 1 oder des § 67 Abs. 1 BNatSchG durchgeführt werden.
+(4) ¹Abweichend von § 30 Abs. 3 und § 67 Abs. 1 BNatSchG bedürfen Maßnahmen auf Grund der öffentlich-rechtlichen Verpflichtung zur Unterhaltung der Gewässer sowie Maßnahmen der staatlichen Bauämter auf Grund der öffentlich-rechtlichen Verpflichtung zur Unterhaltung der Straßen keiner behördlichen Ausnahme- oder Befreiungsentscheidung vom Verbot des § 30 Abs. 2 Satz 1 BNatSchG. ²Sie dürfen nur unter den Voraussetzungen des Art. 23 Abs. 3 Satz 1 oder des § 67 Abs. 1 BNatSchG durchgeführt werden.
 
-(5) Die Sicherung von Brut-, Nahrungs- und Aufzuchtsbiotopen des Großen Brachvogels, der Uferschnepfe, des Rotschenkels, der Bekassine, des Weißstorchs, des Kiebitzes, des Braunkehlchens oder des Wachtelkönigs in feuchten Wirtschaftswiesen und -weiden (Wiesenbrütergebiete) soll in geeigneter Weise, insbesondere durch privatrechtliche Vereinbarungen, angestrebt werden.
+(5) Die Sicherung von Brut-, Nahrungs- und Aufzuchtsbiotopen des Großen Brachvogels, der Uferschnepfe, des Rotschenkels, der Bekassine, des Weißstorchs, des Kiebitzes, des Braunkehlchens oder des Wachtelkönigs in feuchten Wirtschaftswiesen und -weiden soll in geeigneter Weise, insbesondere durch privatrechtliche Vereinbarungen, angestrebt werden.
 
-(6) ¹Für Handlungen nach § 30 Abs. 2 BNatSchG, die der Verwendung der Biotope zu intensiver landwirtschaftlicher Nutzung dienen, richtet sich die Umweltverträglichkeitsprüfung nach den Vorschriften des Gesetzes über die Umweltverträglichkeitsprüfung (UVPG). ²Abweichend von Nr. 17.3.3 der Anlage 1 zum UVPG findet eine standortbezogene Vorprüfung nicht statt.
+(6) ¹Für Handlungen nach § 30 Abs. 2 BNatSchG, die der Verwendung der Biotope zu intensiver landwirtschaftlicher Nutzung dienen, richtet sich die Umweltverträglichkeitsprüfung nach den Vorschriften des Gesetzes über die Umweltverträglichkeitsprüfung. ²Abweichend von Nr. 17.3.3 der Anlage 1 zum UVPG findet eine standortbezogene Vorprüfung nicht statt.
 
 <!-- norm id="art23a" -->
 ### Art. 23a Verbot von Pestiziden
@@ -377,7 +392,7 @@ sind § 34 Abs. 1 und 2 BNatSchG entsprechend anzuwenden; im Fall der Nr. 2 gilt
 <!-- norm id="art24" -->
 ### Art. 24 Zoos
 
-¹Die Genehmigung zur Errichtung, Erweiterung, wesentlichen Änderung und zum Betrieb eines Zoos nach § 42 Abs. 2 BNatSchG schließt die Erlaubnis nach § 11 Abs. 1 Satz 1 Nrn. 2a und 3 Buchst. d des Tierschutzgesetzes mit ein. ²Sie setzt voraus, dass die für die Erlaubnis erforderlichen Voraussetzungen vorliegen. ³Die Zoogenehmigung wird zusammen mit der tierschutzrechtlichen Erlaubnis durch eine nach anderen Vorschriften außerhalb des Naturschutzrechts erforderliche behördliche Gestattung ersetzt; die behördliche Gestattung darf nur erteilt werden, wenn die für die Genehmigung und die Erlaubnis erforderlichen Voraussetzungen vorliegen und die hierfür zuständigen Stellen ihr Einvernehmen erklärt haben.
+¹Die Genehmigung zur Errichtung, Erweiterung, wesentlichen Änderung und zum Betrieb eines Zoos nach § 42 Abs. 2 BNatSchG schließt die Erlaubnis nach § 11 Abs. 1 Satz 1 Nr. 4 und 8 Buchst. d des Tierschutzgesetzes mit ein. ²Sie setzt voraus, dass die für die Erlaubnis erforderlichen Voraussetzungen vorliegen. ³Die Zoogenehmigung wird zusammen mit der tierschutzrechtlichen Erlaubnis durch eine nach anderen Vorschriften außerhalb des Naturschutzrechts erforderliche behördliche Gestattung ersetzt. ⁴Die behördliche Gestattung darf nur erteilt werden, wenn die für die Genehmigung und die Erlaubnis erforderlichen Voraussetzungen vorliegen und die hierfür zuständigen Stellen ihr Einvernehmen erklärt haben.
 
 <!-- norm id="art25" -->
 ### Art. 25 Tiergehege
@@ -407,7 +422,7 @@ sind § 34 Abs. 1 und 2 BNatSchG entsprechend anzuwenden; im Fall der Nr. 2 gilt
 
 (1) Alle Teile der freien Natur, insbesondere Wald, Bergweide, Fels, Ödungen, Brachflächen, Auen, Uferstreifen und landwirtschaftlich genutzte Flächen, können von jedermann unentgeltlich betreten werden.
 
-(2) ¹Das Betretungsrecht umfasst auch die Befugnisse nach Art. 28 und 29. ²Es ist beschränkt durch die allgemeinen Gesetze sowie durch Art. 30 bis 32 dieses Gesetzes.
+(2) ¹Das Betretungsrecht umfasst auch die Befugnisse nach den Art. 28 und 29 sowie das Verweilen an einfachen Einrichtungen, insbesondere auf Sitzgelegenheiten und an Informationstafeln. ²Es ist beschränkt durch die allgemeinen Gesetze sowie durch Art. 30 bis 32 dieses Gesetzes.
 
 (3) ¹Das Betretungsrecht kann von Grundeigentümern oder sonstigen Berechtigten nur unter den Voraussetzungen des Art. 33 verweigert werden. ²Das Betretungsrecht kann nicht ausgeübt werden, soweit Grundeigentümer oder sonstige Berechtigte das Betreten ihres Grundstücks durch für die Allgemeinheit geltende, deutlich sichtbare Sperren, insbesondere durch Einfriedungen, andere tatsächliche Hindernisse oder Beschilderungen untersagt haben. ³Beschilderungen sind jedoch nur wirksam, wenn sie auf einen gesetzlichen Grund hinweisen, der eine Beschränkung des Betretungsrechts rechtfertigt.
 
@@ -432,7 +447,7 @@ Zum Betreten im Sinn dieses Teils gehören auch das Skifahren, das Schlittenfahr
 <!-- norm id="art30" -->
 ### Art. 30 Land- und forstwirtschaftlich genutzte Flächen
 
-(1) ¹Landwirtschaftlich genutzte Flächen (einschließlich Sonderkulturen) und gärtnerisch genutzte Flächen dürfen während der Nutzzeit nur auf vorhandenen Wegen betreten werden. ²Als Nutzzeit gilt die Zeit zwischen Saat oder Bestellung und Ernte, bei Grünland die Zeit des Aufwuchses.
+(1) ¹Landwirtschaftlich genutzte Flächen einschließlich Sonderkulturen und gärtnerisch genutzte Flächen dürfen während der Nutzzeit nur auf vorhandenen Wegen betreten werden. ²Als Nutzzeit gilt die Zeit zwischen Saat oder Bestellung und Ernte, bei Grünland die Zeit des Aufwuchses.
 
 (2) ¹Das Radfahren, das Fahren mit Krankenfahrstühlen und das Reiten ist im Wald nur auf Straßen und geeigneten Wegen zulässig. ²Die Vorschriften des Straßen- und Wegerechts und des Straßenverkehrsrechts bleiben unberührt.
 
@@ -502,7 +517,7 @@ Grundeigentümer oder sonstige Berechtigte dürfen der Allgemeinheit das Betrete
 <!-- norm id="art38" -->
 ### Art. 38 Sauberhaltung der freien Natur
 
-(1) ¹Bei der Ausübung des Rechts nach Art. 26 dürfen bewegliche Sachen in der freien Natur außerhalb der dafür vorgesehenen Einrichtungen nicht zurückgelassen werden. ²Werden Sachen entgegen Satz 1 zurückgelassen, kann die zuständige Naturschutzbehörde Anordnungen gegen den Verursacher treffen. ³Sie kann zurückgelassene Sachen in Verwahrung nehmen und verwerten. ⁴Für die Verwahrung, Verwertung und Herausgabe der verwahrten Sachen sowie für die Herausgabe des Erlöses finden Art. 26 bis 28 Abs. 2, 3 Satz 3 und Abs. 4 des Polizeiaufgabengesetzes sinngemäß Anwendung. ⁵Die abfallrechtlichen Vorschriften bleiben unberührt.
+(1) ¹Bei der Ausübung des Rechts nach Art. 26 dürfen bewegliche Sachen in der freien Natur außerhalb der dafür vorgesehenen Einrichtungen nicht zurückgelassen werden. ²Werden Sachen entgegen Satz 1 zurückgelassen, kann die zuständige Naturschutzbehörde Anordnungen gegen den Verursacher treffen. ³Sie kann zurückgelassene Sachen in Verwahrung nehmen und verwerten. ⁴Für die Verwahrung, Verwertung und Herausgabe der verwahrten Sachen sowie für die Herausgabe des Erlöses finden die Art. 26 bis 28 Abs. 1 bis 4, 5 Satz 3 und Abs. 6 des Polizeiaufgabengesetzes (PAG) sinngemäß Anwendung. ⁵Die abfallrechtlichen Vorschriften bleiben unberührt.
 
 (2) ¹Soweit Verursacher nicht herangezogen werden können, soll die Gemeinde unbeschadet anderer Vorschriften im Rahmen ihrer Leistungsfähigkeit Beschädigungen oder Verunreinigungen, die bei Ausübung des Rechts nach Art. 26 vorgenommen wurden, oder Sachen, die entgegen der Vorschrift in Abs. 1 zurückgelassen wurden, beseitigen. ²Abs. 1 Sätze 3 und 4 finden entsprechende Anwendung.
 
@@ -576,8 +591,10 @@ Zugunsten des Freistaates Bayern, der Bezirke, Landkreise, Gemeinden und der kom
 
 (3) Die unteren und höheren Naturschutzbehörden werden mit hauptamtlichen Fachkräften ausgestattet, die von nebenamtlichen und ehrenamtlichen Mitarbeitern und Mitarbeiterinnen unterstützt werden können.
 
+(4) ¹Die ehrenamtlichen Mitarbeiterinnen und Mitarbeiter bilden den Bayerischen Naturschutzdienst. ²Für die ehrenamtliche Tätigkeit im Bayerischen Naturschutzdienst gelten die Art. 81 bis 86 BayVwVfG entsprechend.
+
 <!-- norm id="art44" -->
-### Art. 44 Zuständigkeiten; Ersetzung
+### Art. 44 Zuständigkeiten, Aufgaben und Befugnisse, Ersetzung
 
 (1) ¹Die oberste Naturschutzbehörde wird ermächtigt, durch Rechtsverordnung die Behörden zu bestimmen, die zum Vollzug von Vorschriften der Europäischen Union oder des Bundes im Bereich des Naturschutzes und der Landschaftspflege zuständig sind. ²Die Rechtsverordnung ergeht im Einvernehmen mit dem Staatsministerium, dessen Geschäftsbereich berührt wird.
 
@@ -589,11 +606,13 @@ Zugunsten des Freistaates Bayern, der Bezirke, Landkreise, Gemeinden und der kom
 - 4\. des Art. 16 Abs. 1 Satz 1 Nr. 3 die Wasserbehörden nach Art. 63 Abs. 1 des Bayerischen Wassergesetzes,
 - 5\. der nach Art. 51 Abs. 1 Nr. 5 erlassenen Gemeindeverordnungen die Gemeinden.
 
-(3) Zuständig für die Beobachtung von Natur und Landschaft nach § 6 BNatSchG sind die Naturschutzbehörden und das Landesamt für Umwelt.
+(3) ¹Zuständig für die Beobachtung von Natur und Landschaft nach § 6 BNatSchG sind die Naturschutzbehörden und das Landesamt für Umwelt. ²Die oberste Naturschutzbehörde wird ermächtigt, im Einvernehmen mit dem Staatsministerium, dessen Geschäftsbereich berührt wird, die Zuständigkeiten abweichend von Satz 1 durch Rechtsverordnung zu bestimmen; die in der Rechtsverordnung ermächtigten Staatsministerien können ihre Zuständigkeit durch Rechtsverordnung auf nachgeordnete Behörden übertragen.
 
-(4) Genehmigungen nach § 40 Abs. 1 BNatSchG erteilt die höhere Naturschutzbehörde.
+(4) Die Behörden überwachen die Einhaltung der Vorschriften dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Vorschriften im Rahmen ihrer Zuständigkeit und treffen nach pflichtgemäßem Ermessen die im Einzelfall erforderlichen Maßnahmen, um deren Einhaltung sicherzustellen, soweit nichts anderes bestimmt ist.
 
-(5) Wird eine Entscheidung nach diesem Gesetz durch eine nach Vorschriften außerhalb dieses Gesetzes erforderliche behördliche Gestattung ersetzt, soll in der behördlichen Gestattung auf die Ersetzungswirkung hingewiesen werden.
+(5) Genehmigungen nach § 40 Abs. 1 BNatSchG erteilt die höhere Naturschutzbehörde.
+
+(6) Wird eine Entscheidung nach diesem Gesetz durch eine nach Vorschriften außerhalb dieses Gesetzes erforderliche behördliche Gestattung ersetzt, soll in der behördlichen Gestattung auf die Ersetzungswirkung hingewiesen werden.
 
 <!-- norm id="art45" -->
 ### Art. 45 Mitwirkung von anerkannten Naturschutzvereinigungen
@@ -658,6 +677,8 @@ Unbeschadet sonstiger Vorschriften hat das Landesamt für Umwelt die Aufgabe,
 
 (5) Das Staatsministerium für Umwelt und Verbraucherschutz kann im Einvernehmen mit den Staatsministerien des Innern, für Sport und Integration, der Finanzen und für Heimat sowie der Justiz durch Rechtsverordnung die Begründung, die Ausgestaltung und den Umfang des Dienstverhältnisses regeln sowie Vorschriften über den Dienstausweis und die Dienstabzeichen erlassen.
 
+(6) Die Nationalparkwacht des Nationalparks Bayerischer Wald, der Nationalparkdienst des Nationalparks Berchtesgaden und vergleichbare Rangerdienste staatlicher Schutzgebietsverwaltungen haben die Aufgaben und Befugnisse der Naturschutzwacht.
+
 <!-- norm id="art50" -->
 ### Art. 50 Bayerischer Naturschutzfonds
 
@@ -673,7 +694,7 @@ Unbeschadet sonstiger Vorschriften hat das Landesamt für Umwelt die Aufgabe,
 - 6\. Verwendung der Ersatzzahlungen nach § 15 Abs. 6 BNatSchG,
 - 7\. Mitwirkung bei der Umsetzung von Kompensationsmaßnahmen und deren Bevorratung.
 
-³Die Stiftung soll sich vorrangig bestehender Einrichtungen, Stellen oder Behörden bedienen. ⁴Aufgaben des Freistaates Bayern, der Bezirke, der Landkreise und der Gemeinden werden durch die Stiftung nicht berührt.
+³Die Stiftung soll sich vorrangig bestehender Einrichtungen, Stellen oder Behörden bedienen. ⁴Bei der Stiftung sind ausschließlich Beamtinnen und Beamte sowie Arbeitnehmerinnen und Arbeitnehmer des Freistaates Bayern beschäftigt, die der Stiftung durch das Staatsministerium für Umwelt und Verbraucherschutz zur Dienstleistung zugewiesen werden. ⁵Aufgaben des Freistaates Bayern, der Bezirke, der Landkreise und der Gemeinden werden durch die Stiftung nicht berührt.
 
 (3) Die Stiftung erfüllt ihre Aufgaben aus
 
@@ -761,7 +782,7 @@ Unbeschadet sonstiger Vorschriften hat das Landesamt für Umwelt die Aufgabe,
 <!-- norm id="art56" -->
 ### Art. 56 Befreiungen
 
-¹Befreiungen nach § 67 Abs. 1 und 2 BNatSchG werden von der in der Rechtsverordnung bestimmten Naturschutzbehörde erteilt; fehlt eine Bestimmung, wird sie von der Naturschutzbehörde, die die Rechtsverordnung erlassen hat, bei Rechtsverordnungen über Naturschutzgebiete von der Regierung, bei Rechtsverordnungen über Landschaftsschutzgebiete von der unteren Naturschutzbehörde erteilt; bei Gemeindeverordnungen wird sie von der Gemeinde erteilt; bei Vorhaben der Landesverteidigung und des Zivilschutzes entscheidet über die Befreiung die oberste Naturschutzbehörde; im Übrigen wird die Befreiung von der höheren Naturschutzbehörde erteilt, soweit nicht in einer Rechtsverordnung nach Art. 44 Abs. 1 etwas anderes bestimmt ist. ²Befreiungen von den Verboten des Art. 3 Abs. 4 Satz 1 Nr. 1, des Art. 16 Abs. 1, des § 30 Abs. 2 und § 61 Abs. 1 BNatSchG erteilt die untere Naturschutzbehörde. ³Die Befreiung wird durch eine nach anderen Vorschriften gleichzeitig erforderliche behördliche Gestattung ersetzt, soweit diese Gestattung nicht ihrerseits ersetzt wird; die behördliche Gestattung darf nur erteilt werden, wenn die Gründe für eine Befreiung vorliegen und die nach Satz 1 sonst zuständige Behörde ihr Einvernehmen erklärt.
+¹Befreiungen nach § 67 Abs. 1 und 2 BNatSchG werden von der in der Rechtsverordnung bestimmten Naturschutzbehörde erteilt; fehlt eine Bestimmung, wird sie von der Naturschutzbehörde, die die Rechtsverordnung erlassen hat, bei Rechtsverordnungen über Naturschutzgebiete von der Regierung, bei Rechtsverordnungen über Landschaftsschutzgebiete von der unteren Naturschutzbehörde erteilt; bei Gemeindeverordnungen wird sie von der Gemeinde erteilt; bei Vorhaben der Landesverteidigung und des Zivilschutzes entscheidet über die Befreiung die oberste Naturschutzbehörde; im Übrigen wird die Befreiung von der höheren Naturschutzbehörde erteilt, soweit nicht in einer Rechtsverordnung nach Art. 44 Abs. 1 etwas anderes bestimmt ist. ²Befreiungen von den Verboten des Art. 16 Abs. 1, des § 30 Abs. 2 und § 61 Abs. 1 BNatSchG erteilt die untere Naturschutzbehörde. ³Die Befreiung wird durch eine nach anderen Vorschriften gleichzeitig erforderliche behördliche Gestattung ersetzt, soweit diese Gestattung nicht ihrerseits ersetzt wird; die behördliche Gestattung darf nur erteilt werden, wenn die Gründe für eine Befreiung vorliegen und die nach Satz 1 sonst zuständige Behörde ihr Einvernehmen erklärt.
 
 <!-- gliederung id="teil9" ebene="1" -->
 ## Teil 9 Ordnungswidrigkeiten
@@ -776,7 +797,7 @@ Unbeschadet sonstiger Vorschriften hat das Landesamt für Umwelt die Aufgabe,
 - 2\. den Vorschriften einer nach Art. 12 Abs. 1 in Verbindung mit §§ 23, 24, 26, 28 oder § 29 BNatSchG oder einer nach Art. 54 Abs. 2 erlassenen Rechtsverordnung, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, zuwiderhandelt,
 - 3\. einer vollziehbaren Einzelanordnung nach Art. 12 Abs. 3 in Verbindung mit § 28 Abs. 1 BNatSchG oder § 29 Abs. 1 BNatSchG, nach Art. 54 Abs. 2 oder einer vollziehbaren Untersagungsanordnung nach Art. 18 Abs. 2 zuwiderhandelt,
 - 4\. den Vorschriften einer nach § 3 Abs. 2 BNatSchG vollziehbaren Anordnung zuwiderhandelt,
-- 5\. entgegen § 30 Abs. 2 BNatSchG ein in Art. 23 Abs. 1 Nrn. 1 bis 5 aufgeführtes Biotop zerstört oder erheblich beeinträchtigt,
+- 5\. entgegen § 30 Abs. 2 BNatSchG ein in Art. 23 Abs. 1 Satz 1 Nr. 1 bis 7 aufgeführtes Biotop zerstört oder erheblich beeinträchtigt,
 - 6\. entgegen Art. 54 Abs. 3 Veränderungen in einem geplanten Naturschutzgebiet vornimmt oder
 - 7\. einer vollziehbaren Nebenbestimmung in Form der Auflage zu einer Gestattung, wenn die Auflage auf dem Bundesnaturschutzgesetz, diesem Gesetz oder einer auf Grund dieser Gesetze erlassenen Rechtsverordnung beruht, nicht nachkommt.
 

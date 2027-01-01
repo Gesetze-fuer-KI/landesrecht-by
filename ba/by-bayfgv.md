@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayFGV
 titel: Bayerische Verordnung zur freiwilligen Gerichtsbarkeit
-stand: Fassung gültig ab 08.09.2026
-gilt_ab: '2026-09-08'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayFGV
 ---
 
 # Bayerische Verordnung zur freiwilligen Gerichtsbarkeit (BayFGV)
 
-Stand: Fassung gültig ab 08.09.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayFGV>
 
@@ -65,7 +65,7 @@ Modellbehörden im Sinn des Art. 1 Abs. 4 Satz 2 des Bayerischen Gesetzes zur Au
 - 1\. die Modellbehörde oder
 - 2\. einen anerkannten Betreuungsverein oder selbständigen beruflichen Betreuer nach Delegation durch die Modellbehörde.
 
-²Die Höhe der Fallpauschalen ergibt sich aus der Anlage. ³Für die Festsetzung der Fallpauschalen haben die Modellbehörden die Anzahl der durchgeführten Fälle der erweiterten Unterstützung im gerichtlichen Verfahren nach Abschluss eines Kalenderjahres bis spätestens zum 1. März des folgenden Kalenderjahres dem Staatsministerium mitzuteilen. ⁴Eine Festsetzung der Fallpauschalen findet für das Kalenderjahr statt, in dem ein Fall beendet wurde. ⁵Ein Fall gilt mit der Mitteilung des Ergebnisses der Durchführung an das Gericht nach § 11 Abs. 3 Satz 5 des Betreuungsorganisationsgesetzes (BtOG) als beendet. ⁶In der Mitteilung nach Satz 3 ist für jeden Fall der Zeitpunkt der Beendigung anzugeben sowie, ob es sich um einen Fall des § 11 Abs. 3 oder des § 11 Abs. 4 BtOG handelt und ob dieser selbst durchgeführt oder delegiert wurde.
+²Die Höhe der Fallpauschalen ergibt sich aus der Anlage 1. ³Für die Festsetzung der Fallpauschalen haben die Modellbehörden die Anzahl der durchgeführten Fälle der erweiterten Unterstützung im gerichtlichen Verfahren nach Abschluss eines Kalenderjahres bis spätestens zum 1. März des folgenden Kalenderjahres dem Staatsministerium mitzuteilen. ⁴Eine Festsetzung der Fallpauschalen findet für das Kalenderjahr statt, in dem ein Fall beendet wurde. ⁵Ein Fall gilt mit der Mitteilung des Ergebnisses der Durchführung an das Gericht nach § 11 Abs. 3 Satz 5 des Betreuungsorganisationsgesetzes (BtOG) als beendet. ⁶In der Mitteilung nach Satz 3 ist für jeden Fall der Zeitpunkt der Beendigung anzugeben sowie, ob es sich um einen Fall des § 11 Abs. 3 oder des § 11 Abs. 4 BtOG handelt und ob dieser selbst durchgeführt oder delegiert wurde.
 
 (4) ¹Zum Stichtag 30. Juni soll die Auszahlung des individuellen Grundbudgets für das jeweils laufende Kalenderjahr erfolgen. ²Die Auszahlung der Fallpauschalen erfolgt nach deren Festsetzung.
 
@@ -192,18 +192,24 @@ Bei der Bildung von Hypotheken-, Grundschuld- und Rentenschuldbriefen ist kenntl
 § 6 des Grundbuchbereinigungsgesetzes ist für das Gebiet des Freistaates Bayern anzuwenden.
 
 <!-- gliederung id="teil5" ebene="1" -->
-## Teil 5 Schlussvorschriften
+## Teil 5 Formular für den Antrag auf Vergütung in Betreuungssachen
 
 <!-- norm id="par16" -->
-### § 16 Inkrafttreten
+### § 16 Vergütungsformular
 
-Diese Verordnung tritt am 1. Januar 2023 in Kraft.
+(1) ¹Für Anträge nach § 292 Abs. 1 Nr. 3 und Abs. 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG) wird das in der Anlage 2 bestimmte Formular eingeführt. ²Das Formular ist als elektronisches Dokument einzureichen. ³Die Sätze 1 und 2 gelten nicht für die Geltendmachung von Vergütung und Aufwendungsersatz in den Fällen des § 11 des Vormünder- und Betreuervergütungsgesetzes (VBVG).
+
+(2) Abs. 1 gilt nicht für Abrechnungszeiträume, die ganz oder teilweise vor dem 1. Januar 2026 liegen.
+
+(3) Einer ordnungsgemäßen Antragstellung steht es nicht entgegen, wenn ein Antrag mit einem digitalen Eingabesystem erstellt wurde und daher optisch, jedoch nicht inhaltlich von dem in der Anlage 2 bestimmten Formular abweicht.
 
 <!-- gliederung id="teil6" ebene="1" -->
-## Teil 6 (noch nicht belegt)
+## Teil 6 Schlussvorschriften
 
 <!-- norm id="par17" -->
-### § 17 (noch nicht belegt)
+### § 17 Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2023 in Kraft.
 
 <!-- norm id="schlussformel" -->
 ### Schlussformel
@@ -225,7 +231,14 @@ nach § 4 Abs. 3 Satz 2 BayFGV
 | 2. | Erweiterte Unterstützung nach § 11 Abs. 4 BtOG | 189 € | 167 € |
 
 <!-- norm id="anlage1" -->
-### Anlage 1 (noch nicht belegt)
+### Anlage 1 (zu § 4 Abs. 3 Satz 2) Höhe der Fallpauschalen
+
+nach § 4 Abs. 3 Satz 2 BayFGV
+
+| **Nr.** |  | **Durchführung durch die Modellbehörde** | **Delegation** |
+|---|---|---|---|
+| 1. | Erweiterte Unterstützung nach § 11 Abs. 3 BtOG | 568 € | 502 € |
+| 2. | Erweiterte Unterstützung nach § 11 Abs. 4 BtOG | 189 € | 167 € |
 
 <!-- norm id="anlage2" -->
-### Anlage 2 (noch nicht belegt)
+### Anlage 2 (zu § 16) Vergütungsantrag

@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: HeilBV
 titel: Heilberufeverordnung
-stand: Fassung gültig ab 01.07.2025
-gilt_ab: '2025-07-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayHeilBZustV
 ---
 
 # Heilberufeverordnung (HeilBV)
 
-Stand: Fassung gültig ab 01.07.2025
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayHeilBZustV>
 
@@ -332,7 +332,7 @@ abgelegt.
 - 1\. im Sinn von § 10 Abs. 3 und 4 des PsychThG in der am 31. August 2020 geltenden Fassung und
 - 2\. im Sinn des jeweils Ersten bis Dritten Abschnitts der Ausbildungs- und Prüfungsverordnung für Psychologische Psychotherapeuten sowie der Ausbildungs- und Prüfungsverordnung für Kinder- und Jugendlichenpsychotherapeuten jeweils in der am 31. August 2020 geltenden Fassung.
 
-(2) Für den nach dem 31. Dezember 2022 verbleibenden Vollzug des MTA-Gesetzes und des Gesetzes über den Beruf des pharmazeutisch-technischen Assistenten sind die Regierungen zuständig.
+(2) *(außer Kraft)*
 
 <!-- norm id="par20" -->
 ### § 20 Inkrafttreten, Außerkrafttreten

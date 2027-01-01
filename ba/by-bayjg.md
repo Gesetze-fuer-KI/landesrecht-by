@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayJG
 titel: Bayerisches Jagdgesetz
-stand: Fassung gültig ab 01.04.2026
-gilt_ab: '2026-04-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayJG
 ---
 
 # Bayerisches Jagdgesetz (BayJG)
 
-Stand: Fassung gültig ab 01.04.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayJG>
 
@@ -335,7 +335,7 @@ Ist die Gültigkeitsdauer eines Jagdscheins abgelaufen, so erlischt der Jagdpach
 <!-- norm id="art28" -->
 #### Art. 28 Jägerprüfung, Falknerprüfung, Jagdschein
 
-(1) ¹Die oberste Jagdbehörde wird ermächtigt, durch Rechtsverordnung eine Prüfungsordnung für die Jäger- und Falknerprüfung zu erlassen. ²In der Prüfungsordnung sind insbesondere die Zulassungsvoraussetzungen, die Grundsätze des Prüfungsverfahrens, die Prüfungsorgane, die Prüfungsanforderungen und die Prüfungsfächer festzulegen. ³Ferner können Bestimmungen über die Ausbildung der Prüfungsbewerber und über der Jägerprüfung gleichgestellte Prüfungen getroffen werden. ⁴Es ist weiter festzulegen, daß die erforderlichen Kenntnisse für die Jagd mit Fallen durch Teilnahme an einem Lehrgang nachzuweisen sind; auf diesen Nachweis kann verzichtet werden, wenn der Prüfungsbewerber bei der Anmeldung zur Jägerprüfung die Erklärung abgibt, auf die Ausübung der Fallenjagd zu verzichten; der Verzicht kann widerrufen werden, wenn die Teilnahme an einem Lehrgang zu einem späteren Zeitpunkt nachgeholt wird. ⁵Soweit die Rechtsverordnung nach Satz 1 Belange des Lebensmittelrechts (Wildbrethygiene), des Tierschutzrechts sowie des Naturschutz- und Landschaftspflegerechts betrifft, ergeht sie im Benehmen mit dem Staatsministerium für Umwelt und Verbraucherschutz.
+(1) ¹Die oberste Jagdbehörde wird ermächtigt, durch Rechtsverordnung eine Prüfungsordnung für die Jäger- und Falknerprüfung zu erlassen. ²In der Prüfungsordnung sind insbesondere die Zulassungsvoraussetzungen, die Grundsätze des Prüfungsverfahrens, die Prüfungsorgane, die Prüfungsanforderungen und die Prüfungsfächer festzulegen. ³Ferner können Bestimmungen über die Ausbildung der Prüfungsbewerber und über der Jägerprüfung gleichgestellte Prüfungen getroffen werden. ⁴Soweit die Rechtsverordnung nach Satz 1 Belange des Lebensmittelrechts (Wildbrethygiene), des Tierschutzrechts sowie des Naturschutz- und Landschaftspflegerechts betrifft, ergeht sie im Benehmen mit dem Staatsministerium für Umwelt und Verbraucherschutz.
 
 (2) Der Jahresjagdschein wird als Einjahresjagdschein und als Dreijahresjagdschein erteilt.
 

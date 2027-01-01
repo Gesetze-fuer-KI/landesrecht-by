@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: LEP
 titel: Verordnung über das Landesentwicklungsprogramm Bayern
-stand: Fassung gültig ab 01.06.2023
-gilt_ab: '2023-06-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayLEP
 ---
 
 # Verordnung über das Landesentwicklungsprogramm Bayern (LEP)
 
-Stand: Fassung gültig ab 01.06.2023
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayLEP>
 
@@ -33,9 +33,7 @@ Auf Grund von Art. 20 Abs. 2 des Bayerischen Landesplanungsgesetzes (BayLplG) vo
 (2) ¹Die bestehenden Kleinzentren, Unterzentren und Siedlungsschwerpunkte werden bis zur Anpassung der Regionalpläne als Zentrale Orte der Grundversorgung einem Grundzentrum gleichgestellt. ²Dies gilt nicht für die Region Donau-Iller.
 
 <!-- norm id="par3" -->
-## § 3 Übergangsregelung zu den Lärmschutzbereichen
-
-Für die Flugplätze München, Salzburg und Lechfeld gilt das Ziel B V 6.4.1 aus der Anlage der Verordnung über das Landesentwicklungsprogramm Bayern (LEP) vom 8. August 2006 (GVBl S. 471, BayRS 230-1-5-W), geändert durch Verordnung vom 22. Dezember 2009 (GVBl S. 650), bis zur Festsetzung eines Lärmschutzbereichs für den jeweiligen Flugplatz nach § 4 des Gesetzes zum Schutz gegen Fluglärm fort.
+## § 3 (außer Kraft)
 
 <!-- norm id="par3a" -->
 ## § 3a Übergangsregelung zum Anbindegebot

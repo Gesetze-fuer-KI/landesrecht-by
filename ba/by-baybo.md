@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayBO
 titel: Bayerische Bauordnung
-stand: Fassung gültig ab 01.05.2026
-gilt_ab: '2026-05-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayBO
 ---
 
 # Bayerische Bauordnung (BayBO)
 
-Stand: Fassung gültig ab 01.05.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayBO>
 
@@ -69,8 +69,8 @@ Nichtamtliche Fassung des Landesportals.
 (4) Sonderbauten sind Anlagen und Räume besonderer Art oder Nutzung, die einen der nachfolgenden Tatbestände erfüllen:
 
 - 1\. Hochhäuser (Gebäude mit einer Höhe nach Abs. 3 Satz 2 von mehr als 22 m),
-- 2\. bauliche Anlagen mit einer Höhe von mehr als 30 m,
-- 3\. Gebäude mit mehr als 1 600 m² Fläche des Geschosses mit der größten Ausdehnung, ausgenommen Wohngebäude und Garagen,
+- 2\. bauliche Anlagen mit einer Höhe von mehr als 30 m, abweichend davon Windenergieanlagen mit einer Höhe von mehr als 50 m,
+- 3\. Gebäude mit mehr als 1 600 m² Fläche des Geschosses mit der größten Ausdehnung, ausgenommen Wohngebäude, Garagen sowie erdgeschossige Verkaufsstätten bis 2 000 m²,
 - 4\. Verkaufsstätten, deren Verkaufsräume und Ladenstraßen eine Fläche von insgesamt mehr als 800 m², bei erdgeschossigen Verkaufsstätten mehr als 2 000 m², haben,
 - 5\. Gebäude mit Räumen, die einer Büro- oder Verwaltungsnutzung dienen und einzeln mehr als 400 m² haben,
 - 6\. Gebäude mit Räumen, die einzeln für eine Nutzung durch mehr als 100 Personen bestimmt sind,
@@ -124,23 +124,13 @@ wenn sich deren Verwendung auf die Anforderungen nach Art. 3 Satz 1 auswirken ka
 
 ¹Bei der Anordnung, Errichtung, Änderung, Nutzungsänderung, Instandhaltung und Beseitigung von Anlagen sind die Belange der Baukultur, insbesondere die anerkannten Regeln der Baukunst, so zu berücksichtigen, dass die öffentliche Sicherheit und Ordnung, insbesondere Leben und Gesundheit, und die natürlichen Lebensgrundlagen nicht gefährdet werden. ²Anlagen müssen bei ordnungsgemäßer Instandhaltung die Anforderungen des Satzes 1 während einer dem Zweck entsprechenden angemessenen Zeitdauer erfüllen und ohne Missstände benutzbar sein.
 
+<!-- norm id="art4" -->
+### Art. 4 Vorrang der Schaffung von Wohnraum
+
+Die Schaffung von Wohnraum liegt im überragenden öffentlichen Interesse.
+
 <!-- gliederung id="zweiterteil" ebene="1" -->
 ## Zweiter Teil Das Grundstück und seine Bebauung
-
-<!-- norm id="art4" -->
-### Art. 4 Bebauung der Grundstücke mit Gebäuden
-
-(1) Gebäude dürfen nur unter folgenden Voraussetzungen errichtet werden:
-
-- 1\. Das Grundstück muss nach Lage, Form, Größe und Beschaffenheit für die beabsichtigte Bebauung geeignet sein;
-- 2\. das Grundstück muss in einer angemessenen Breite an einer befahrbaren öffentlichen Verkehrsfläche liegen.
-
-(2) Abweichend von Abs. 1 Nr. 2 sind im Geltungsbereich eines Bebauungsplans im Sinn der §§ 12 und 30 Abs. 1 des Baugesetzbuchs (BauGB) und innerhalb eines im Zusammenhang bebauten Ortsteils (§ 34 BauGB) nicht erforderlich
-
-- 1\. die Befahrbarkeit von Wohnwegen begrenzter Länge, wenn keine Bedenken wegen des Brandschutzes oder des Rettungsdienstes bestehen,
-- 2\. die Widmung von Wohnwegen begrenzter Länge, wenn von dem Wohnweg nur Wohngebäude der Gebäudeklassen 1 bis 3 erschlossen werden und gegenüber dem Rechtsträger der Bauaufsichtsbehörde rechtlich gesichert ist, dass der Wohnweg sachgerecht unterhalten wird und allgemein benutzt werden kann.
-
-(3) Im Außenbereich genügt eine befahrbare, gegenüber dem Rechtsträger der Bauaufsichtsbehörde rechtlich gesicherte Zufahrt zu einem befahrbaren öffentlichen Weg.
 
 <!-- norm id="art5" -->
 ### Art. 5 Zugänge und Zufahrten auf den Grundstücken
@@ -199,6 +189,8 @@ wenn sich deren Verwendung auf die Anforderungen nach Art. 3 Satz 1 auswirken ka
 - 3\. Stützmauern und geschlossene Einfriedungen in Gewerbe- und Industriegebieten, außerhalb dieser Baugebiete mit einer Höhe bis zu 2 m.
 
 ²Die Länge der die Abstandsflächentiefe gegenüber den Grundstücksgrenzen nicht einhaltenden Bebauung nach den Nrn. 1 und 2 darf auf einem Grundstück insgesamt 15 m nicht überschreiten.
+
+(8) Abweichend von den Abs. 1 bis 6 ist der Ersatz von rechtmäßig bestehenden Gebäuden oder Gebäudeteilen unter Wahrung bisheriger Abmessungen mit den bislang bestehenden Abstandsflächen zulässig.
 
 <!-- norm id="art7" -->
 ### Art. 7 Begrünung
@@ -428,7 +420,8 @@ sein.
 
 - 1\. Fenster und Türen,
 - 2\. Fugendichtungen und
-- 3\. brennbare Dämmstoffe in nichtbrennbaren geschlossenen Profilen der Außenwandkonstruktion.
+- 3\. brennbare Dämmstoffe in nichtbrennbaren geschlossenen Profilen der Außenwandkonstruktion,
+- 4\. Kleinteile wie insbesondere Dübel, Verbindungsmittel oder punktuelle Abdichtungen, die nicht zur Brandausbreitung beitragen.
 
 (3) ¹Oberflächen von Außenwänden sowie Außenwandbekleidungen müssen einschließlich der Dämmstoffe und Unterkonstruktionen schwerentflammbar sein; Unterkonstruktionen aus normalentflammbaren Baustoffen sind zulässig, wenn die Anforderungen nach Abs. 1 erfüllt sind. ²Balkonbekleidungen, die über die erforderliche Umwehrungshöhe hinaus hochgeführt werden, und mehr als zwei Geschosse überbrückende Solaranlagen an Außenwänden müssen schwerentflammbar sein. ³Baustoffe, die schwerentflammbar sein müssen, in Bauteilen nach Satz 1 Halbsatz 1 und Satz 2 dürfen nicht brennend abfallen oder abtropfen.
 
@@ -449,7 +442,7 @@ sein.
 
 (3) ¹Trennwände nach Abs. 2 Nr. 1 und 3 müssen die Feuerwiderstandsfähigkeit der tragenden und aussteifenden Bauteile des Geschosses haben, jedoch mindestens feuerhemmend sein. ²Trennwände nach Abs. 2 Nr. 2 müssen feuerbeständig sein.
 
-(4) Die Trennwände nach Abs. 2 sind bis zur Rohdecke, im Dachraum bis unter die Dachhaut zu führen; werden in Dachräumen Trennwände nur bis zur Rohdecke geführt, ist diese Decke als raumabschließendes Bauteil einschließlich der sie tragenden und aussteifenden Bauteile feuerhemmend herzustellen.
+(4) ¹Die Trennwände nach Abs. 2 sind bis zur Rohdecke zu führen. ²Im Dachraum ist der Anschluss von Trennwänden an die Bedachung so herzustellen, dass er den Anforderungen aus Abs. 1 genügt. ³Werden in Dachräumen Trennwände nur bis zur Rohdecke geführt, ist diese Decke als raumabschließendes Bauteil einschließlich der sie tragenden und aussteifenden Bauteile feuerhemmend herzustellen.
 
 (5) Öffnungen in Trennwänden nach Abs. 2 müssen feuerhemmende, dicht- und selbstschließende Abschlüsse haben.
 
@@ -485,11 +478,11 @@ sein.
 - 4\. die Außenwände in der Breite des Versatzes in dem Geschoss oberhalb oder unterhalb des Versatzes feuerbeständig sind und
 - 5\. Öffnungen in den Außenwänden im Bereich des Versatzes so angeordnet oder andere Vorkehrungen so getroffen sind, dass eine Brandausbreitung in andere Brandabschnitte nicht zu befürchten ist.
 
-(5) ¹Brandwände sind 0,30 m über die Bedachung zu führen oder in Höhe der Dachhaut mit einer beiderseits 0,50 m auskragenden feuerbeständigen Platte aus nichtbrennbaren Baustoffen abzuschließen; darüber dürfen brennbare Teile des Dachs nicht hinweggeführt werden. ²Bei Gebäuden der Gebäudeklassen 1 bis 3 sind Brandwände mindestens bis unter die Dachhaut zu führen. ³Verbleibende Hohlräume sind vollständig mit nichtbrennbaren Baustoffen auszufüllen.
+(5) ¹Brandwände sind 0,30 m über die Bedachung zu führen oder in Höhe der Dachhaut mit einer beiderseits 0,50 m auskragenden feuerbeständigen Platte aus nichtbrennbaren Baustoffen abzuschließen; darüber dürfen brennbare Teile des Dachs nicht hinweggeführt werden. ²Bei Gebäuden der Gebäudeklassen 1 bis 3 sind Brandwände mindestens bis unter die Dachhaut zu führen. ³Verbleibende Hohlräume sind vollständig mit nichtbrennbaren Baustoffen auszufüllen. ⁴Brennbare Dachlatten sind zulässig, wenn sie hohlraumfrei in nichtbrennbare Baustoffe eingebettet sind; Dämmstoffe müssen im Brandfall formstabil sein. ⁵Dies gilt entsprechend für Unterdeckbahnen und bauphysikalisch notwendige Folien, wenn sie im Bereich der Brandwand hohlraumfrei verlegt und ober- und unterseitig vollständig von nichtbrennbaren Baustoffen abgedeckt sind.
 
 (6) Müssen Gebäude oder Gebäudeteile, die über Eck zusammenstoßen, durch eine Brandwand getrennt werden, so muss der Abstand dieser Wand von der inneren Ecke mindestens 5 m betragen; das gilt nicht, wenn der Winkel der inneren Ecke mehr als 120 Grad beträgt oder mindestens eine Außenwand auf 5 m Länge als öffnungslose feuerbeständige Wand aus nichtbrennbaren Baustoffen, bei Gebäuden der Gebäudeklassen 1 bis 4 als öffnungslose hochfeuerhemmende Wand ausgebildet ist.
 
-(7) ¹Bauteile mit brennbaren Baustoffen dürfen über Brandwände nicht hinweggeführt werden. ²Bei Außenwandkonstruktionen, die eine seitliche Brandausbreitung begünstigen können, wie hinterlüfteten Außenwandbekleidungen oder Doppelfassaden, sind gegen die Brandausbreitung im Bereich der Brandwände besondere Vorkehrungen zu treffen. ³Außenwandbekleidungen von Gebäudeabschlusswänden müssen einschließlich der Dämmstoffe und Unterkonstruktionen nichtbrennbar sein. ⁴Bauteile dürfen in Brandwände nur so weit eingreifen, dass deren Feuerwiderstandsfähigkeit nicht beeinträchtigt wird; für Leitungen, Leitungsschlitze und Kamine gilt dies entsprechend.
+(7) ¹Bauteile mit brennbaren Baustoffen dürfen über Brandwände nicht hinweggeführt werden. ²Bei Außenwandkonstruktionen, die eine seitliche Brandausbreitung begünstigen können, wie hinterlüfteten Außenwandbekleidungen oder Doppelfassaden, sind gegen die Brandausbreitung im Bereich der Brandwände besondere Vorkehrungen zu treffen. ³Außenwandbekleidungen von Gebäudeabschlusswänden müssen einschließlich der Dämmstoffe und Unterkonstruktionen nichtbrennbar sein. ⁴Abweichend von den Sätzen 1 und 3 sind Dämmstoffe aus schwerentflammbaren Baustoffen im Sockelbereich des Gebäudes bis zu einer Höhe von 1 m zulässig. ⁵Bauteile dürfen in Brandwände nur so weit eingreifen, dass deren Feuerwiderstandsfähigkeit nicht beeinträchtigt wird; für Leitungen, Leitungsschlitze und Kamine gilt dies entsprechend.
 
 (8) ¹Öffnungen in Brandwänden sind unzulässig. ²Sie sind in inneren Brandwänden nur zulässig, wenn sie auf die für die Nutzung erforderliche Zahl und Größe beschränkt sind; die Öffnungen müssen feuerbeständige, dicht- und selbstschließende Abschlüsse haben.
 
@@ -545,8 +538,9 @@ sein. ²Decken müssen feuerbeständig sein
 
 einhalten. ²Soweit Gebäude nach Satz 1 Abstand halten müssen, genügt bei Wohngebäuden der Gebäudeklassen 1 und 2 in den Fällen
 
-- 1\. der Nrn. 1 und 2 ein Abstand von mindestens 9 m,
-- 2\. der Nr. 3 ein Abstand von mindestens 12 m.
+- 1\. der Nr. 1 ein Abstand von mindestens 6 m,
+- 2\. der Nr. 2 ein Abstand von mindestens 9 m,
+- 3\. der Nr. 3 ein Abstand von mindestens 12 m.
 
 (3) Die Abs. 1 und 2 gelten nicht für
 
@@ -618,6 +612,8 @@ sein. ²Tragende Teile von Außentreppen nach Art. 33 Abs. 1 Satz 3 Nr. 3 für G
 - 1\. in Gebäuden mit mehr als zwei nicht stufenlos erreichbaren Wohnungen,
 - 2\. im Übrigen, soweit es die Verkehrssicherheit erfordert.
 
+(7) Abs. 4 gilt nicht für Treppen, die nach Art. 33 Abs. 1 Satz 3 Nr. 2 ohne eigenen Treppenraum zulässig sind.
+
 <!-- norm id="art33" -->
 #### Art. 33 Notwendige Treppenräume, Ausgänge
 
@@ -677,13 +673,13 @@ haben. ²Die Feuerschutz- und Rauchschutzabschlüsse dürfen lichtdurchlässige 
 - 3\. innerhalb von Nutzungseinheiten mit nicht mehr als 200 m² und innerhalb von Wohnungen,
 - 4\. innerhalb von Nutzungseinheiten, die einer Büro- oder Verwaltungsnutzung dienen, mit nicht mehr als 400 m²; das gilt auch für Teile größerer Nutzungseinheiten, wenn diese Teile nicht größer als 400 m² sind, Trennwände nach Art. 27 Abs. 2 Nr. 1 haben und jeder Teil unabhängig von anderen Teilen Rettungswege nach Art. 31 Abs. 1 hat.
 
-(2) ¹Notwendige Flure müssen so breit sein, dass sie für den größten zu erwartenden Verkehr ausreichen. ²In den Fluren ist eine Folge von weniger als drei Stufen unzulässig.
+(2) Notwendige Flure müssen so breit sein, dass sie für den größten zu erwartenden Verkehr ausreichen.
 
 (3) ¹Notwendige Flure sind durch nichtabschließbare, rauchdichte und selbstschließende Abschlüsse in Rauchabschnitte zu unterteilen. ²Die Rauchabschnitte sollen nicht länger als 30 m sein. ³Die Abschlüsse sind bis an die Rohdecke zu führen; sie dürfen bis an die Unterdecke der Flure geführt werden, wenn die Unterdecke feuerhemmend ist. ⁴Notwendige Flure mit nur einer Fluchtrichtung, die zu einem Sicherheitstreppenraum führen, dürfen nicht länger als 15 m sein. ⁵Die Sätze 1 bis 4 gelten nicht für notwendige Flure, die als offene Gänge vor den Außenwänden angeordnet sind.
 
 (4) ¹Die Wände notwendiger Flure müssen als raumabschließende Bauteile feuerhemmend, in Kellergeschossen, deren tragende und aussteifende Bauteile feuerbeständig sein müssen, feuerbeständig sein. ²Die Wände sind bis an die Rohdecke zu führen. ³Sie dürfen bis an die Unterdecke der Flure geführt werden, wenn die Unterdecke feuerhemmend und ein demjenigen nach Satz 1 vergleichbarer Raumabschluss sichergestellt ist. ⁴Türen in diesen Wänden müssen dicht schließen; Öffnungen zu Lagerbereichen im Kellergeschoss müssen feuerhemmende, dicht- und selbstschließende Abschlüsse haben.
 
-(5) ¹Für Wände und Brüstungen notwendiger Flure mit nur einer Fluchtrichtung, die als offene Gänge vor den Außenwänden angeordnet sind, gilt Abs. 4 entsprechend. ²Fenster sind in diesen Außenwänden ab einer Brüstungshöhe von 0,90 m zulässig.
+(5) ¹Für Wände notwendiger Flure mit nur einer Fluchtrichtung, die als offene Gänge vor den Außenwänden angeordnet sind, gilt Abs. 4 entsprechend; wenn der offene Gang mindestens 1,50 m breit ist, genügen offene Brüstungen aus nichtbrennbaren Baustoffen. ²Fenster sind in diesen Außenwänden ab einer Brüstungshöhe von 0,90 m zulässig.
 
 (6) In notwendigen Fluren sowie in offenen Gängen nach Abs. 5 müssen
 
@@ -718,7 +714,7 @@ haben. ²Die Feuerschutz- und Rauchschutzabschlüsse dürfen lichtdurchlässige 
 <!-- norm id="art37" -->
 #### Art. 37 Aufzüge
 
-(1) ¹Aufzüge im Innern von Gebäuden müssen eigene Fahrschächte haben, um eine Brandausbreitung in andere Geschosse ausreichend lang zu verhindern. ²In einem Fahrschacht dürfen bis zu drei Aufzüge liegen. ³Aufzüge ohne eigene Fahrschächte sind zulässig
+(1) ¹Aufzüge im Innern von Gebäuden müssen eigene Fahrschächte haben, um eine Brandausbreitung in andere Geschosse ausreichend lang zu verhindern (notwendige Fahrschächte). ²In einem notwendigen Fahrschacht dürfen bis zu drei Aufzüge liegen. ³Aufzüge ohne eigene notwendige Fahrschächte sind zulässig
 
 - 1\. innerhalb eines notwendigen Treppenraums, ausgenommen in Hochhäusern,
 - 2\. innerhalb von Räumen, die Geschosse überbrücken,
@@ -727,15 +723,15 @@ haben. ²Die Feuerschutz- und Rauchschutzabschlüsse dürfen lichtdurchlässige 
 
 sie müssen sicher umkleidet sein.
 
-(2) ¹Die Fahrschachtwände müssen als raumabschließende Bauteile
+(2) ¹Die Wände notwendiger Fahrschächte müssen als raumabschließende Bauteile
 
 - 1\. in Gebäuden der Gebäudeklasse 5 feuerbeständig und aus nichtbrennbaren Baustoffen,
 - 2\. in Gebäuden der Gebäudeklasse 4 hochfeuerhemmend,
 - 3\. in Gebäuden der Gebäudeklasse 3 feuerhemmend
 
-sein; Fahrschachtwände aus brennbaren Baustoffen müssen schachtseitig eine Bekleidung aus nichtbrennbaren Baustoffen in ausreichender Dicke haben. ²Fahrschachttüren und andere Öffnungen in Fahrschachtwänden mit erforderlicher Feuerwiderstandsfähigkeit sind so herzustellen, dass die Anforderungen nach Abs. 1 Satz 1 nicht beeinträchtigt werden.
+sein; Wände notwendiger Fahrschächte aus brennbaren Baustoffen müssen schachtseitig eine Bekleidung aus nichtbrennbaren Baustoffen in ausreichender Dicke haben. ²Fahrschachttüren und andere Öffnungen in Wänden notwendiger Fahrschächte mit erforderlicher Feuerwiderstandsfähigkeit sind so herzustellen, dass die Anforderungen nach Abs. 1 Satz 1 nicht beeinträchtigt werden.
 
-(3) ¹Fahrschächte müssen zu lüften sein und eine Öffnung zur Rauchableitung mit einem freien Querschnitt von mindestens 2,5 v. H. der Fahrschachtgrundfläche, mindestens jedoch 0,10 m² haben. ²Diese Öffnung darf einen Abschluss haben, der im Brandfall selbsttätig öffnet und von mindestens einer geeigneten Stelle aus bedient werden kann. ³Die Lage der Rauchaustrittsöffnungen muss so gewählt werden, dass der Rauchaustritt durch Windeinfluss nicht beeinträchtigt wird.
+(3) ¹Notwendige Fahrschächte müssen zu lüften sein und eine Öffnung zur Rauchableitung mit einem freien Querschnitt von mindestens 2,5 v. H. der Fahrschachtgrundfläche, mindestens jedoch 0,10 m² haben. ²Diese Öffnung darf einen Abschluss haben, der im Brandfall selbsttätig öffnet und von mindestens einer geeigneten Stelle aus bedient werden kann. ³Die Lage der Rauchaustrittsöffnungen muss so gewählt werden, dass der Rauchaustritt durch Windeinfluss nicht beeinträchtigt wird.
 
 (4) ¹Gebäude mit einer Höhe nach Art. 2 Abs. 3 Satz 2 von mehr als 13 m müssen Aufzüge in ausreichender Zahl haben. ²Von diesen Aufzügen muss mindestens ein Aufzug Kinderwagen, Rollstühle, Krankentragen und Lasten aufnehmen können und Haltestellen in allen Geschossen haben. ³Dieser Aufzug muss von allen Wohnungen in dem Gebäude und von der öffentlichen Verkehrsfläche aus stufenlos erreichbar sein. ⁴Haltestellen im obersten Geschoss, im Erdgeschoss und in den Kellergeschossen sind nicht erforderlich, wenn sie nur unter besonderen Schwierigkeiten hergestellt werden können. ⁵Die Sätze 1 bis 4 gelten nicht bei der Schaffung von Wohnraum durch Aufstockung, wenn die Anforderungen nur mit einem unverhältnismäßigen Aufwand erfüllt werden können.
 
@@ -819,36 +815,7 @@ Feste Abfallstoffe dürfen innerhalb von Gebäuden vorübergehend aufbewahrt wer
 Bauliche Anlagen, bei denen nach Lage, Bauart oder Nutzung Blitzschlag leicht eintreten oder zu schweren Folgen führen kann, sind mit dauernd wirksamen Blitzschutzanlagen zu versehen.
 
 <!-- norm id="art44a" -->
-#### Art. 44a Solaranlagen
-
-(1) ¹Auf geeigneten Dachflächen von im Eigentum des Freistaates Bayern stehenden Gebäuden sind im Rahmen verfügbarer Haushaltsmittel in angemessener Auslegung Anlagen zur Erzeugung von Strom aus solarer Strahlungsenergie zu errichten und betreiben. ²Eine angemessene Auslegung nach Satz 1 liegt vor, wenn die Modulfläche mindestens einem Drittel der geeigneten Dachfläche entspricht. ³Dachflächen sind insbesondere nicht geeignet, soweit sie der Belichtung oder Be- und Entlüftung dienen. ⁴Bei geneigten Dachflächen müssen die Module dachparallel errichtet werden oder in die Dachfläche integriert sein.
-
-(2) ¹Die Eigentümer von Nichtwohngebäuden, deren Antrag auf Baugenehmigung oder deren vollständige Bauvorlagen
-
-- 1\. ab dem 1. März 2023 für Gebäude, die ausschließlich gewerblicher oder industrieller Nutzung zu dienen bestimmt sind, oder
-- 2\. ab dem 1. Juli 2023 für sonstige Nichtwohngebäude
-
-eingehen, haben sicherzustellen, dass Anlagen in angemessener Auslegung zur Erzeugung von Strom aus solarer Strahlungsenergie auf den hierfür geeigneten Dachflächen errichtet und betrieben werden. ²Die Pflichten nach Satz 1 gelten auch bei vollständiger Erneuerung der Dachhaut eines Gebäudes, die ab dem 1. Januar 2025 begonnen wird. ³Abs. 1 Satz 2 bis 4 gilt entsprechend.
-
-(3) Die Abs. 1 und 2 sind nicht anzuwenden auf
-
-- 1\. Gebäude mit einer Dachfläche bis zu 50 m²,
-- 2\. Wohngebäuden dienende Gebäude oder Gebäudeteile wie Garagen, Carports oder Schuppen,
-- 3\. unterirdische Bauten,
-- 4\. Gewächshäuser,
-- 5\. Traglufthallen und Zelte,
-- 6\. vorübergehend aufgestellte oder benutzbare Gebäude.
-
-(4) ¹Die Eigentümer von Wohngebäuden, deren Antrag auf Baugenehmigung oder deren vollständige Bauvorlagen ab dem 1. Januar 2025 eingehen, sollen sicherstellen, dass Anlagen in angemessener Auslegung zur Erzeugung von Strom aus solarer Strahlungsenergie auf den hierfür geeigneten Dachflächen errichtet und betrieben werden. ²Dies gilt auch bei vollständiger Erneuerung der Dachhaut eines Gebäudes, die ab dem 1. Januar 2025 begonnen wird. ³Abs. 1 Satz 2 bis 4 gilt entsprechend. ⁴Die Abs. 5 und 6 gelten entsprechend.
-
-(5) Die Pflichten nach Abs. 1 und 2 entfallen, soweit ihre Erfüllung
-
-- 1\. anderen öffentlich-rechtlichen Pflichten, insbesondere solchen aus einer städtebaulichen Satzung oder einer Satzung nach Art. 81, widerspricht, oder
-- 2\. im Einzelfall
-  - a) technisch unmöglich ist oder
-  - b) wegen besonderer Umstände, durch einen unangemessenen Aufwand oder in sonstiger Weise zu einer unbilligen Härte führen würde, insbesondere wenn glaubhaft gemacht wird, dass die erforderlichen Aufwendungen innerhalb der üblichen Nutzungsdauer nicht erwirtschaftet werden können.
-
-(6) Die Pflichten nach den Abs. 1 und 2 gelten für Gebäude, die der Nutzungspflicht erneuerbarer Energien des Gebäudeenergiegesetzes unterfallen, als erfüllt, wenn solarthermische Anlagen oder Anlagen für Strom aus solarer Strahlungsenergie errichtet und betrieben werden, mit denen mindestens 15 % des Wärme- und Kälteenergiebedarfs gedeckt werden.
+#### Art. 44a (aufgehoben)
 
 <!-- gliederung id="dritterteil-abschnittvii" ebene="2" -->
 ### Abschnitt VII Nutzungsbedingte Anforderungen
@@ -869,15 +836,16 @@ eingehen, haben sicherzustellen, dass Anlagen in angemessener Auslegung zur Erze
 
 (1) ¹Jede Wohnung muss eine Küche oder Kochnische haben. ²Fensterlose Küchen oder Kochnischen sind zulässig, wenn eine wirksame Lüftung gewährleistet ist.
 
-(2) Für Gebäude der Gebäudeklassen 3 bis 5 sind für jede Wohnung ein ausreichend großer Abstellraum und, soweit die Wohnungen nicht nur zu ebener Erde liegen, leicht erreichbare und gut zugängliche Abstellräume für Kinderwagen, Fahrräder und Mobilitätshilfen erforderlich.
+(2) ¹Für Gebäude der Gebäudeklassen 3 bis 5 sind
+
+- 1\. für jede Wohnung ein ausreichend großer Abstellraum und
+- 2\. leicht erreichbare und gut zugängliche Abstellräume für Kinderwagen, Fahrräder und Mobilitätshilfen, soweit die Wohnungen nicht zu ebener Erde liegen,
+
+erforderlich. ²Satz 1 Nr. 2 gilt nicht, soweit die Anforderungen wegen schwieriger Geländeverhältnisse, ungünstiger vorhandener Bebauung oder wegen des Einbaus eines sonst nicht erforderlichen Aufzugs nur mit einem unverhältnismäßigen Mehraufwand erfüllt werden können.
 
 (3) Jede Wohnung muss ein Bad mit Badewanne oder Dusche und eine Toilette haben.
 
 (4) ¹In Wohnungen müssen Schlafräume und Kinderzimmer sowie Flure, die zu Aufenthaltsräumen führen, jeweils mindestens einen Rauchwarnmelder haben. ²Die Rauchwarnmelder müssen so eingebaut oder angebracht und betrieben werden, dass Brandrauch frühzeitig erkannt und gemeldet wird. ³Die Eigentümer vorhandener Wohnungen sind verpflichtet, jede Wohnung bis zum 31. Dezember 2017 entsprechend auszustatten. ⁴Die Sicherstellung der Betriebsbereitschaft obliegt den unmittelbaren Besitzern, es sei denn, der Eigentümer übernimmt diese Verpflichtung selbst.
-
-(5) Sollen Nutzungseinheiten mit Aufenthaltsräumen in bestandsgeschützten Gebäuden in Wohnraum umgewandelt werden, sind auf bestehende Bauteile Art. 6, 25, 26, 28, 29 und 30 nicht anzuwenden.
-
-(6) ¹Sollen bestandsgeschützte Gebäude zur Schaffung von Wohnraum erstmals um nicht mehr als ein Geschoss aufgestockt werden, so sind auf bestehende Bauteile die Art. 25 bis 29 und 32 bis 34 nicht anzuwenden. ²Im Bereich der Aufstockung gelten die Anforderungen an die bisherige Gebäudeklasse. ³In den Wänden notwendiger Treppenräume müssen Öffnungen zu Kellergeschossen mindestens feuerhemmende und selbstschließende Abschlüsse haben. ⁴Soweit bei bestehenden Gebäuden in notwendigen Treppenräumen die Treppe selbst oder Wand- und Deckenbekleidungen aus brennbaren Baustoffen bestehen, müssen Öffnungen zu Nutzungseinheiten im Bereich der Aufstockung mindestens feuerhemmende und selbstschließende Abschlüsse haben. ⁵Soweit in notwendigen Treppenräumen keine Fenster nach Art. 33 Abs. 8 Satz 2 Nr.1 vorhanden sind, ist an oberster Stelle eine Öffnung nach Art. 33 Abs. 8 Satz 2 Nr. 2 zu schaffen. ⁶Der zweite Rettungsweg nach Art. 31 Abs. 2 Satz 2 ist nachzuweisen.
 
 <!-- norm id="art47" -->
 #### Art. 47 Stellplätze, Verordnungsermächtigung
@@ -913,6 +881,41 @@ eingehen, haben sicherzustellen, dass Anlagen in angemessener Auslegung zur Erze
 müssen in allen der zweckentsprechenden Nutzung dienenden Teilen barrierefrei sein.
 
 (4) ¹Die Abs. 1 bis 3 gelten nicht, soweit die Anforderungen wegen schwieriger Geländeverhältnisse, wegen ungünstiger vorhandener Bebauung oder im Hinblick auf die Sicherheit der Menschen mit Behinderung oder alten Menschen oder bei Anlagen nach Abs. 1 auch wegen des Einbaus eines sonst nicht erforderlichen Aufzugs nur mit einem unverhältnismäßigen Mehraufwand erfüllt werden können. ²Bei bestehenden baulichen Anlagen im Sinn der Abs. 2 und 3 soll die Bauaufsichtsbehörde verlangen, dass ein gleichwertiger Zustand hergestellt wird, wenn das technisch möglich und dem Eigentümer wirtschaftlich zumutbar ist.
+
+<!-- gliederung id="dritterteil-abschnittviii" ebene="2" -->
+### Abschnitt VIII Umbau
+
+<!-- norm id="art48a" -->
+#### Art. 48a Umbau, Feuerwiderstand von Bauteilen
+
+¹Werden rechtmäßig bestehende Gebäude einmalig um ein Geschoss aufgestockt, wird in ihnen das Dachgeschoss ausgebaut oder werden Nutzungseinheiten mit Aufenthaltsräumen umgenutzt oder geändert (Umbau), sind für die Bemessung oder Klassifizierung bestehender tragender oder raumabschließender Bauteile im Hinblick auf die Feuerwiderstandsfähigkeit keine neuen Nachweise nach den Art. 15 und 17 erforderlich. ²Dies gilt auch beim Anschluss neuer Bauteile.
+
+<!-- norm id="art48b" -->
+#### Art. 48b Umbau zur Wohnraumschaffung
+
+(1) ¹Bei Umbauten zur Schaffung von Wohnraum gilt:
+
+- 1\. auf bestehende Bauteile finden die Art. 6, 25 bis 30, 32, 33 Abs. 1 und 3 bis 8 und Art. 34 keine Anwendung;
+- 2\. im Bereich bestehender Aufenthaltsräume finden die Art. 13 und 45 keine Anwendung;
+- 3\. für den Umbau gelten die an die bisherige Gebäudeklasse gestellten Anforderungen, ausgenommen Art. 26 Abs. 3 bis 5.
+
+²Bei Gebäuden der bisherigen Gebäudeklasse 3, 4 oder 5 genügt es, wenn nach dem Umbau
+
+- 1\. im obersten Geschoss Decken und Trennwände feuerhemmend sind, soweit sie vom Umbau berührt sind,
+- 2\. eingeschossige Aufstockungen wie Geschosse im Dachraum nach Art. 25 Abs. 1 Satz 3 Nr. 1 behandelt werden,
+- 3\. tragende Teile notwendiger Treppen im Bereich der Fortführung um ein Geschoss aus nichtbrennbaren Baustoffen oder feuerhemmend sind,
+- 4\. in notwendigen Treppenräumen
+  - a) Öffnungen zu Kellergeschossen mindestens feuerhemmende dicht- und selbstschließende Abschlüsse haben,
+  - b) soweit die tragenden Teile der Treppe weder nichtbrennbar noch feuerhemmend sind oder Wand- und Deckenbekleidungen aus brennbaren Baustoffen bestehen, neue Öffnungen zu Nutzungseinheiten im Bereich des Umbaus mindestens feuerhemmende, rauchdichte und selbstschließende Abschlüsse haben und
+  - c) soweit keine Fenster nach Art. 33 Abs. 8 Satz 2 Nr. 1 vorhanden sind, an oberster Stelle eine Öffnung nach Art. 33 Abs. 8 Satz 2 Nr. 2 geschaffen wird.
+
+³Für Vorhaben nach Satz 1 gilt Art. 32 Abs. 6 Satz 2 Nr. 1 nur für die Fortführung bereits bestehender beidseitiger Handläufe.
+
+(2) Abs. 1 Satz 1 Nr. 3 und Satz 2 Nr. 1 ist für die vom Umbau berührten Bauteile nicht anzuwenden, wenn für sie bereits ein besseres Brandverhalten nachgewiesen war.
+
+(3) Abs. 1 gilt nicht für Hochhäuser und für Gebäude, die infolge des Umbaus einen Sonderbautatbestand nach Art. 2 Abs. 4 erfüllen.
+
+(4) Auf Vorhaben nach Abs. 1 findet Art. 47 keine Anwendung.
 
 <!-- gliederung id="vierterteil" ebene="1" -->
 ## Vierter Teil Die am Bau Beteiligten
@@ -1026,7 +1029,7 @@ angehören, die jeweils mindestens ein Amt der Besoldungsgruppe A 13 innehaben u
 - 3\. folgende Energiegewinnungsanlagen:
   - a) Solarenergieanlagen und Sonnenkollektoren
     - aa) in, auf und an Dach- und Außenwandflächen sowie, soweit sie in, auf oder an einer bestehenden baulichen Anlage errichtet werden, die damit verbundene Änderung der Nutzung oder der äußeren Gestalt der Anlage,
-    - bb) die gemäß § 35 Abs. 1 Nr. 8 BauGB zulässig sind, im Übrigen gebäudeunabhängig mit einer Höhe bis zu 3 m und einer Gesamtlänge bis zu 9 m,
+    - bb) die gemäß § 35 Abs. 1 Nr. 8 Buchst. b BauGB zulässig sind, im Übrigen gebäudeunabhängig mit einer Höhe bis zu 3 m und einer Gesamtlänge bis zu 9 m,
   - b) Kleinwindkraftanlagen mit einer freien Höhe bis zu 15 m,
   - c) Blockheizkraftwerke,
 - 4\. folgende Anlagen der Versorgung:
@@ -1096,7 +1099,7 @@ angehören, die jeweils mindestens ein Amt der Besoldungsgruppe A 13 innehaben u
   - f) transparente Wetterschutzeinrichtungen, die auf Masten mit einer Höhe bis zu 10 m befestigt werden und einem Betrieb der gartenbaulichen Erzeugung im Sinn von § 35 Abs. 1 Nr. 2 BauGB dienen,
   - g) andere unbedeutende Anlagen oder unbedeutende Teile von Anlagen wie Hauseingangsüberdachungen, Markisen, Rollläden, Terrassen, Maschinenfundamente, Straßenfahrzeugwaagen, Pergolen, Jägerstände, Wildfütterungen, Bienenfreistände, Taubenhäuser, Hofeinfahrten und Teppichstangen,
 - 17\. alle baulichen Anlagen inländischer öffentlicher Stellen auf Militärgelände,
-- 18\. Dachgeschossausbauten zu Wohnzwecken einschließlich der Errichtung von Dachgauben und im Anwendungsbereich des § 34 Abs. 1 Satz 1 BauGB der Einbau weiterer Wohnungen in bestehende Gebäude, wenn die Konstruktion und die äußere Gestalt des Gebäudes im Übrigen nicht verändert werden.
+- 18\. Dachgeschossausbauten zu Wohnzwecken einschließlich der Errichtung von Dachgauben sowie Dacheinschnitten und im Anwendungsbereich des § 34 Abs. 1 Satz 1 BauGB der Einbau weiterer Wohnungen in bestehende Gebäude, wenn die Konstruktion und die äußere Gestalt des Gebäudes im Übrigen nicht verändert werden.
 
 (2) Unbeschadet des Abs. 1 sind verfahrensfrei
 
@@ -1118,7 +1121,7 @@ im Geltungsbereich einer städtebaulichen oder einer Satzung nach Art. 81, die R
 - 2\. Antennen und Antennen tragende Masten für den Mobilfunk und die zugehörigen Versorgungseinheiten mit einem Brutto-Rauminhalt bis zu 30 m³, die zur Schließung von Versorgungslücken für längstens 24 Monate aufgestellt werden,
 - 3\. Instandsetzungsarbeiten.
 
-²Für nach Satz 1 Nr. 1 verfahrensfreie Anlagen gelten die Art. 61 bis 62b entsprechend. ³Für nach Satz 1 Nr. 2 verfahrensfreie Anlagen sowie Instandsetzungsarbeiten nach Satz 1 Nr. 3 gelten die Art. 61, 62, 62a Abs. 1, 2 Satz 1, 3 und 4 sowie Art. 62b Abs. 1 entsprechend. ⁴Der Bauherr hat die Aufstellung verfahrensfreier Anlagen nach Satz 1 Nr. 2 sowie Instandsetzungsarbeiten nach Satz 1 Nr. 3 mindestens zwei Wochen vorher der Bauaufsichtsbehörde anzuzeigen.
+²Für nach Satz 1 Nr. 1 verfahrensfreie Anlagen gelten die Art. 61 bis 62b entsprechend. ³Für nach Satz 1 Nr. 2 verfahrensfreie Anlagen sowie Instandsetzungsarbeiten nach Satz 1 Nr. 3 gelten die Art. 61, 62, 62a Abs. 1, 2 Satz 1, 3 und 4 entsprechend. ⁴Der Bauherr hat die Aufstellung verfahrensfreier Anlagen nach Satz 1 Nr. 2 sowie Instandsetzungsarbeiten nach Satz 1 Nr. 3 mindestens zwei Wochen vorher der Bauaufsichtsbehörde anzuzeigen.
 
 (4) Verfahrensfrei ist die Änderung der Nutzung von Anlagen, wenn
 
@@ -1336,7 +1339,7 @@ im Geltungsbereich einer städtebaulichen oder einer Satzung nach Art. 81, die R
 (2) ¹Der Brandschutznachweis muss durch einen Prüfsachverständigen für Brandschutz bescheinigt sein oder wird bauaufsichtlich geprüft bei
 
 - 1\. Sonderbauten,
-- 2\. Mittel- und Großgaragen im Sinn der Rechtsverordnung nach Art. 80 Abs. 1 Satz 1 Nr. 3,
+- 2\. Großgaragen im Sinn der Rechtsverordnung nach Art. 80 Abs. 1 Satz 1 Nr. 3,
 - 3\. Gebäuden der Gebäudeklasse 5.
 
 ²Im Übrigen wird der Brandschutznachweis nicht geprüft.
@@ -1347,9 +1350,8 @@ im Geltungsbereich einer städtebaulichen oder einer Satzung nach Art. 81, die R
 (1) ¹Die Bauaufsichtsbehörde soll Abweichungen von Anforderungen dieses Gesetzes und auf Grund dieses Gesetzes erlassener Vorschriften zulassen, wenn sie unter Berücksichtigung des Zwecks der jeweiligen Anforderung und bei Würdigung sowohl gesetzlich definierter überragender öffentlicher wie auch öffentlich-rechtlich geschützter nachbarlicher Interessen mit den öffentlichen Belangen, insbesondere den Anforderungen des Art. 3 Satz 1 vereinbar sind. ²Dies gilt insbesondere für
 
 - 1\. Vorhaben, die der Weiternutzung bestehender Gebäude dienen,
-- 2\. Abweichungen von den Anforderungen des Art. 6, wenn ein rechtmäßig errichtetes Gebäude durch ein Gebäude höchstens gleicher Abmessung und Gestalt ersetzt wird,
-- 3\. Vorhaben zur Energieeinsparung und Nutzung erneuerbarer Energien,
-- 4\. Vorhaben zur Erprobung neuer Bau- und Wohnformen.
+- 2\. Vorhaben zur Energieeinsparung und Nutzung erneuerbarer Energien,
+- 3\. Vorhaben zur Erprobung neuer Bau- und Wohnformen.
 
 ³Der Zulassung einer Abweichung bedarf es nicht, wenn bautechnische Nachweise durch einen Prüfsachverständigen bescheinigt werden oder in den Fällen des Abs. 2 Satz 2 Halbsatz 1 das Vorliegen der Voraussetzung für eine Abweichung durch ihn bescheinigt wird. ⁴Art. 81a Abs. 1 Satz 2 bleibt unberührt.
 
@@ -1478,7 +1480,7 @@ der Bauaufsichtsbehörde vorliegen.
 
 (1) Sind in ihnen keine anderen Fristen bestimmt, erlöschen die Baugenehmigung und die Teilbaugenehmigung, wenn innerhalb von vier Jahren nach ihrer Erteilung mit der Ausführung des Bauvorhabens nicht begonnen oder die Bauausführung vier Jahre unterbrochen worden ist; die Einlegung eines Rechtsbehelfs hemmt den Lauf der Frist bis zur Unanfechtbarkeit der Genehmigung.
 
-(2) ¹Die Frist nach Abs. 1 kann auf schriftlichen Antrag jeweils bis zu vier Jahre verlängert werden. ²Sie kann auch rückwirkend verlängert werden, wenn der Antrag vor Fristablauf bei der Bauaufsichtsbehörde eingegangen ist.
+(2) ¹Die Frist nach Abs. 1 kann auf schriftlichen Antrag jeweils bis zu vier Jahre verlängert werden. ²Sie kann auch rückwirkend verlängert werden, wenn der Antrag vor Fristablauf bei der Bauaufsichtsbehörde eingegangen ist. ³Art. 42a BayVwVfG gilt mit der Maßgabe, dass die Frist für die Entscheidung mit Zugang des Antrags beginnt; Art. 68 Abs. 2 Satz 1 Nr. 2 gilt entsprechend.
 
 <!-- norm id="art70" -->
 #### Art. 70 Teilbaugenehmigung
@@ -1611,7 +1613,12 @@ Sind Bauprodukte entgegen Art. 21 mit dem Ü-Zeichen gekennzeichnet, kann die Ba
 - 1\. nach Art. 62a Abs. 2 hinsichtlich des von ihr oder ihm geprüften oder bescheinigten Standsicherheitsnachweises,
 - 2\. nach Art. 62b Abs. 2 hinsichtlich des von ihr oder ihm geprüften oder bescheinigten Brandschutznachweises.
 
-²Bei Gebäuden der Gebäudeklasse 4, ausgenommen Sonderbauten sowie Mittel- und Großgaragen im Sinn der Rechtsverordnung nach Art. 80 Abs. 1 Satz 1 Nr. 3, ist die mit dem Brandschutznachweis übereinstimmende Bauausführung vom Nachweisersteller oder einem anderen Nachweisberechtigten im Sinn des Art. 62b Abs. 1 zu bestätigen. ³Wird die Bauausführung durch einen Prüfsachverständigen bescheinigt oder nach Satz 2 bestätigt, gelten insoweit die jeweiligen bauaufsichtlichen Anforderungen als eingehalten.
+²Bei
+
+- 1\. Gebäuden der Gebäudeklasse 4, ausgenommen Sonderbauten sowie Großgaragen im Sinn der Rechtsverordnung nach Art. 80 Abs. 1 Satz 1 Nr. 3, und
+- 2\. Mittelgaragen im Sinn der Rechtsverordnung nach Art. 80 Abs. 1 Satz 1 Nr. 3, soweit sie nicht Teil eines Sonderbaus oder eines Gebäudes der Gebäudeklasse 5 sind,
+
+ist die mit dem Brandschutznachweis übereinstimmende Bauausführung vom Nachweisersteller oder einem anderen Nachweisberechtigten im Sinn des Art. 62b Abs. 1 zu bestätigen. ³Wird die Bauausführung durch einen Prüfsachverständigen bescheinigt oder nach Satz 2 bestätigt, gelten insoweit die jeweiligen bauaufsichtlichen Anforderungen als eingehalten.
 
 (3) ¹Bei nicht oder nur zum vorübergehenden Aufenthalt einzelner Personen bestimmten oberirdischen eingeschossigen Gebäuden im Sinn des Art. 62a Abs. 2 Satz 3 Nr. 1 ist der Ersteller des Standsicherheitsnachweises nach Art. 62a Abs. 1 auch für die Einhaltung der bauaufsichtlichen Anforderungen an die Standsicherheit bei der Bauausführung verantwortlich; benennt der Bauherr der Bauaufsichtsbehörde einen anderen Tragwerksplaner im Sinn des Art. 62a Abs. 1, ist dieser verantwortlich. ²Ein verantwortlicher Tragwerksplaner im Sinn des Satzes 1 ist nicht erforderlich bei land- oder forstwirtschaftlichen Betriebsgebäuden und gewerblichen Lagergebäuden mit freien Stützweiten von nicht mehr als 12 m und
 
@@ -1655,8 +1662,8 @@ Sind Bauprodukte entgegen Art. 21 mit dem Ü-Zeichen gekennzeichnet, kann die Ba
 - 6\. entgegen Art. 21 Abs. 2 Satz 2 ein Ü-Zeichen nicht oder nicht ordnungsgemäß anbringt,
 - 7\. als Verfügungsberechtigter entgegen Art. 5 Abs. 2 Satz 1 Halbsatz 2 Zu- oder Durchfahrten, Aufstellflächen oder Bewegungsflächen nicht frei hält,
 - 8\. entgegen Art. 55 Abs. 1, Art. 63 Abs. 1 Satz 1 oder Art. 70 bauliche Anlagen errichtet, ändert oder benutzt oder entgegen Art. 57 Abs. 5 Satz 2 eine Beseitigung nicht oder nicht rechtzeitig anzeigt,
-- 9\. entgegen Art. 58 Abs. 3 Satz 5 und 6, auch in Verbindung mit Satz 7, mit der Ausführung eines Bauvorhabens beginnt,
-- 10\. entgegen Art. 72 Abs. 2 Satz 1 fliegende Bauten aufstellt oder einer nach Art. 72 Abs. 2 Satz 3 mit einer Ausführungsgenehmigung verbundenen vollziehbaren Auflage zuwiderhandelt oder entgegen Art. 72 Abs. 5 Satz 1 die Aufstellung eines fliegenden Baus nicht oder nicht rechtzeitig anzeigt oder entgegen Art. 72 Abs. 5 Satz 2 einen fliegenden Bau in Gebrauch nimmt,
+- 9\. entgegen Art. 58 Abs. 2 Satz 5 und 6, auch in Verbindung mit Satz 7, mit der Ausführung eines Bauvorhabens beginnt,
+- 10\. entgegen Art. 72 Abs. 2 Satz 1 fliegende Bauten aufstellt oder einer nach Art. 72 Abs. 2 Satz 3 mit einer Ausführungsgenehmigung verbundenen vollziehbaren Auflage zuwiderhandelt oder entgegen Art. 72 Abs. 6 Satz 1 die Aufstellung eines fliegenden Baus nicht oder nicht rechtzeitig anzeigt oder entgegen Art. 72 Abs. 6 Satz 2 einen fliegenden Bau in Gebrauch nimmt,
 - 11\. entgegen Art. 68 Abs. 6, auch in Verbindung mit Art. 57 Abs. 5 Satz 5, mit der Bauausführung, der Ausführung eines Bauabschnitts oder der Beseitigung einer Anlage beginnt, entgegen Art. 78 Abs. 1 Bauarbeiten fortsetzt, entgegen Art. 78 Abs. 2 Satz 1 in Verbindung mit Satz 2 die Aufnahme der Nutzung nicht, nicht rechtzeitig oder nicht richtig anzeigt oder entgegen Art. 78 Abs. 3 Feuerstätten, Verbrennungsmotoren oder Blockheizkraftwerke in Betrieb nimmt,
 - 12\. entgegen Art. 68 Abs. 8 den Ausführungsbeginn oder die Wiederaufnahme der Bauarbeiten nicht oder nicht rechtzeitig mitteilt,
 - 13\. entgegen Art. 50 Abs. 1 Satz 1 keine geeigneten Beteiligten bestellt oder entgegen Art. 50 Abs. 1 Satz 5 eine Mitteilung nicht oder nicht rechtzeitig erstattet oder entgegen Art. 50 Abs. 1 Satz 4 oder entgegen Art. 52 Abs. 1 Satz 2 und 3 die erforderlichen Nachweise und Unterlagen nicht bereithält,
@@ -1762,7 +1769,7 @@ in den jeweils geltenden Fassungen zu bestimmen, soweit nicht durch Bundesgesetz
   - a) eine Erhöhung auf bis zu 1,0 H, mindestens 3 m, insbesondere, wenn dies die Erhaltung des Ortsbildes im Gemeindegebiet oder in Teilen des Gemeindegebiets bezweckt oder der Verbesserung oder Erhaltung der Wohnqualität dient,
   - b) eine Verkürzung auf bis zu 0,4 H, mindestens 3 m, in Gemeinden mit mehr als 250 000 Einwohnern, wenn eine ausreichende Belichtung und Belüftung sowie der Brandschutz gewährleistet sind.
 
-(2) ¹Örtliche Bauvorschriften können auch durch Bebauungsplan oder, soweit das Baugesetzbuch dies vorsieht, durch andere Satzungen nach den Vorschriften des Baugesetzbuchs erlassen werden. ²In diesen Fällen sind, soweit das Baugesetzbuch kein abweichendes Verfahren regelt, die Vorschriften des Ersten und des Dritten Abschnitts des Ersten Teils, des Ersten Abschnitts des Zweiten Teils des Ersten Kapitels, die §§ 13, 13a, 13b, 30, 31, 33, 36, 214 und 215 BauGB entsprechend anzuwenden.
+(2) ¹Örtliche Bauvorschriften können auch durch Bebauungsplan oder, soweit das Baugesetzbuch dies vorsieht, durch andere Satzungen nach den Vorschriften des Baugesetzbuchs erlassen werden. ²In diesen Fällen sind, soweit das Baugesetzbuch kein abweichendes Verfahren regelt, die Vorschriften des Ersten und des Dritten Abschnitts des Ersten Teils, des Ersten Abschnitts des Zweiten Teils des Ersten Kapitels, die §§ 13, 13a, 13b, 30, 31, 33, 36, 36a, 214 und 215 BauGB entsprechend anzuwenden.
 
 (3) ¹Anforderungen nach den Abs. 1 und 2 können in der Satzung auch zeichnerisch gestellt werden. ²Die zeichnerischen Darstellungen können auch dadurch bekannt gemacht werden, dass sie bei der erlassenden Behörde zur Einsicht ausgelegt werden. ³Hierauf ist in der Satzung hinzuweisen.
 
@@ -1860,7 +1867,7 @@ Die Mindestabstände nach Art. 82 und 82a finden keine Anwendung auf Flächen in
 
 (6) Soweit § 20 Abs. 1 BauNVO zur Begriffsbestimmung des Vollgeschosses auf Landesrecht verweist, gilt insoweit Art. 2 Abs. 5 in der bis zum 31. Dezember 2007 geltenden Fassung fort.
 
-(7) ¹Die Vorschrift zur Genehmigungsfiktion gemäß Art. 68 Abs. 2 Satz 1 gilt für ab dem 1. Mai 2021 eingereichte Bauanträge ²Die Vorschrift zur Genehmigungsfiktion gemäß Art. 68 Abs. 2 Satz 2 gilt für ab dem 1. Oktober 2023 eingereichte Bauanträge.
+(7) ¹Die Vorschrift zur Genehmigungsfiktion gemäß Art. 68 Abs. 2 Satz 1 gilt für ab dem 1. Mai 2021 eingereichte Bauanträge ²Die Vorschrift zur Genehmigungsfiktion gemäß Art. 68 Abs. 2 Satz 2 gilt für ab dem 1. Oktober 2023 eingereichte Bauanträge. ³Die Vorschrift zur Genehmigungsfiktion gemäß Art. 69 Abs. 2 Satz 3 gilt für ab dem 1. Januar 2027 eingereichte Anträge.
 
 (8) Art. 65 Abs. 3 findet keine Anwendung auf Bauanträge, die vor dem 1. März 2023 eingereicht worden sind.
 

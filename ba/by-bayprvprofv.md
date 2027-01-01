@@ -2,14 +2,15 @@
 land: BY
 abkuerzung: PrVProfV
 titel: Verordnung über die Gewährung von Prüfervergütungen an Professoren und Professorinnen bei den Prüfungen im Bereich der Justizverwaltung
-stand: Fassung gültig ab 01.09.2024
-gilt_ab: '2024-09-01'
+kurztitel: Prüfervergütungsverordnung Professoren Justizverwaltung
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayPrVProfV
 ---
 
 # Verordnung über die Gewährung von Prüfervergütungen an Professoren und Professorinnen bei den Prüfungen im Bereich der Justizverwaltung (PrVProfV)
 
-Stand: Fassung gültig ab 01.09.2024
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayPrVProfV>
 
@@ -23,21 +24,19 @@ Auf Grund von Art. 29 und 32 Abs. 7 des Bayerischen Besoldungsgesetzes (BayBesG)
 <!-- norm id="par1" -->
 ## § 1 Erste Juristische Staatsprüfung
 
-¹Beamtete wissenschaftliche Mitarbeiter und Mitarbeiterinnen, Professoren und Professorinnen, Juniorprofessoren und Juniorprofessorinnen sowie Nachwuchsprofessoren und Nachwuchsprofessorinnen erhalten für ihre Mitwirkung bei der Ersten Juristischen Staatsprüfung folgende Vergütung:
+Beamtete wissenschaftliche Mitarbeiter und Mitarbeiterinnen, Professoren und Professorinnen, Juniorprofessoren und Juniorprofessorinnen sowie Nachwuchsprofessoren und Nachwuchsprofessorinnen erhalten für ihre Mitwirkung bei der Ersten Juristischen Staatsprüfung folgende Vergütung:
 
 |  |  |  |
 |---|---|---|
 | 1. | Für die Erstellung des Entwurfs einer vom Prüfungsausschuss angenommenen Aufgabe mit Lösung | 621,92 €, |
 | 2. | für die Überprüfung des Entwurfs einer Aufgabe | 207,31 €, |
 | 3. | für die Bewertung der schriftlichen Arbeiten |  |
-|  | für jede Erst- und Zweitbewertung je Arbeit | 13,84 €, |
+|  | für jede Erst- und Zweitbewertung je Arbeit | 20,00 €, |
 | 4. | für den Stichentscheid |  |
-|  | für jede mit Stichentscheid bewertete Arbeit | 13,84 €, |
-|  | mindestens jedoch je Aufgabe | 83,04 €, |
+|  | für jede mit Stichentscheid bewertete Arbeit | 20,00 €, |
+|  | mindestens jedoch je Aufgabe | 120,00 €, |
 | 5. | für die mündliche Prüfung |  |
 |  | für jeden Prüfer und jede Prüferin je Prüfling | 20,04 €. |
-
-²Die Vergütungssätze gelten bereits für den mündlichen Teil des Termins 2024/1 der Ersten Juristischen Staatsprüfung.
 
 <!-- norm id="par2" -->
 ## § 2 Nachprüfungsverfahren und verwaltungsgerichtliche Verfahren

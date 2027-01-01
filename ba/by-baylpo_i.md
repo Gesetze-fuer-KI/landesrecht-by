@@ -3,14 +3,14 @@ land: BY
 abkuerzung: LPO I
 titel: Ordnung der Ersten Prüfung für ein Lehramt an öffentlichen Schulen
 kurztitel: Lehramtsprüfungsordnung I
-stand: Fassung gültig ab 15.12.2026
-gilt_ab: '2026-12-15'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayLPO_I
 ---
 
 # Ordnung der Ersten Prüfung für ein Lehramt an öffentlichen Schulen (LPO I)
 
-Stand: Fassung gültig ab 15.12.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayLPO_I>
 
@@ -253,7 +253,7 @@ Die Erste Lehramtsprüfung ist nicht bestanden, wenn die Erste Staatsprüfung ni
 (2) ¹Besteht der Verdacht des Besitzes nicht zugelassener Hilfsmittel, so sind in der schriftlichen Prüfung die Aufsichtführenden und in der mündlichen Prüfung die prüfungsberechtigten Personen und die in § 7 Abs. 4 Satz 3 genannten Personen befugt, diese sicherzustellen; für praktische Prüfungen gilt dies je nach Art der Durchführung (§ 27 Abs. 2) entsprechend. ²Der Prüfungsteilnehmer oder die Prüfungsteilnehmerin ist verpflichtet, an der Aufklärung mitzuwirken und die Hilfsmittel herauszugeben. ³Hilfsmittel, die wegen einer Veränderung beanstandet werden, sind dem Prüfungsteilnehmer oder der Prüfungsteilnehmerin bis zur Ablieferung der betreffenden Prüfungsarbeit, längstens bis zum Ende der dafür vorgesehenen Arbeitszeit zu belassen. ⁴Bei Verhinderung einer Sicherstellung, Verweigerung der Mitwirkung an der Aufklärung oder Herausgabe der Hilfsmittel und in den Fällen der Veränderung in den Hilfsmitteln nach Beanstandung wird die betreffende Prüfungsleistung mit der Note „ungenügend“ bewertet.
 
 <!-- norm id="par14" -->
-#### § 14 Wiederholung der Prüfung bei Nichtbestehen
+#### § 14 Wiederholung der Prüfung nach Nichtbestehen
 
 (1) ¹Eine Erste Staatsprüfung, die nicht bestanden ist oder als nicht bestanden gilt, kann einmal wiederholt werden. ²Die Prüfung muss spätestens zum übernächsten Termin, bei nur jährlicher Durchführung der Prüfung zum nächsten Termin wiederholt werden. ³Das Prüfungsamt kann bei Verhinderung durch Erkrankung, die grundsätzlich durch das Zeugnis eines Gesundheitsamts nachzuweisen ist, und aus anderen zwingenden Gründen auf Antrag die in Satz 2 festgelegte Frist verlängern. ⁴Wird die in Satz 2 festgelegte bzw. nach Satz 3 verlängerte Frist überschritten, so kann die Prüfung nicht mehr wiederholt werden. ⁵Der Antrag auf Zulassung zur Wiederholungsprüfung ist beim Prüfungsamt bei Anmeldung zur nächsten Prüfung innerhalb von zwei Wochen nach Mitteilung der Prüfungsergebnisse, bei Anmeldung zur übernächsten Prüfung innerhalb der Anmeldefrist für diese Prüfung zu stellen.
 
@@ -268,7 +268,7 @@ Die Erste Lehramtsprüfung ist nicht bestanden, wenn die Erste Staatsprüfung ni
 
 (2) ¹Von der Ersten Staatsprüfung können das Fach Erziehungswissenschaften und ein die Erweiterung des Studiums begründendes Fach im Sinn von Abs. 1 Satz 2 gesondert, im Übrigen kann die Erste Staatsprüfung nur im Ganzen wiederholt werden. ²Eine mit mindestens „ausreichend“ bewertete schriftliche Hausarbeit ist auf Antrag anzurechnen. ³§ 14 Abs. 2 Satz 2 gilt entsprechend.
 
-(3) ¹Auf die Fortsetzung der Wiederholungsprüfung kann jederzeit verzichtet werden. ²Der Verzicht muss dem Prüfungsamt unverzüglich schriftlich mitgeteilt werden. ³Die Prüfung gilt dann als nicht abgelegt; sie kann nicht mehr wiederholt werden.
+(3) ¹Auf die Fortsetzung der Wiederholungsprüfung kann jederzeit verzichtet werden. ²Der Verzicht muss dem Prüfungsamt unverzüglich in Textform mitgeteilt werden. ³Die Prüfung gilt dann als nicht abgelegt; sie kann nicht mehr wiederholt werden.
 
 (4) ¹Bei der Ersten Staatsprüfung im Fach Erziehungswissenschaften und bei der Ersten Staatsprüfung in einem die Erweiterung des Studiums begründenden Fach im Sinn von Abs. 1 Satz 2 gilt das bessere Prüfungsergebnis. ²Im Übrigen richtet sich die Wahl des Prüfungsergebnisses nach § 37 Abs. 1 Satz 2 und 3 APO.
 
@@ -347,7 +347,7 @@ Die Erste Lehramtsprüfung ist nicht bestanden, wenn die Erste Staatsprüfung ni
 <!-- norm id="par21" -->
 #### § 21 Bekanntmachung der Prüfungen, Prüfungstermine
 
-¹Die Erste Staatsprüfung wird jeweils mindestens sechs Monate vor Beginn der schriftlichen oder praktischen Prüfungsarbeiten im Staatsanzeiger unter Hinweis auf den Prüfungszeitraum und auf die Zulassungsvoraussetzungen ausgeschrieben. ²In der Bekanntmachung wird eine Frist für die Einreichung der Meldungen zur Prüfung festgesetzt. ³Für die Rechtzeitigkeit der Meldung ist der Eingang bei der nach § 24 Abs. 1 zuständigen Stelle maßgeblich. ⁴Die Einzeltermine für die schriftlichen, mündlichen und praktischen Prüfungen werden jeweils spätestens zwei Wochen vorher durch Aushang an den Außenstellen des Prüfungsamts bekannt gegeben, sofern den Prüfungsteilnehmerinnen und Prüfungsteilnehmern die Prüfungstermine nicht zu einem früheren Zeitpunkt schriftlich bekannt gegeben wurden. ⁵Muss der Termin einer Prüfung auf einen späteren Zeitpunkt verlegt werden, so muss die Mitteilung hierüber den betroffenen Prüfungsteilnehmern und Prüfungsteilnehmerinnen spätestens am fünften Tag vor dem neuen Termin schriftlich zugehen. ⁶Auf Antrag des Prüfungsteilnehmers oder der Prüfungsteilnehmerin kann bei Verlegung einer mündlichen Prüfung oder einer praktischen Prüfung gemäß § 27 Abs. 2 Satz 2 von der Bestimmung des Satzes 5 abgewichen werden.
+¹Die Erste Staatsprüfung wird jeweils mindestens sechs Monate vor Beginn der schriftlichen oder praktischen Prüfungsarbeiten im Bayerischen Ministerialblatt unter Hinweis auf den Prüfungszeitraum und auf die Zulassungsvoraussetzungen ausgeschrieben. ²In der Bekanntmachung wird eine Frist für die Einreichung der Meldungen zur Prüfung festgesetzt. ³Für die Rechtzeitigkeit der Meldung ist der Eingang bei der nach § 24 Abs. 1 zuständigen Stelle maßgeblich. ⁴Die Einzeltermine für die schriftlichen, mündlichen und praktischen Prüfungen werden jeweils spätestens zwei Wochen vorher durch Aushang an den Außenstellen des Prüfungsamts bekannt gegeben, sofern den Prüfungsteilnehmerinnen und Prüfungsteilnehmern die Prüfungstermine nicht zu einem früheren Zeitpunkt schriftlich bekannt gegeben wurden. ⁵Muss der Termin einer Prüfung auf einen späteren Zeitpunkt verlegt werden, so muss die Mitteilung hierüber den betroffenen Prüfungsteilnehmern und Prüfungsteilnehmerinnen spätestens am fünften Tag vor dem neuen Termin schriftlich zugehen. ⁶Auf Antrag des Prüfungsteilnehmers oder der Prüfungsteilnehmerin kann bei Verlegung einer mündlichen Prüfung oder einer praktischen Prüfung gemäß § 27 Abs. 2 Satz 2 von der Bestimmung des Satzes 5 abgewichen werden.
 
 <!-- norm id="par22" -->
 #### § 22 Studienumfang und Zulassungsvoraussetzungen
@@ -399,7 +399,7 @@ Die Erste Lehramtsprüfung ist nicht bestanden, wenn die Erste Staatsprüfung ni
 
 der für die einzelnen Lehrämter in Abs. 2 genannte Gesamtstudienumfang erhöht sich dann entsprechend. ²Bei den sonstigen Erweiterungen kann die Prüfung gleichzeitig mit der Ersten Staatsprüfung in einer zulässigen Fächerverbindung für das betreffende Lehramt oder später abgelegt werden. ³Zu einer Ersten Staatsprüfung lediglich in einem die Erweiterung des Studiums begründenden Fach kann nur zugelassen werden, wer die Erste Lehramtsprüfung oder eine Prüfung gemäß Art. 6 Abs. 1 Satz 5 BayLBG bereits bestanden hat. ⁴Wer die Befähigung für ein Lehramt gemäß Art. 7 Abs. 1 BayLBG erworben hat, legt die Erste Staatsprüfung in einem die Erweiterung des Studiums begründenden Fach unter den für die nachträgliche Erweiterung (Art. 23 BayLBG) geltenden Bedingungen ab. ⁵Satz 4 gilt entsprechend, wenn die Befähigung für ein Lehramt nach Art. 7 Abs. 2 bis 4 oder Art. 22 BayLBG festgestellt wurde. ⁶Soweit im Fall einer Erweiterung fachliche Zulassungsvoraussetzungen nachzuweisen sind, ist dies bei den entsprechenden Bestimmungen des Zweiten Teils (§§ 32 bis 119) angegeben.
 
-(5) ¹Studierende der Lehrämter an Grund-, Mittel- oder Realschulen, die die Erste Staatsprüfung in der gewählten Fächerverbindung spätestens unmittelbar im Anschluss an die Vorlesungszeit des siebten Semesters und Studierende des Lehramts an Gymnasien oder des Lehramts für Sonderpädagogik, die die Erste Staatsprüfung in der gewählten Fächerverbindung spätestens unmittelbar im Anschluss an die Vorlesungszeit des neunten Semesters ablegen wollen, können gemäß Vorgabe des Prüfungsamts in der Bekanntmachung nach § 21 die Zulassung zur Ersten Staatsprüfung für das angestrebte Lehramt mit einem Studienumfang beantragen, der bis zu 30 Leistungspunkte unter dem in Abs. 2 Nr. 1 bis 4 für das angestrebte Lehramt genannten Gesamtstudienumfang liegt. ²Im Fall der Erweiterung des Studiums mit dem Fach Psychologie mit schulpsychologischem Schwerpunkt oder eines Studiums für das Lehramt an Gymnasien in einer Fächerverbindung mit Psychologie mit schulpsychologischem Schwerpunkt gelten die Bestimmungen in § 16 Abs. 2 Satz 2 entsprechend. ³Für die Ermittlung der Semesterzahl in Satz 1 gelten die Bestimmungen in § 31 Abs. 3 entsprechend. ⁴Der zum Zeitpunkt der Zulassung noch ausstehende Studienumfang ist innerhalb von sechs Wochen nach Beginn desjenigen Semesters, das unmittelbar auf den Beginn der schriftlichen und praktischen Prüfungen folgt, gegenüber dem Prüfungsamt nachzuweisen. ⁵Die in Satz 1 genannten bis zu 30 Leistungspunkte beziehen sich nicht auf Leistungspunkte, die im Rahmen der schriftlichen Hausarbeit nach § 29 oder der Praktika nach § 34 zu erbringen sind, und auch nicht auf Studienleistungen, die erst in einem auf den Beginn der Ersten Staatsprüfung folgenden Semester erbracht werden. ⁶Abs. 3 bleibt unberührt.
+(5) ¹Studierende der Lehrämter an Grund-, Mittel- oder Realschulen, die die Erste Staatsprüfung in der gewählten Fächerverbindung spätestens unmittelbar im Anschluss an die Vorlesungszeit des siebten Semesters und Studierende des Lehramts an Gymnasien oder des Lehramts für Sonderpädagogik, die die Erste Staatsprüfung in der gewählten Fächerverbindung spätestens unmittelbar im Anschluss an die Vorlesungszeit des neunten Semesters ablegen wollen, können gemäß Vorgabe des Prüfungsamts in der Bekanntmachung nach § 21 die Zulassung zur Ersten Staatsprüfung für das angestrebte Lehramt mit einem Studienumfang beantragen, der bis zu 30 Leistungspunkte unter dem in Abs. 2 Nr. 1 bis 4 für das angestrebte Lehramt genannten Gesamtstudienumfang liegt. ²Im Fall der Erweiterung des Studiums mit dem Fach Psychologie mit schulpsychologischem Schwerpunkt oder eines Studiums für das Lehramt an Gymnasien in einer Fächerverbindung mit Psychologie mit schulpsychologischem Schwerpunkt gelten die Bestimmungen in § 16 Abs. 2 Satz 2 entsprechend. ³Als Semester im Sinn des Satzes 1 gelten die Semester, für die in der gewählten Fächerverbindung des betreffenden Lehramtsstudiengangs an einer Hochschule in der Bundesrepublik Deutschland eine Immatrikulation bestanden hat, außerdem nach § 23 Abs. 1 angerechnete Studienzeiten. ⁴Der zum Zeitpunkt der Zulassung noch ausstehende Studienumfang ist innerhalb von sechs Wochen nach Beginn desjenigen Semesters, das unmittelbar auf den Beginn der schriftlichen und praktischen Prüfungen folgt, gegenüber dem Prüfungsamt nachzuweisen. ⁵Ist einem Prüfungsteilnehmer oder einer Prüfungsteilnehmerin aus Gründen, die er oder sie nicht zu vertreten hat, der Nachweis innerhalb der Frist nicht möglich oder zuzumuten, kann das Prüfungsamt auf Antrag eine Verlängerung um bis zu weitere neun Wochen genehmigen. ⁶Der Antrag ist unverzüglich zu stellen und zu begründen. ⁷§ 17 Abs. 3 Satz 1 und 2 gilt entsprechend für die nachzuweisende Modulprüfung. ⁸Die in Satz 1 genannten bis zu 30 Leistungspunkte beziehen sich nicht auf Leistungspunkte, die im Rahmen der schriftlichen Hausarbeit nach § 29 oder der Praktika nach § 34 zu erbringen sind, und auch nicht auf Studienleistungen, die erst in einem auf den Beginn der Ersten Staatsprüfung folgenden Semester erbracht werden. ⁹Abs. 3 bleibt unberührt.
 
 (6) ¹Zu den einzelnen sportpraktischen und mündlichen sporttheoretischen Prüfungen im Fach Sport und zu den einzelnen Sportarten im Rahmen der Didaktik der Grundschule bzw. der Didaktiken einer Fächergruppe der Mittelschule erfolgen gesonderte Zulassungen. ²Insoweit finden Abs. 1, 2 und 4 Satz 3 keine Anwendung. ³Die Zulassung zur Ersten Staatsprüfung in den übrigen Prüfungsteilen der gewählten Fächerverbindung ist nur möglich, wenn die Prüfungen gemäß Satz 1 abgelegt sind.
 
@@ -407,12 +407,11 @@ der für die einzelnen Lehrämter in Abs. 2 genannte Gesamtstudienumfang erhöht
 
 - 1\. die in Abs. 1 bis 4 vorgeschriebenen Zulassungsvoraussetzungen nicht erfüllt sind,
 - 2\. die Meldefrist versäumt wurde oder die in § 24 Abs. 3 Satz 1 Nr. 1, 3 bis 6 und Abs. 4 geforderten Nachweise nicht innerhalb der Meldefrist erbracht werden. Wurde die Meldefrist ohne Verschulden versäumt, so kann unverzüglich nach Wegfall des Hindernisses ein Antrag auf Nachmeldung gestellt werden. Die Tatsachen zur Begründung des Antrags sind bei der Antragstellung glaubhaft zu machen. Der Antrag ist ausgeschlossen, wenn seit Ablauf der Meldefrist zwei Monate vergangen sind,
-- 3\. die in Abs. 1 bis 4 vorgeschriebenen Zulassungsvoraussetzungen für die Erste Staatsprüfung, für die die Meldung erfolgt ist, nicht im Rahmen eines grundständigen Lehramtsstudiengangs erworben wurden und dabei die Gesamtstudiendauer die in § 31 Abs. 2 Satz 1 für das entsprechende Lehramtsstudium genannte Semesterzahl überschritten hat; § 31 Abs. 2 Satz 4 und Abs. 3 gilt entsprechend,
-- 4\. die Erste Staatsprüfung nach dieser Prüfungsordnung in einem für die Prüfung in der Meldung benannten Fach mit gleichen Prüfungsanforderungen endgültig nicht bestanden wurde oder als endgültig nicht bestanden gewertet wurde,
-- 5\. eine Lehramtsprüfung oder eine sonstige Prüfung, die zum Eintritt in den Vorbereitungsdienst für das angestrebte Lehramt berechtigt, in einem anderen Land in der Bundesrepublik Deutschland erstmalig oder endgültig nicht bestanden wurde und diese der beantragten Prüfung nach dieser Prüfungsordnung gleichartig oder gleichwertig ist,
-- 6\. die Fähigkeit, öffentliche Ämter zu bekleiden und Rechte aus öffentlichen Wahlen zu erlangen, aberkannt wurde,
-- 7\. eine rechtskräftige Verurteilung zu einer Freiheitsstrafe von mindestens einem Jahr wegen einer vorsätzlich begangenen Straftat vorliegt,
-- 8\. auf Grund einer ordnungsrechtlichen Maßnahme durch unanfechtbaren oder vorläufig vollziehbaren Bescheid ein Ausschluss vom Studium an allen staatlichen Hochschulen eines Landes in der Bundesrepublik Deutschland oder an der zuletzt besuchten Hochschule als Mitglied verfügt wurde.
+- 3\. die Erste Staatsprüfung nach dieser Prüfungsordnung in einem für die Prüfung in der Meldung benannten Fach mit gleichen Prüfungsanforderungen endgültig nicht bestanden wurde oder als endgültig nicht bestanden gewertet wurde,
+- 4\. eine Lehramtsprüfung oder eine sonstige Prüfung, die zum Eintritt in den Vorbereitungsdienst für das angestrebte Lehramt berechtigt, in einem anderen Land in der Bundesrepublik Deutschland erstmalig oder endgültig nicht bestanden wurde und diese der beantragten Prüfung nach dieser Prüfungsordnung gleichartig oder gleichwertig ist,
+- 5\. die Fähigkeit, öffentliche Ämter zu bekleiden und Rechte aus öffentlichen Wahlen zu erlangen, aberkannt wurde,
+- 6\. eine rechtskräftige Verurteilung zu einer Freiheitsstrafe von mindestens einem Jahr wegen einer vorsätzlich begangenen Straftat vorliegt,
+- 7\. auf Grund einer ordnungsrechtlichen Maßnahme durch unanfechtbaren oder vorläufig vollziehbaren Bescheid ein Ausschluss vom Studium an allen staatlichen Hochschulen eines Landes in der Bundesrepublik Deutschland oder an der zuletzt besuchten Hochschule als Mitglied verfügt wurde.
 
 ²Die Zulassung zur Prüfung kann versagt werden, wenn ein Betreuer bestellt ist. ³Wurde die Erste Staatsprüfung für das gewählte Lehramt im Fach Erziehungswissenschaften endgültig nicht bestanden, ist die Zulassung zur Ersten Staatsprüfung in einer für dieses Lehramt zugelassenen Fächerverbindung nicht möglich.
 
@@ -421,7 +420,7 @@ der für die einzelnen Lehrämter in Abs. 2 genannte Gesamtstudienumfang erhöht
 <!-- norm id="par23" -->
 #### § 23 Anrechnung verwandter Studien
 
-(1) ¹Über die Anrechnung von Studienzeiten sowie von Studien- und Prüfungsleistungen aus einem dem Studium für das angestrebte Lehramt verwandten Studium entscheidet die Hochschule, an der der oder die Studierende zum Zeitpunkt der Meldung zur Prüfung immatrikuliert ist. ²Eine *Anrechung* von Studien- und Prüfungsleistungen, die in Studiengängen an Fachhochschulen erbracht wurden, ist nur in einem Umfang von höchstens 70 v.H. des in § 22 Abs. 2 für das jeweilige Fach geforderten Studienvolumens zulässig.
+(1) ¹Über die Anrechnung von Studienzeiten sowie von Studien- und Prüfungsleistungen aus einem dem Studium für das angestrebte Lehramt verwandten Studium entscheidet die Hochschule, an der der oder die Studierende zum Zeitpunkt der Meldung zur Prüfung immatrikuliert ist. ²Eine Anrechnung von Studien- und Prüfungsleistungen, die in Studiengängen an Fachhochschulen erbracht wurden, ist nur in einem Umfang von höchstens 70 % des in § 22 Abs. 2 für das jeweilige Fach geforderten Studienvolumens zulässig.
 
 (2) Soweit im Rahmen eines nach Abs. 1 anrechenbaren Studiums entsprechende Praktika mit Erfolg besucht wurden, können diese auf Antrag als Nachweise gemäß § 22 vom Prüfungsamt anerkannt werden.
 
@@ -519,7 +518,7 @@ der für die einzelnen Lehrämter in Abs. 2 genannte Gesamtstudienumfang erhöht
 - 2\. beim Lehramt für Sonderpädagogik  
   in der vertieft studierten sonderpädagogischen Fachrichtung.
 
-²Die schriftliche Hausarbeit kann auch in einem Gebiet gefertigt werden, das nicht einem einzelnen Fach zugeordnet werden kann, sondern das sich auf zwei der in Satz 1 Nr. 1 beim betreffenden Lehramt genannten Fächer, beim Lehramt für Sonderpädagogik auch auf die vertieft studierte sonderpädagogische Fachrichtung und auf Erziehungswissenschaften oder auf die vertieft studierte sonderpädagogische Fachrichtung und auf das andere Fach der Fächerverbindung erstreckt. ³Im Fall einer Fächerverbindung oder Erweiterung mit Psychologie mit schulpsychologischem Schwerpunkt – ausgenommen die Erweiterung gemäß Art. 17 Nr. 3 BayLBG und die nachträgliche Erweiterung gemäß Art. 23 BayLBG – muss die schriftliche Hausarbeit in diesem Fach gefertigt werden. ⁴Im Übrigen darf die schriftliche Hausarbeit nicht in einem Fach oder Fachgebiet gefertigt werden, das lediglich im Rahmen einer Erweiterung gewählt worden ist.
+²Die schriftliche Hausarbeit kann auch in einem Gebiet gefertigt werden, das nicht einem einzelnen Fach zugeordnet werden kann, sondern das sich auf zwei der in Satz 1 Nr. 1 beim betreffenden Lehramt genannten Fächer, beim Lehramt für Sonderpädagogik auch auf die vertieft studierte sonderpädagogische Fachrichtung und auf Erziehungswissenschaften, auf die vertieft studierte sonderpädagogische Fachrichtung und auf das andere Fach der Fächerverbindung oder auf die vertieft studierte sonderpädagogische Fachrichtung und das Fach des Qualifizierungsstudiums erstreckt. ³Im Fall einer Fächerverbindung oder Erweiterung mit Psychologie mit schulpsychologischem Schwerpunkt – ausgenommen die Erweiterung gemäß Art. 17 Nr. 3 BayLBG und die nachträgliche Erweiterung gemäß Art. 23 BayLBG – muss die schriftliche Hausarbeit in diesem Fach gefertigt werden. ⁴Im Übrigen darf die schriftliche Hausarbeit nicht in einem Fach oder Fachgebiet gefertigt werden, das lediglich im Rahmen einer Erweiterung gewählt worden ist.
 
 (2) ¹Das Thema sollen sich die Studierenden spätestens ein Jahr vor der Meldung zur Prüfung von dafür bestimmten prüfungsberechtigten Personen (§ 9 Abs. 2 Nr. 2) geben lassen, die dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 genannten Personenkreis angehören müssen. ²Will eine prüfungsberechtigte Person die Vergabe der Arbeit aus triftigen Gründen ablehnen, so kann der oder die Vorsitzende des zuständigen Prüfungshauptausschusses eine andere prüfungsberechtigte Person des gleichen Fachs mit der Vergabe und der Beurteilung der Arbeit beauftragen. ³In den Fällen des Abs. 1 Satz 2 wird das Thema von zwei prüfungsberechtigten Personen gemeinsam erteilt, soweit nicht eine von ihnen für beide Fächer zur prüfungsberechtigten Person bestimmt ist. ⁴Entsprechendes gilt, wenn die schriftliche Hausarbeit in einem Gebiet gefertigt wird, das zwei Teilbereichen eines Fachs zuzuordnen ist.
 
@@ -533,7 +532,7 @@ der für die einzelnen Lehrämter in Abs. 2 genannte Gesamtstudienumfang erhöht
 
 (7) Erweist sich die abgegebene Versicherung als unwahr, so liegt ein Täuschungsversuch im Sinn des § 13 vor.
 
-(8) ¹Die Arbeit wird von der prüfungsberechtigten Person beurteilt, die das Thema vergeben hat. ²Wurde das Thema für die schriftliche Hausarbeit gemäß Abs. 2 Satz 3 und 4 von zwei prüfungsberechtigten Personen gemeinsam erteilt, so wird auch die Beurteilung von diesen prüfungsberechtigten Personen gemeinsam durchgeführt. ³Ist eine prüfungsberechtigte Person verhindert, so bestimmt der oder die Vorsitzende des zuständigen Prüfungshauptausschusses eine andere prüfungsberechtigte Person. ⁴Die Arbeit ist der prüfungsberechtigten Person bzw. den prüfungsberechtigten Personen vor der Meldung zur Prüfung vorzulegen. ⁵Über die Ablieferung der Arbeit erhält der Prüfungsteilnehmer oder die Prüfungsteilnehmerin von der prüfungsberechtigten Person bzw. den prüfungsberechtigten Personen eine Bescheinigung, die der Meldung zur Prüfung beizufügen ist.
+(8) ¹Die Arbeit wird von der prüfungsberechtigten Person beurteilt, die das Thema vergeben hat. ²Wurde das Thema für die schriftliche Hausarbeit gemäß Abs. 2 Satz 3 und 4 von zwei prüfungsberechtigten Personen gemeinsam erteilt, so wird auch die Beurteilung von diesen prüfungsberechtigten Personen gemeinsam durchgeführt. ³Ist eine prüfungsberechtigte Person verhindert, so bestimmt der oder die Vorsitzende des zuständigen Prüfungshauptausschusses eine andere prüfungsberechtigte Person. ⁴Die Arbeit ist der prüfungsberechtigten Person bzw. den prüfungsberechtigten Personen vor der Meldung zur Prüfung vorzulegen. ⁵Über die Ablieferung der Arbeit erhält der Prüfungsteilnehmer oder die Prüfungsteilnehmerin von der prüfungsberechtigten Person bzw. den prüfungsberechtigten Personen eine Bescheinigung, die der Meldung zur Prüfung beizufügen ist. ⁶Die Bescheinigung nach Satz 5 entfällt, sofern ein technisches Verfahren zur Anmeldung der Abgabe und zur Bewertung der Arbeit eingerichtet ist. ⁷In diesen Fällen wird durch das Prüfungsamt eine gesonderte Bescheinigung über die Note der schriftlichen Hausarbeit ausgestellt.
 
 (9) ¹Über die Arbeit wird von der prüfungsberechtigten Person bzw. den prüfungsberechtigten Personen ein Gutachten erstellt, aus dem die Vorzüge und Schwächen deutlich hervorgehen. ²Die sprachliche Darstellung wird bei der Beurteilung mitgewertet. ³Das Ergebnis wird in einer der in § 12 Abs. 1 genannten Noten ausgedrückt. ⁴Im Fall des Abs. 8 Satz 2 sollen die beiden prüfungsberechtigten Personen bei einer abweichenden Beurteilung eine Einigung über die Note versuchen. ⁵Soweit sich die prüfungsberechtigten Personen nicht auf eine Note einigen können, wird als Note der schriftlichen Hausarbeit die Note gemäß § 12 Abs. 1 festgesetzt, die sich gemäß § 12 Abs. 1 und 2 aus den beiden Bewertungen ergibt.
 
@@ -557,7 +556,7 @@ der für die einzelnen Lehrämter in Abs. 2 genannte Gesamtstudienumfang erhöht
 <!-- norm id="par31" -->
 #### § 31 Nichtbestehen der Prüfung
 
-(1) Die Erste Staatsprüfung ist nicht bestanden, wenn
+Die Erste Staatsprüfung ist nicht bestanden, wenn
 
 - 1\.
   - a) in einem Unterrichtsfach (mit Ausnahme des Fachs Deutsch als Zweitsprache) das Mittel aus dem einfachen Zahlenwert der Note für die fachdidaktische Leistung und dem dreifachen Zahlenwert der Durchschnittsnote für die übrigen Leistungen (§ 30) der Ersten Staatsprüfung (mit dem Teiler 4) schlechter als „ausreichend“ ist,
@@ -571,17 +570,6 @@ der für die einzelnen Lehrämter in Abs. 2 genannte Gesamtstudienumfang erhöht
   |---|
   | oder |
 - 3\. die Prüfung wegen Rücktritts (§ 17 Abs. 1) oder wegen Unterschleifs oder Beeinflussungsversuchs (§ 13) als nicht bestanden gilt.
-
-(2) ¹Melden sich Studierende aus von ihnen zu vertretenden Gründen nicht so rechtzeitig ordnungsgemäß zur Ersten Staatsprüfung, dass sie diese im Fall des Studiums
-
-- 1\. für die Lehrämter an Grundschulen, Mittelschulen und Realschulen im Anschluss an die Vorlesungszeit des zwölften Semesters,
-- 2\. für die Lehrämter an Gymnasien und für Sonderpädagogik im Anschluss an die Vorlesungszeit des vierzehnten Semesters
-
-ablegen, oder legen sie die Prüfung, zu der sie sich gemeldet haben, nicht ab, so gilt diese Prüfung als erstmals abgelegt und nicht bestanden. ²Bei gesonderter Ablegung der Ersten Staatsprüfung im Fach Erziehungswissenschaften gemäß § 25 Abs. 1 Satz 3 gilt Satz 1 für jeden der beiden Teile der Ersten Staatsprüfung. ³Die Meldefrist verlängert sich im Fall der Erweiterung des Studiums nach Art. 14 Nr. 4, Art. 15 Nr. 4 oder Art. 16 Nr. 3 BayLBG um zwei Semester, im Fall des Studiums für das Lehramt an Gymnasien in einer Fächerverbindung mit Psychologie mit schulpsychologischem Schwerpunkt um ein Semester. ⁴Überschreiten Studierende diese Fristen aus von ihnen nicht zu vertretenden Gründen, so gewährt das Prüfungsamt auf Antrag eine Nachfrist. ⁵§ 17 bleibt unberührt. ⁶Satz 1 gilt nicht für eine Erweiterung des Studiums gemäß Art. 14 Nr. 1, 2 oder 3, Art. 15 Nr. 1, 2 oder 3, Art. 16 Nr. 1 oder 2, Art. 17, Art. 19 oder Art. 23 BayLBG.
-
-(3) Als Semester im Sinn des Abs. 2 Satz 1 gelten die Semester, für die in der gewählten Fächerverbindung des betreffenden Lehramtsstudiengangs an einer Hochschule in der Bundesrepublik Deutschland eine Immatrikulation bestanden hat, außerdem nach § 23 Abs. 1 angerechnete Studienzeiten.
-
-(4) Für Studierende, die die in § 22 Abs. 1 bis 4 vorgeschriebenen Zulassungsvoraussetzungen für die Erste Staatsprüfung, für die die Meldung erfolgt ist, nicht im Rahmen eines grundständigen Lehramtsstudiengangs erwerben und die Zulassungsvoraussetzungen nicht erfüllen, gelten die Regelungen in Abs. 2 und 3 entsprechend.
 
 <!-- gliederung id="kapitelii-zweiterteil" ebene="2" -->
 ### Zweiter Teil Fachliche Inhalte
@@ -642,13 +630,13 @@ ablegen, oder legen sie die Prüfung, zu der sie sich gemeldet haben, nicht ab, 
 Schriftliche Prüfung  
 ¹Eine Aufgabengruppe aus Allgemeiner Pädagogik oder Schulpädagogik oder Psychologie;  
 (Bearbeitungszeit: 4 Stunden);  
-²Die Aufgabengruppe besteht aus sechs Aufgaben, von denen jeweils zwei den drei Teilgebieten gemäß Abs. 2 Nr. 1 Buchst. a bis c oder Nr. 2 Buchst. a bis c oder Nr. 3 Buchst. a bis c schwerpunktmäßig zugeordnet sind. ³Die Aufgaben können auch ganz oder teilweise in Form eines Tests gestellt werden. ⁴In dem für die Prüfung gewählten Gebiet ist jeweils genau eine Aufgabe oder ein Test aus jedem der drei Teilgebiete zu bearbeiten. ⁵Werden aus einem Teilgebiet zwei Aufgaben oder Tests bearbeitet gilt § 26 Abs. 7 Satz 4 und 5.
+das gewählte Gebiet ist bei der Meldung zur Prüfung anzugeben. ²In den Gebieten Allgemeine Pädagogik und Schulpädagogik besteht die Aufgabengruppe aus sechs Aufgaben, von denen jeweils zwei den drei Teilgebieten gemäß Abs. 2 Nr. 1 Buchst. a bis c oder Nr. 2 Buchst. a bis c schwerpunktmäßig zugeordnet sind. ³Die Aufgaben können auch ganz oder teilweise in Form eines Tests gestellt werden. ⁴In dem für die Prüfung gewählten Gebiet ist jeweils genau eine Aufgabe oder ein Test aus jedem der drei Teilgebiete zu bearbeiten. ⁵Werden aus einem Teilgebiet zwei Aufgaben oder Tests bearbeitet gilt § 26 Abs. 7 Satz 4 und 5. ⁶Im Gebiet Psychologie besteht die Aufgabengruppe nach Satz 1 aus jeweils einem Test aus jedem der drei Teilgebiete gemäß Abs. 2 Nr. 3 Buchst. a bis c, die alle zu bearbeiten sind.
 
 (4) Studium der Psychologie mit schulpsychologischem Schwerpunkt  
 ¹Bei einer Fächerverbindung mit Psychologie mit schulpsychologischem Schwerpunkt oder im Fall einer Erweiterung des Studiums durch das Studium der Psychologie mit schulpsychologischem Schwerpunkt – ausgenommen die Erweiterung gemäß Art. 17 Nr. 3 BayLBG und die nachträgliche Erweiterung gemäß Art. 23 BayLBG – können für die Prüfung nach Abs. 3 nur Allgemeine Pädagogik oder Schulpädagogik gewählt werden. ²Die fachlichen Zulassungsvoraussetzungen nach Abs. 1 Nr. 1 Buchst. b Doppelbuchst. cc sind aus dem Studium der Psychologie mit schulpsychologischem Schwerpunkt gemäß § 110 nachzuweisen.
 
 (5) Nichtbestehen der Prüfung  
-Die Prüfung ist abweichend von § 31 Abs. 1 Nr. 1 dann nicht bestanden, wenn die Leistung nach Abs. 3 schlechter als „mangelhaft“ bewertet ist; im Übrigen bleibt § 31 unberührt.
+Die Prüfung ist abweichend von § 31 Nr. 1 dann nicht bestanden, wenn die Leistung nach Abs. 3 schlechter als „mangelhaft“ bewertet ist; im Übrigen bleibt § 31 unberührt.
 
 <!-- norm id="par33" -->
 ###### § 33 Fachdidaktik
@@ -1059,6 +1047,7 @@ Es sind die Nachweise gemäß Abs. 1 Nr. 7 Buchst. a, b und c zu erbringen.
   Chemie, Mathematik  
   Chemie, Physik
 - 3\. Deutsch, Englisch  
+  Deutsch, Ethik  
   Deutsch, Französisch  
   Deutsch, Geographie  
   Deutsch, Geschichte  
@@ -1077,6 +1066,7 @@ Es sind die Nachweise gemäß Abs. 1 Nr. 7 Buchst. a, b und c zu erbringen.
   Englisch, Mathematik  
   Englisch, Musik  
   Englisch, Physik  
+  Englisch, Politik und Gesellschaft  
   Englisch, Religionslehre  
   Englisch, Sport  
   Englisch, Wirtschaftswissenschaften
@@ -1089,14 +1079,14 @@ Es sind die Nachweise gemäß Abs. 1 Nr. 7 Buchst. a, b und c zu erbringen.
 - 9\. Kunst, Mathematik
 - 10\. Mathematik, Musik  
   Mathematik, Physik  
+  Mathematik, Politik und Gesellschaft  
   Mathematik, Religionslehre  
   Mathematik, Sport  
   Mathematik, Wirtschaftswissenschaften
 - 11\. Musik, Physik  
   Musik, Religionslehre  
   Musik, Sport
-- 12\. Politik und Gesellschaft, Wirtschaftswissenschaften
-- 13\. Sport, Wirtschaftswissenschaften.
+- 12\. Sport, Wirtschaftswissenschaften.
 
 (2) ¹Das Studium dieser Fächerverbindungen kann erweitert werden
 
@@ -1301,7 +1291,7 @@ Nachweis von
   (Dauer: 20 Minuten).
 
 (4) Bewertung  
-Die Fachnote wird in der Art gebildet, dass die Summe aus dem dreifachen Zahlenwert der Note für die schriftliche Leistung nach Abs. 3 Nr. 1 und dem jeweils einfachen Zahlenwert der Noten für die mündlichen Leistungen nach Abs. 3 Nr. 2 Buchst. a und b durch 5 geteilt wird.
+Bei der Ermittlung der Durchschnittsnote nach § 30 wird die Summe aus dem dreifachen Zahlenwert der Note für die schriftliche Leistung nach Abs. 3 Nr. 1 und dem jeweils einfachen Zahlenwert der Noten für die mündlichen Leistungen nach Abs. 3 Nr. 2 Buchst. a und b durch 5 geteilt.
 
 (5) Besondere Bestimmungen für die Erweiterung mit Deutsch als Zweitsprache  
 Es sind die Nachweise gemäß Abs. 1 zu erbringen; im Fall der nachträglichen Erweiterung gemäß Art. 23 BayLBG sind nur die Nachweise nach Abs. 1 Nr. 2 zu erbringen.
@@ -1986,7 +1976,7 @@ Die Prüfungen nach Nr. 2 und 3 sind innerhalb eines Zeitraums von vier Semester
 ¹Aus den sportpraktischen und mündlichen sporttheoretischen Leistungen nach Abs. 3 Nr. 2 und 3 wird eine Durchschnittsnote gebildet; dabei werden die sportpraktischen Leistungen nach Abs. 3 Nr. 2 je zweifach und die mündlichen sporttheoretischen Leistungen nach Abs. 3 Nr. 3 je einfach gewertet (Teiler 21). ²Bei der Ermittlung der Durchschnittsnote nach § 30 werden die Note für die schriftliche Leistung nach Abs. 3 Nr. 1 Buchst. a und die Durchschnittsnote für die sportpraktischen und mündlichen sporttheoretischen Leistungen nach Satz 1 je einfach gewertet (Teiler 2).
 
 (5) Nichtbestehen der Prüfung  
-¹Die Prüfung ist abweichend von § 31 Abs. 1 Nr. 1 nicht bestanden, wenn
+¹Die Prüfung ist abweichend von § 31 Nr. 1 nicht bestanden, wenn
 
 - 1\. die Durchschnittsnote der Prüfung gemäß Abs. 3 Nr. 1 schlechter als „ausreichend“ ist; dabei werden die Noten für die einzelnen schriftlichen Leistungen je einfach gewertet (Teiler 2);
   |  |
@@ -1996,7 +1986,7 @@ Die Prüfungen nach Nr. 2 und 3 sind innerhalb eines Zeitraums von vier Semester
 
 ²Im Übrigen bleibt § 31 unberührt.
 
-(6) Besondere Bestimmungen für die Wiederholung der Prüfung bei Nichtbestehen
+(6) Besondere Bestimmungen für die Wiederholung der Prüfung nach Nichtbestehen
 
 - 1\. Wer die Prüfung nach Abs. 3 Nr. 1 bei erstmaliger Ablegung nicht bestanden hat, kann diese einmal wiederholen; die Prüfungen nach Abs. 3 Nr. 2 und 3 sind in diesem Fall nicht erneut abzulegen; im Übrigen gilt § 14.
 - 2\. Jede Prüfung in einem der in Abs. 3 Nr. 2 genannten Prüfungsgebiete, in der eine Durchschnittsnote nach Abs. 5 Satz 1 Nr. 2 schlechter als „ausreichend“ erzielt worden ist, kann einmal wiederholt werden; dabei sind in jedem Prüfungsgebiet nach Halbsatz 1 die Prüfungen nach Abs. 3 Nr. 2 und 3 abzulegen. § 14 Abs. 1 Satz 2 bis 5 gilt entsprechend.
@@ -2152,7 +2142,9 @@ Schriftliche Prüfung
   Französisch, Latein  
   Französisch, Musik  
   Französisch, Politik und Gesellschaft  
-  Französisch, Spanisch
+  Französisch, Psychologie mit schulpsychologischem Schwerpunkt  
+  Französisch, Spanisch  
+  Französisch, Sport
 - 6\. Geographie, Physik  
   Geographie, Wirtschaftswissenschaften
 - 7\. Geschichte, Latein
@@ -2593,7 +2585,8 @@ Schriftliche Prüfung
 - 3\. Interpretation eines griechischen Textes nach Leitfragen  
   (Bearbeitungszeit: 4 Stunden),
 - 4\. eine Aufgabe aus der Fachdidaktik  
-  (Bearbeitungszeit: 3 Stunden).
+  (Bearbeitungszeit: 4 Stunden);  
+  zwei Themen werden zur Wahl gestellt.
 
 (4) Besondere Bestimmungen für die schriftliche Hausarbeit  
 ¹Die schriftliche Hausarbeit kann auch aus griechisch-römischer Philosophie, Alter Geschichte, Klassischer Archäologie oder aus der Sprachwissenschaft gefertigt werden. ²In diesen Fällen muss an der Themenstellung und an der Korrektur eine prüfungsberechtigte Person beteiligt sein, die für die Bereiche gemäß Abs. 2 Nr. 1, 2 und 4 bestimmt ist.
@@ -2791,7 +2784,8 @@ Schriftliche Prüfung
 - 3\. Interpretation eines lateinischen Textes nach Leitfragen  
   (Bearbeitungszeit: 4 Stunden),
 - 4\. eine Aufgabe aus der Fachdidaktik  
-  (Bearbeitungszeit: 3 Stunden).
+  (Bearbeitungszeit: 4 Stunden);  
+  zwei Themen werden zur Wahl gestellt.
 
 (4) Besondere Bestimmungen für die schriftliche Hausarbeit  
 Die schriftliche Hausarbeit kann auch aus griechisch-römischer Philosophie, Alter Geschichte, Klassischer Archäologie oder aus der Sprachwissenschaft gefertigt werden; in diesen Fällen muss an der Themenstellung und an der Korrektur eine prüfungsberechtigte Person beteiligt sein, die für die Bereiche gemäß Abs. 2 Nr. 1, 2 und 4 bestimmt ist.
@@ -3455,7 +3449,7 @@ Es ist der Nachweis gemäß Abs. 1 Nr. 1 zu erbringen.
 ¹Aus den schriftlichen Leistungen nach Abs. 3 Nr. 1 Buchst. a und b wird eine Durchschnittsnote gebildet; dabei werden die beiden Leistungen je einfach gewertet (Teiler 2). ²Aus den sportpraktischen und mündlichen sporttheoretischen Leistungen nach Abs. 3 Nr. 2 und 3 wird eine Durchschnittsnote gebildet; dabei werden die sportpraktischen Leistungen nach Abs. 3 Nr. 2 je zweifach und die mündlichen sporttheoretischen Leistungen nach Abs. 3 Nr. 3 je einfach gewertet (Teiler 21). ³Bei der Ermittlung der Durchschnittsnote nach § 30 werden die Durchschnittsnote für die schriftlichen Leistungen nach Satz 1 und die Durchschnittsnote für die sportpraktischen und mündlichen sporttheoretischen Leistungen nach Satz 2 je einfach gewertet (Teiler 2).
 
 (5) Nichtbestehen der Prüfung  
-¹Die Prüfung ist abweichend von § 31 Abs. 1 Nr. 1 nicht bestanden, wenn
+¹Die Prüfung ist abweichend von § 31 Nr. 1 nicht bestanden, wenn
 
 - 1\. die Durchschnittsnote der Prüfung gemäß Abs. 3 Nr. 1 schlechter als „ausreichend“ ist; dabei werden die Noten für die einzelnen schriftlichen Leistungen je einfach gewertet (Teiler 3);
   |  |
@@ -3465,7 +3459,7 @@ Es ist der Nachweis gemäß Abs. 1 Nr. 1 zu erbringen.
 
 ²Im Übrigen bleibt § 31 unberührt.
 
-(6) Besondere Bestimmungen für die Wiederholung der Prüfung bei Nichtbestehen
+(6) Besondere Bestimmungen für die Wiederholung der Prüfung nach Nichtbestehen
 
 - 1\. Wer die Prüfung nach Abs. 3 Nr. 1 bei erstmaliger Ablegung nicht bestanden hat, kann diese einmal wiederholen; die Prüfungen nach Abs. 3 Nr. 2 und 3 sind in diesem Fall nicht erneut abzulegen; im Übrigen gilt § 14.
 - 2\. Jede Prüfung in einem der Abs. 3 Nr. 2 genannten Prüfungsgebiete, in der eine Durchschnittsnote nach Abs. 5 Satz 1 Nr. 2 schlechter als „ausreichend“ erzielt worden ist, kann einmal wiederholt werden; dabei sind in jedem Prüfungsgebiet nach Halbsatz 1 die Prüfungen nach Abs. 3 Nr. 2 und 3 abzulegen. § 14 Abs. 1 Satz 2 bis 5 gilt entsprechend.
@@ -3646,14 +3640,13 @@ Das Staatsministerium erlässt Richtlinien und Ausbildungspläne für das einjä
 
 (2) Die Erste Staatsprüfung kann in folgenden Kombinationen sonderpädagogischer Fachrichtungen abgelegt werden:
 
-- 1\. Gehörlosenpädagogik (vertieft studiert) mit Schwerhörigenpädagogik (Qualifizierungsstudium),
-- 2\. Geistigbehindertenpädagogik (vertieft studiert) mit Gehörlosenpädagogik, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Schwerhörigenpädagogik, Pädagogik bei Sehbeeinträchtigungen, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
-- 3\. Körperbehindertenpädagogik (vertieft studiert) mit Geistigbehindertenpädagogik, Lernbehindertenpädagogik, Pädagogik bei Sehbeeinträchtigungen, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
-- 4\. Lernbehindertenpädagogik (vertieft studiert) mit Gehörlosenpädagogik, Geistigbehindertenpädagogik, Körperbehindertenpädagogik, Schwerhörigenpädagogik, Pädagogik bei Sehbeeinträchtigungen, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
-- 5\. Schwerhörigenpädagogik (vertieft studiert) mit Gehörlosenpädagogik (Qualifizierungsstudium),
-- 6\. Pädagogik bei Sehbeeinträchtigungen (vertieft studiert) mit Gehörlosenpädagogik, Geistigbehindertenpädagogik, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Schwerhörigenpädagogik, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
-- 7\. Sprachheilpädagogik (vertieft studiert) mit Gehörlosenpädagogik, Geistigbehindertenpädagogik, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Schwerhörigenpädagogik, Pädagogik bei Sehbeeinträchtigungen oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
-- 8\. Pädagogik bei Verhaltensstörungen (vertieft studiert) mit Geistigbehindertenpädagogik, Gehörlosenpädagogik, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Schwerhörigenpädagogik, Pädagogik bei Sehbeeinträchtigungen oder Sprachheilpädagogik (jeweils Qualifizierungsstudium).
+- 1\. Hören und Kommunikation (vertieft studiert) mit Geistigbehindertenpädagogik, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Pädagogik bei Sehbeeinträchtigungen, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
+- 2\. Geistigbehindertenpädagogik (vertieft studiert) mit Hören und Kommunikation, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Pädagogik bei Sehbeeinträchtigungen, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
+- 3\. Körperbehindertenpädagogik (vertieft studiert) mit Hören und Kommunikation, Geistigbehindertenpädagogik, Lernbehindertenpädagogik, Pädagogik bei Sehbeeinträchtigungen, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
+- 4\. Lernbehindertenpädagogik (vertieft studiert) mit Hören und Kommunikation, Geistigbehindertenpädagogik, Körperbehindertenpädagogik, Pädagogik bei Sehbeeinträchtigungen, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
+- 5\. Pädagogik bei Sehbeeinträchtigungen (vertieft studiert) mit Hören und Kommunikation, Geistigbehindertenpädagogik, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Sprachheilpädagogik oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
+- 6\. Sprachheilpädagogik (vertieft studiert) mit Hören und Kommunikation, Geistigbehindertenpädagogik, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Pädagogik bei Sehbeeinträchtigungen oder Pädagogik bei Verhaltensstörungen (jeweils Qualifizierungsstudium),
+- 7\. Pädagogik bei Verhaltensstörungen (vertieft studiert) mit Geistigbehindertenpädagogik, Hören und Kommunikation, Körperbehindertenpädagogik, Lernbehindertenpädagogik, Pädagogik bei Sehbeeinträchtigungen oder Sprachheilpädagogik (jeweils Qualifizierungsstudium).
 
 (3) Die Anerkennung einer außerhalb des Freistaates Bayern abgelegten Ersten Prüfung für das Lehramt für Sonderpädagogik in den Fachrichtungen Blindenpädagogik oder Sehbehindertenpädagogik erfolgt im Rahmen des Art. 6 Abs. 4 BayLBG.
 
@@ -3752,45 +3745,44 @@ Sport.
 (3) Der Nachweis der erfolgreichen Teilnahme an den Praktika nach Abs. 1 Nr. 1, 3, 4 und 5 ist Voraussetzung für die Zulassung zur Ersten Staatsprüfung nach § 90 Abs. 2.
 
 <!-- norm id="par94" -->
-###### § 94 Gehörlosenpädagogik – vertieftes Studium (Förderschwerpunkt Hören, visuell-auditive Ausrichtung)
+###### § 94 Hören und Kommunikation – vertieftes Studium (Förderschwerpunkt Hören)
 
 (1) Fachliche Zulassungsvoraussetzungen  
 Nachweis von
 
-- 1\. mindestens 4 Leistungspunkten aus dem Bereich medizinische Grundlagen,
-- 2\. mindestens 19 Leistungspunkten aus der Gehörlosenpädagogik einschließlich allgemeiner sonderpädagogischer Grundlagen sowie Grundlagen von zwei weiteren sonderpädagogischen Fachrichtungen,
-- 3\. mindestens 19 Leistungspunkten aus der Didaktik im Förderschwerpunkt Hören, visuell-auditive Ausrichtung,
-- 4\. mindestens 3 Leistungspunkten aus der Pädagogischen Audiologie,
-- 5\. mindestens 10 Leistungspunkten aus der Psychologie und Förderdiagnostik,
-- 6\. mindestens 10 Leistungspunkten aus der Sprachwissenschaft/Phonetik,
-- 7\. mindestens 10 Leistungspunkten aus der Hörgeschädigtenspezifischen Kommunikation, visuell-auditive Ausrichtung.
+- 1\. mindestens 25 Leistungspunkten aus der Pädagogik im Förderschwerpunkt Hören,
+- 2\. mindestens 15 Leistungspunkten aus der Didaktik im Förderschwerpunkt Hören,
+- 3\. mindestens 5 Leistungspunkten aus der Pädagogischen Audiologie im Förderschwerpunkt Hören,
+- 4\. mindestens 20 Leistungspunkten aus der Psychologie und Förderdiagnostik im Förderschwerpunkt Hören,
+- 5\. mindestens 10 Leistungspunkten aus der Deutschen Gebärdensprache.
 
 (2) Inhaltliche Prüfungsanforderungen
 
-- 1\. Gehörlosenpädagogik,
-- 2\. Didaktik im Förderschwerpunkt Hören, visuell-auditive Ausrichtung,
-- 3\. Pädagogische Audiologie,
-- 4\. Psychologie und Förderdiagnostik,
-- 5\. Gebrauch manueller Kommunikationsmittel.
+- 1\. Pädagogik im Förderschwerpunkt Hören,
+- 2\. Didaktik im Förderschwerpunkt Hören,
+- 3\. Pädagogische Audiologie im Förderschwerpunkt Hören,
+- 4\. Psychologie und Förderdiagnostik im Förderschwerpunkt Hören,
+- 5\. Deutsche Gebärdensprache.
 
 (3) Prüfungsteile
 
 - 1\. Schriftliche Prüfung
-  - a) Eine Aufgabe aus der Gehörlosenpädagogik sowie der Psychologie und Förderdiagnostik im Förderschwerpunkt Hören  
+  - a) Eine Aufgabe aus der Pädagogik sowie der Psychologie und Förderdiagnostik im Förderschwerpunkt Hören  
     (Bearbeitungszeit: 4 Stunden);  
     zwei Themen werden zur Wahl gestellt;
-  - b) eine Aufgabe aus der Didaktik im Förderschwerpunkt Hören, visuell-auditive Ausrichtung  
+  - b) eine Aufgabe aus der Didaktik oder der Pädagogischen Audiologie im Förderschwerpunkt Hören  
     (Bearbeitungszeit: 4 Stunden);  
     zwei Themen werden zur Wahl gestellt.
-- 2\. Praktische Prüfung  
-  Gebrauch manueller Kommunikationsmittel  
-  (Dauer: 20 Minuten).
+- 2\. Mündliche Prüfung  
+  Kompetenzen in Deutscher Gebärdensprache und kulturelles Wissen  
+  (Dauer: 30 Minuten);  
+  die Prüfung wird in Deutscher Gebärdensprache durchgeführt.
 
 (4) Bewertung  
-¹Die Prüfung gemäß Abs. 3 Nr. 2 wird von einer prüfungsberechtigten Person aus dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 genannten Personenkreis und einer prüfungsberechtigten Person aus dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 oder Abs. 2 Satz 1 Nr. 7 genannten Personenkreis abgenommen. ²Bei der Ermittlung der Durchschnittsnote nach § 30 werden die Noten für die schriftlichen Leistungen nach Abs. 3 Nr. 1 Buchst. a und b je vierfach und die Note für die praktische Leistung nach Abs. 3 Nr. 2 einfach gewertet (Teiler 9).
+¹Die Prüfung gemäß Abs. 3 Nr. 2 wird von einer prüfungsberechtigten Person aus dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 genannten Personenkreis und einer prüfungsberechtigten Person aus dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 oder Abs. 2 Satz 1 Nr. 7 genannten Personenkreis abgenommen. ²Bei der Bewertung dieser Prüfung dienen die Anforderungen des Gemeinsamen Europäischen Referenzrahmens für Sprachen auf dem Niveau B2 als Orientierung. ³Bei der Ermittlung der Durchschnittsnote nach § 30 werden die Noten für die schriftlichen Leistungen nach Abs. 3 Nr. 1 Buchst. a und b je zweifach und die Note für die mündliche Leistung nach Abs. 3 Nr. 2 einfach gewertet (Teiler 5).
 
 (5) Nichtbestehen der Prüfung  
-Die Prüfung ist, unbeschadet des § 31, auch dann nicht bestanden, wenn die Note für die praktische Leistung nach Abs. 3 Nr. 2 schlechter als „ausreichend“ ist.
+Die Prüfung ist, unbeschadet des § 31, auch dann nicht bestanden, wenn die Note für die mündliche Leistung nach Abs. 3 Nr. 2 schlechter als „ausreichend“ ist.
 
 <!-- norm id="par95" -->
 ###### § 95 Geistigbehindertenpädagogik – vertieftes Studium (Förderschwerpunkt geistige Entwicklung)
@@ -3877,45 +3869,7 @@ Schriftliche Prüfung
   zwei Themen werden zur Wahl gestellt.
 
 <!-- norm id="par98" -->
-###### § 98 Schwerhörigenpädagogik – vertieftes Studium (Förderschwerpunkt Hören, auditiv-visuelle Ausrichtung)
-
-(1) Fachliche Zulassungsvoraussetzungen  
-Nachweis von
-
-- 1\. mindestens 4 Leistungspunkten aus dem Bereich medizinische Grundlagen,
-- 2\. mindestens 19 Leistungspunkten aus der Schwerhörigenpädagogik einschließlich allgemeiner sonderpädagogischer Grundlagen sowie Grundlagen von zwei weiteren sonderpädagogischen Fachrichtungen,
-- 3\. mindestens 21 Leistungspunkten aus der Didaktik im Förderschwerpunkt Hören, auditiv-visuelle Ausrichtung,
-- 4\. mindestens 3 Leistungspunkten aus der Pädagogischen Audiologie,
-- 5\. mindestens 10 Leistungspunkten aus der Psychologie und Förderdiagnostik,
-- 6\. mindestens 10 Leistungspunkten aus der Sprachwissenschaft/Phonetik,
-- 7\. mindestens 8 Leistungspunkten aus der Hörgeschädigtenspezifischen Kommunikation, auditiv-visuelle Ausrichtung.
-
-(2) Inhaltliche Prüfungsanforderungen
-
-- 1\. Schwerhörigenpädagogik,
-- 2\. Didaktik im Förderschwerpunkt Hören, auditiv-visuelle Ausrichtung,
-- 3\. Pädagogische Audiologie,
-- 4\. Psychologie und Förderdiagnostik,
-- 5\. Schwerhörigenspezifische Kommunikation.
-
-(3) Prüfungsteile
-
-- 1\. Schriftliche Prüfung
-- a) Eine Aufgabe aus der Schwerhörigenpädagogik sowie der Psychologie und Förderdiagnostik im Förderschwerpunkt Hören  
-  (Bearbeitungszeit: 4 Stunden);  
-  zwei Themen werden zur Wahl gestellt;
-- b) eine Aufgabe aus der Didaktik im Förderschwerpunkt Hören, auditiv-visuelle Ausrichtung  
-  (Bearbeitungszeit: 4 Stunden);  
-  zwei Themen werden zur Wahl gestellt.
-- 2\. Praktische Prüfung  
-  Schwerhörigenspezifische Kommunikation  
-  (Dauer: 20 Minuten).
-
-(4) Bewertung  
-¹Die Prüfung gemäß Abs. 3 Nr. 2 wird von einer prüfungsberechtigten Person aus dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 genannten Personenkreis und einer prüfungsberechtigten Person aus dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 oder Abs. 2 Satz 1 Nr. 7 genannten Personenkreis abgenommen. ²Bei der Ermittlung der Durchschnittsnote nach § 30 werden die Noten für die schriftlichen Leistungen nach Abs. 3 Nr. 1 Buchst. a und b je vierfach und die Note für die praktische Leistung nach Abs. 3 Nr. 2 einfach gewertet (Teiler 9).
-
-<!-- norm id="par98a" -->
-###### § 98a Pädagogik bei Sehbeeinträchtigungen – vertieftes Studium (Förderschwerpunkt Sehen)
+###### § 98 Pädagogik bei Sehbeeinträchtigungen – vertieftes Studium (Förderschwerpunkt Sehen)
 
 (1) Fachliche Zulassungsvoraussetzungen  
 Nachweis von
@@ -4016,23 +3970,25 @@ Schriftliche Prüfung
 (3) Das Praktikum nach Abs. 1 entfällt, wenn eine mindestens vierwöchige zusammenhängende Unterrichtstätigkeit an einer Förderschule der Fachrichtung nachgewiesen wird, die der gewählten sonderpädagogischen Fachrichtung des Qualifizierungsstudiums entspricht.
 
 <!-- norm id="par103" -->
-###### § 103 Gehörlosenpädagogik – Qualifizierungsstudium (Förderschwerpunkt Hören, visuell-auditive Ausrichtung)
+###### § 103 Hören und Kommunikation – Qualifizierungsstudium (Förderschwerpunkt Hören)
 
 (1) Fachliche Zulassungsvoraussetzungen  
 Nachweis von
 
-- 1\. mindestens 8 Leistungspunkten aus der Gehörlosenpädagogik,
-- 2\. mindestens 8 Leistungspunkten aus der Didaktik im Förderschwerpunkt Hören, visuell-auditive Ausrichtung,
-- 3\. mindestens 4 Leistungspunkten aus der Pädagogischen Audiologie.
+- 1\. mindestens 10 Leistungspunkten aus der Pädagogik, Psychologie und Förderdiagnostik im Förderschwerpunkt Hören,
+- 2\. mindestens 6 Leistungspunkten aus der Didaktik und Pädagogischen Audiologie im Förderschwerpunkt Hören,
+- 3\. mindestens 4 Leistungspunkten aus der Deutschen Gebärdensprache.
 
-(2) Inhaltliche Prüfungsanforderungen  
-Pädagogische Audiologie.
+(2) Inhaltliche Prüfungsanforderungen
+
+- 1\. Pädagogik im Förderschwerpunkt Hören,
+- 2\. Didaktik im Förderschwerpunkt Hören.
 
 (3) Prüfungsteile
 
 Schriftliche Prüfung
 
-Eine Aufgabe aus der Pädagogischen Audiologie
+Eine Aufgabe aus der Pädagogik oder Didaktik im Förderschwerpunkt Hören
 
 (Bearbeitungszeit: 4 Stunden);
 
@@ -4117,32 +4073,7 @@ zwei Themen werden zur Wahl gestellt.
 Für das Nichtbestehen der Prüfung gilt die Regelung in § 32 Abs. 5 entsprechend, außer im Falle der Erweiterung nach § 101 Satz 1 und 2.
 
 <!-- norm id="par107" -->
-###### § 107 Schwerhörigenpädagogik – Qualifizierungsstudium (Förderschwerpunkt Hören, auditiv-visuelle Ausrichtung)
-
-(1) Fachliche Zulassungsvoraussetzungen  
-Nachweis von
-
-- 1\. mindestens 8 Leistungspunkten aus der Schwerhörigenpädagogik,
-- 2\. mindestens 8 Leistungspunkten aus der Didaktik im Förderschwerpunkt Hören, auditiv-visuelle Ausrichtung,
-- 3\. mindestens 4 Leistungspunkten aus der Pädagogischen Audiologie.
-
-(2) Inhaltliche Prüfungsanforderungen  
-Pädagogische Audiologie.
-
-(3) Prüfungsteile  
-Schriftliche Prüfung
-
-Eine Aufgabe aus der Pädagogischen Audiologie
-
-(Bearbeitungszeit: 4 Stunden);
-
-zwei Themen werden zur Wahl gestellt.
-
-(4) Nichtbestehen der Prüfung  
-Für das Nichtbestehen der Prüfung gilt die Regelung in § 32 Abs. 5 entsprechend, außer im Falle der Erweiterung nach § 101 Satz 1 und 2.
-
-<!-- norm id="par107a" -->
-###### § 107a Pädagogik bei Sehbeeinträchtigungen – Qualifizierungsstudium (Förderschwerpunkt Sehen)
+###### § 107 Pädagogik bei Sehbeeinträchtigungen – Qualifizierungsstudium (Förderschwerpunkt Sehen)
 
 (1) Fachliche Zulassungsvoraussetzungen  
 Nachweis von
@@ -4440,10 +4371,12 @@ Die inhaltlichen Prüfungsanforderungen ergeben sich für
 (4) Prüfungsteile
 
 - 1\. Schriftliche Prüfung
-  - a) Eine Aufgabe oder Aufgabengruppe aus der Medienerziehung  
-    (Bearbeitungszeit: 4 Stunden),
-  - b) eine Aufgabe oder Aufgabengruppe aus der Mediendidaktik  
-    (Bearbeitungszeit: 4 Stunden).
+  - a) Eine Aufgabe aus der Medienerziehung  
+    (Bearbeitungszeit: 4 Stunden);  
+    zwei Themen werden zur Wahl gestellt,
+  - b) eine Aufgabe aus der Mediendidaktik  
+    (Bearbeitungszeit: 4 Stunden);  
+    zwei Themen werden zur Wahl gestellt.
 - 2\. Praktische Prüfung  
   Mediengestaltung  
   (Dauer: 45 Minuten);  
@@ -4568,13 +4501,14 @@ Nachweis der erfolgreichen Teilnahme an
 
 - 1\. Schriftliche Prüfung  
   Eine Aufgabe zu Grundlagen, Herausforderungen und Didaktik der Bildung für nachhaltige Entwicklung  
-  (Bearbeitungszeit: 4 Stunden);
+  (Bearbeitungszeit: 4 Stunden);  
+  mehrere Themen werden zur Wahl gestellt;
 - 2\. Praktische Prüfung  
   Eine während des Studiums entwickelte, ausgearbeitete Unterrichtseinheit, die sich mit Didaktik und Schulentwicklung bei Bildung für nachhaltige Entwicklung und der Förderung entsprechender Kompetenzen beschäftigt, ist vorzustellen; im Zusammenhang damit sind Fragen der prüfungsberechtigten Personen zu beantworten;  
   (Dauer: 30 Minuten).
 
 (5) Bewertung  
-¹Die praktische Prüfung nach Abs. 4 Nr. 2 wird von einem Prüfungsausschuss bewertet, dem zwei prüfungsberechtigte Personen aus dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 genannten Personenkreis angehören sowie eine weitere prüfungsberechtigte Person, die dem in § 11 Abs. 2 Satz 1 Nr. 7 genannten Personenkreis angehören soll. ²Ist eine prüfungsberechtigte Person nach § 11 Abs. 2 Satz 1 Nr. 7 nicht verfügbar, kann auch die weitere prüfungsberechtigte Person dem in § 11 Abs. 1 und 2 Satz Nr. 1 bis 6 genannten Personenkreis angehören. ³Für die Festlegung der Note gilt § 28 Abs. 3 Satz 1 und 2 sinngemäß. ⁴Kommt eine Einigung nicht zustande, so erhält der Prüfungsteilnehmer oder die Prüfungsteilnehmerin die Note nach § 12 Abs. 1, die sich gemäß § 12 als Mittel aus den Bewertungen aller beteiligten Prüfer ergibt.
+¹Die praktische Prüfung nach Abs. 4 Nr. 2 wird von einem Prüfungsausschuss bewertet, dem zwei prüfungsberechtigte Personen aus dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 genannten Personenkreis angehören sowie eine weitere prüfungsberechtigte Person, die dem in § 11 Abs. 2 Satz 1 Nr. 7 genannten Personenkreis angehören soll. ²Ist eine prüfungsberechtigte Person nach § 11 Abs. 2 Satz 1 Nr. 7 nicht verfügbar, kann auch die weitere prüfungsberechtigte Person dem in § 11 Abs. 1 und 2 Satz 1 Nr. 1 bis 6 genannten Personenkreis angehören. ³Für die Festlegung der Note gilt § 28 Abs. 3 Satz 1 und 2 sinngemäß. ⁴Kommt eine Einigung nicht zustande, so erhält der Prüfungsteilnehmer oder die Prüfungsteilnehmerin die Note nach § 12 Abs. 1, die sich gemäß § 12 als Mittel aus den Bewertungen aller beteiligten Prüfer ergibt.
 
 <!-- gliederung id="kapiteliii" ebene="1" -->
 ## Kapitel III Anerkennungsregelungen, Übergangs- und Schlussbestimmungen, Besondere Bestimmungen anlässlich der COVID-19-Pandemie
@@ -4655,28 +4589,32 @@ Nachweis der erfolgreichen Teilnahme an
 
 (2) ¹Die Bestimmungen in § 35 Abs. 3 und 4 und § 37 Abs. 3 und 4 in der am 17. März 2025 geltenden Fassung gelten erstmalig für Studierende, die ihr Studium zum Wintersemester 2020/21 aufnehmen. ²Studierende, die vor dem Wintersemester 2020/21 im Rahmen eines Modellversuchs ein Studium aufgenommen haben, das den Regelungen in § 35 Abs. 3 und 4 und § 37 Abs. 3 und 4 in der am 17. März 2025 geltenden Fassung entspricht, legen die Erste Staatsprüfung nach den für diesen Modellversuch festgelegten Bestimmungen ab. ³Studierende, die das Studium für das Lehramt an Mittelschulen vor dem Wintersemester 2020/21 aufgenommen haben, legen die Erste Staatsprüfung für das Lehramt an Mittelschulen nach den Bestimmungen der in Abs. 4 genannten Prüfungsordnung erstmalig spätestens bis zum Prüfungstermin Herbst 2026 ab.
 
-(3) ¹Die Bestimmungen in § 22 Abs. 2 Nr. 4 und den Abschnitten VII und VIII gelten erstmalig für Studierende, die das Studium für das Lehramt für Sonderpädagogik zum Wintersemester 2020/21 aufnehmen werden. ²Studierende, die das Studium für das Lehramt für Sonderpädagogik vor dem Wintersemester 2020/21 aufgenommen haben, legen die Erste Staatsprüfung für das Lehramt für Sonderpädagogik nach den Bestimmungen dieser Verordnung in der am 30. November 2019 geltenden Fassung spätestens bis zum Prüfungstermin Herbst 2026 ab. ³§ 17 und § 31 Abs. 2 Satz 4 bleiben unberührt.
+(3) ¹Die Bestimmungen in § 22 Abs. 2 Nr. 4 und den Abschnitten VII und VIII gelten erstmalig für Studierende, die das Studium für das Lehramt für Sonderpädagogik zum Wintersemester 2020/21 aufnehmen werden. ²Studierende, die das Studium für das Lehramt für Sonderpädagogik vor dem Wintersemester 2020/21 aufgenommen haben, legen die Erste Staatsprüfung für das Lehramt für Sonderpädagogik nach den Bestimmungen dieser Verordnung in der am 30. November 2019 geltenden Fassung spätestens bis zum Prüfungstermin Herbst 2027 ab. ³§ 17 bleibt unberührt.
 
-(4) ¹Die Bestimmungen in § 117 gelten erstmals für den Prüfungstermin Herbst 2022. ²Die Erste Staatsprüfung im Fach „Förderung von Schülerinnen und Schülern mit besonderem Förderbedarf“ nach den Bestimmungen in § 116dieser Verordnung in der am 30. November 2019 geltenden Fassung kann noch bis zum Prüfungstermin Herbst 2024 abgelegt werden.
+(4) ¹Die Bestimmungen in § 37 Abs. 4 Satz 5 bis 7 gelten erstmalig für Studierende, die ihr Studium zum Sommersemester 2025 aufnehmen. ²Studierende, die das Studium für das Lehramt an Mittelschulen vor dem Sommersemester 2025 aufgenommen haben, legen die Erste Staatsprüfung erstmalig spätestens zum Prüfungstermin Frühjahr 2032 nach den Bestimmungen des § 37 in der am 17. März 2025 geltenden Fassung ab.
 
-(5) ¹Die Bestimmungen in § 37 Abs. 4 Satz 5 bis 7 gelten erstmalig für Studierende, die ihr Studium zum Sommersemester 2025 aufnehmen. ²Studierende, die das Studium für das Lehramt an Mittelschulen vor dem Sommersemester 2025 aufgenommen haben, legen die Erste Staatsprüfung erstmalig spätestens zum Prüfungstermin Frühjahr 2032 nach den Bestimmungen des § 37 in der am 17. März 2025 geltenden Fassung ab.
+(5) ¹Die Bestimmungen in § 69 Abs. 1 Nr. 1 Buchst. b und c und Abs. 4 Nr. 1 gelten erstmals für Studierende, die das Studium im Fach Informatik zum Wintersemester 2025/2026 aufnehmen werden. ²Für Studierende, die ihr Studium im Fach Informatik vor dem Wintersemester 2025/2026 aufgenommen haben, gelten die Bestimmungen des § 69 in der am 17. März 2025 geltenden Fassung.
 
-(6) ¹Die Bestimmungen in § 69 Abs. 1 Nr. 1 Buchst. b und c und Abs. 4 Nr. 1 gelten erstmals für Studierende, die das Studium im Fach Informatik zum Wintersemester 2025/2026 aufnehmen werden. ²Für Studierende, die ihr Studium im Fach Informatik vor dem Wintersemester 2025/2026 aufgenommen haben, gelten die Bestimmungen des § 69 in der am 17. März 2025 geltenden Fassung.
+(6) ¹Die Bestimmungen in § 110 Abs. 2 Nr. 2 und Abs. 5 Nr. 2 gelten erstmals für Studierende, die das Studium für das Fach Psychologie mit schulpsychologischem Schwerpunkt zum Wintersemester 2023/2024 aufgenommen haben. ²Studierende, die das Studium vor dem Wintersemester 2023/2024 aufgenommen haben, legen die Erste Staatsprüfung in diesem Fach nach den Bestimmungen des § 110 in der am 17. März 2025 geltenden Fassung ab.
 
-(7) ¹Die Bestimmungen in § 110 Abs. 2 Nr. 2 und Abs. 5 Nr. 2 gelten erstmals für Studierende, die das Studium für das Fach Psychologie mit schulpsychologischem Schwerpunkt zum Wintersemester 2023/2024 aufgenommen haben. ²Studierende, die das Studium vor dem Wintersemester 2023/2024 aufgenommen haben, legen die Erste Staatsprüfung in diesem Fach nach den Bestimmungen des § 110 in der am 17. März 2025 geltenden Fassung ab.
+(7) ¹Die Bestimmungen in § 112 Abs. 5 Satz 1 und 2 gelten erstmals für Studierende, die das Studium im Fach Beratungslehrkraft zum Sommersemester 2025 aufnehmen werden. ²Für Studierende, die ihr Studium im Fach Beratungslehrkraft vor dem Sommersemester 2025 aufgenommen haben, gelten die Bestimmungen des § 112 Abs. 5 in der am 17. März 2025 geltenden Fassung.
 
-(8) ¹Die Bestimmungen in § 112 Abs. 5 Satz 1 und 2 gelten erstmals für Studierende, die das Studium im Fach Beratungslehrkraft zum Sommersemester 2025 aufnehmen werden. ²Für Studierende, die ihr Studium im Fach Beratungslehrkraft vor dem Sommersemester 2025 aufgenommen haben, gelten die Bestimmungen des § 112 Abs. 5 in der am 17. März 2025 geltenden Fassung.
+(8) Die Bestimmungen in § 92 Abs. 1 Nr. 3 und § 116 finden erstmals zum Prüfungstermin Herbst 2025 Anwendung.
 
-(9) Die Bestimmungen in § 92 Abs. 1 Nr. 3 und § 116 finden erstmals zum Prüfungstermin Herbst 2025 Anwendung.
+(9) ¹Die Bestimmungen in § 32 Abs. 3 Satz 2 und 6 finden erstmals zum Prüfungstermin Frühjahr 2028 Anwendung. ²Dies gilt auch im Fall einer Wiederholung der Ersten Staatsprüfung im Fach Erziehungswissenschaften.
 
-(10) Die Wiederholung von Prüfungen richtet sich nach dem Rechtsstand, der für die Erstablegung gegolten hat.
+(10) Prüfungskandidatinnen und Prüfungskandidaten, die das Studium für das Lehramt an Realschulen nach den Bestimmungen dieser Verordnung in der am 31. Dezember 2026 geltenden Fassung in der Fächerverbindung Politik und Gesellschaft/Wirtschaftswissenschaften bis einschließlich des Wintersemesters 2027/2028 aufgenommen haben, können die Erste Staatsprüfung noch in dieser Fächerverbindung ablegen.
+
+(11) ¹Die Bestimmungen in § 68 Abs. 3 Nr. 4 und § 72 Abs. 3 Nr. 4 finden erstmals zum Prüfungstermin Frühjahr 2028 Anwendung. ²Dies gilt auch im Fall einer Wiederholung der Ersten Staatsprüfung in den vertieft studierten Fächern Griechisch oder Latein.
+
+(12) ¹Die Bestimmungen in § 90 Abs. 2 und den §§ 94 und 103 gelten erstmals für Studierende, die das Studium für das Lehramt für Sonderpädagogik zum Wintersemester 2027/2028 aufnehmen werden. ²Studierende, die das Studium für das Lehramt für Sonderpädagogik vor dem Wintersemester 2027/2028 aufgenommen haben, legen die Erste Staatsprüfung für das Lehramt für Sonderpädagogik nach den Bestimmungen dieser Verordnung in der am 31. Dezember 2026 geltenden Fassung bis spätestens zum Prüfungstermin Herbst 2033 ab. ³§ 17 bleibt unberührt.
+
+(13) Die Wiederholung von Prüfungen richtet sich nach dem Rechtsstand, der für die Erstablegung gegolten hat, soweit nichts anderes bestimmt ist.
 
 <!-- norm id="par126" -->
 #### § 126 Besonderheiten zum Sommersemester 2020, Wintersemester 2020/2021, Sommersemester 2021 und Wintersemester 2021/2022 anlässlich der COVID-19-Pandemie
 
-(1) Abweichend von § 16 Abs. 3 Satz 1 werden das Sommersemester 2020, das Wintersemester 2020/2021, das Sommersemester 2021 und das Wintersemester 2021/2022 nicht als Hochschulsemester im Sinne des § 16 Abs. 1 berücksichtigt.
-
-(2) Abweichend von § 31 Abs. 3 werden das Sommersemester 2020, das Wintersemester 2020/2021, das Sommersemester 2021 und das Wintersemester 2021/2022 nicht als Semester im Sinne des § 31 Abs. 2 Satz 1 berücksichtigt.
+Abweichend von § 16 Abs. 3 Satz 1 werden das Sommersemester 2020, das Wintersemester 2020/2021, das Sommersemester 2021 und das Wintersemester 2021/2022 nicht als Hochschulsemester im Sinne des § 16 Abs. 1 berücksichtigt.
 
 <!-- norm id="par127" -->
 #### § 127 Inkrafttreten

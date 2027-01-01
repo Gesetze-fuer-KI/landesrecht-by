@@ -3,14 +3,14 @@ land: BY
 abkuerzung: DBauV
 titel: Verordnung über die digitale Einreichung bauaufsichtlicher Anträge und Anzeigen
 kurztitel: Digitale Bauantragsverordnung
-stand: Fassung gültig ab 01.12.2026
-gilt_ab: '2026-12-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayDBauV
 ---
 
 # Verordnung über die digitale Einreichung bauaufsichtlicher Anträge und Anzeigen (DBauV)
 
-Stand: Fassung gültig ab 01.12.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayDBauV>
 
@@ -155,21 +155,22 @@ verordnet die Bayerische Staatsregierung:
 - 17\. Stadt Germering,
 - 18\. Stadt Günzburg,
 - 19\. Stadt Kitzingen,
-- 20\. Stadt Lindau (Bodensee),
-- 21\. Stadt Marktredwitz,
-- 22\. Stadt Neuburg a.d.Donau,
-- 23\. Stadt Neumarkt i.d.OPf.,
-- 24\. Stadt Neustadt b.Coburg
-- 25\. Stadt Nördlingen,
-- 26\. Stadt Pfaffenhofen a.d.Ilm,
-- 27\. Stadt Rothenburg ob der Tauber,
-- 28\. Stadt Schwandorf,
-- 29\. Stadt Selb,
-- 30\. Stadt Sulzbach-Rosenberg,
-- 31\. Stadt Traunstein,
-- 32\. Stadt Waldkraiburg,
-- 33\. Stadt Waldsassen und
-- 34\. Stadt Weißenburg i.Bay.
+- 20\. Stadt Landsberg am Lech,
+- 21\. Stadt Lindau (Bodensee),
+- 22\. Stadt Marktredwitz,
+- 23\. Stadt Neuburg a.d.Donau,
+- 24\. Stadt Neumarkt i.d.OPf.,
+- 25\. Stadt Neustadt b.Coburg
+- 26\. Stadt Nördlingen,
+- 27\. Stadt Pfaffenhofen a.d.Ilm,
+- 28\. Stadt Rothenburg ob der Tauber,
+- 29\. Stadt Schwandorf,
+- 30\. Stadt Selb,
+- 31\. Stadt Sulzbach-Rosenberg,
+- 32\. Stadt Traunstein,
+- 33\. Stadt Waldkraiburg,
+- 34\. Stadt Waldsassen und
+- 35\. Stadt Weißenburg i.Bay.
 
 <!-- norm id="par2" -->
 ### § 2 Digitale Einreichung, Authentifizierung

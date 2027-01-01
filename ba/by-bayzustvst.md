@@ -3,14 +3,14 @@ land: BY
 abkuerzung: ZustVSt
 titel: Verordnung über Organisation und Zuständigkeiten in der Bayerischen Steuerverwaltung
 kurztitel: Steuer-Zuständigkeitsverordnung
-stand: Fassung gültig ab 01.12.2026
-gilt_ab: '2026-12-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayZustVSt
 ---
 
 # Verordnung über Organisation und Zuständigkeiten in der Bayerischen Steuerverwaltung (ZustVSt)
 
-Stand: Fassung gültig ab 01.12.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayZustVSt>
 
@@ -174,58 +174,46 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 | 20 | Finanzamt Weilheim-Schongau in Weilheim i.OB | Landkreis Weilheim-Schongau |
 | 21 | Finanzamt Wolfratshausen-Bad Tölz in Wolfratshausen | Landkreis Bad Tölz-Wolfratshausen |
 |  | **Regierungsbezirk Niederbayern** |  |
-| 22 | Finanzamt Deggendorf in Deggendorf | Landkreis Deggendorf |
-| 23 | Finanzamt Dingolfing in Dingolfing | Landkreis Dingolfing-Landau |
-| 24 | Finanzamt Eggenfelden in Eggenfelden | Landkreis Rottal-Inn |
-| 25 | Finanzamt Grafenau in Grafenau | Landkreis Freyung-Grafenau |
-| 26 | Finanzamt Kelheim in Kelheim | Landkreis Kelheim |
-| 27 | Finanzamt Landshut in Landshut | Landkreis Landshut und kreisfreie Stadt Landshut |
-| 28 | Finanzamt Passau in Passau | Landkreis Passau und kreisfreie Stadt Passau |
-| 29 | Finanzamt Straubing in Straubing | Landkreis Straubing-Bogen und kreisfreie Stadt Straubing |
-| 30 | Finanzamt Zwiesel in Zwiesel | Landkreis Regen |
+| 22 | Finanzamt Niederbayern-Ost in Passau | Landkreis Freyung-Grafenau, Landkreis Passau, kreisfreie Stadt Passau, Landkreis Regen, Landkreis Straubing-Bogen und kreisfreie Stadt Straubing |
+| 23 | Finanzamt Niederbayern-West in Landshut | Landkreis Deggendorf, Landkreis Dingolfing-Landau, Landkreis Kelheim, Landkreis Landshut, kreisfreie Stadt Landshut und Landkreis Rottal-Inn |
 |  | **Regierungsbezirk Oberpfalz** |  |
-| 31 | Finanzamt Amberg in Amberg | Landkreis Amberg-Sulzbach und kreisfreie Stadt Amberg |
-| 32 | Finanzamt Cham in Cham | Landkreis Cham |
-| 33 | Finanzamt Neumarkt i.d.OPf. in Neumarkt i.d.OPf. | Landkreis Neumarkt i.d.OPf. |
-| 34 | Finanzamt Regensburg in Regensburg | Landkreis Regensburg und kreisfreie Stadt Regensburg |
-| 35 | Finanzamt Schwandorf in Schwandorf | Landkreis Schwandorf |
-| 36 | Finanzamt Waldsassen in Waldsassen | Landkreis Tirschenreuth |
-| 37 | Finanzamt Weiden i.d.OPf. in Weiden i.d.OPf. | Landkreis Neustadt a.d. Waldnaab und kreisfreie Stadt Weiden i.d.OPf. |
+| 24 | Finanzamt Oberpfalz-Ost in Regensburg | Landkreis Cham, Landkreis Regensburg, kreisfreie Stadt Regensburg und Landkreis Schwandorf |
+| 25 | Finanzamt Oberpfalz-West in Amberg | Landkreis Amberg-Sulzbach, kreisfreie Stadt Amberg, Landkreis Neumarkt i.d.OPf., Landkreis Neustadt a.d.Waldnaab, Landkreis Tirschenreuth und kreisfreie Stadt Weiden i.d.OPf. |
 |  | **Regierungsbezirk Oberfranken** |  |
-| 38 | Finanzamt Bamberg in Bamberg | Landkreis Bamberg und kreisfreie Stadt Bamberg |
-| 39 | Finanzamt Bayreuth in Bayreuth | Landkreis Bayreuth und kreisfreie Stadt Bayreuth |
-| 40 | Finanzamt Coburg in Coburg | Landkreis Coburg und kreisfreie Stadt Coburg |
-| 41 | Finanzamt Forchheim in Forchheim | Landkreis Forchheim |
-| 42 | Finanzamt Hof in Hof | Landkreis Hof und kreisfreie Stadt Hof |
-| 43 | Finanzamt Kronach in Kronach | Landkreis Kronach |
-| 44 | Finanzamt Kulmbach in Kulmbach | Landkreis Kulmbach |
-| 45 | Finanzamt Lichtenfels in Lichtenfels | Landkreis Lichtenfels |
-| 46 | Finanzamt Wunsiedel in Wunsiedel | Landkreis Wunsiedel i. Fichtelgebirge |
+| 26 | Finanzamt Bamberg in Bamberg | Landkreis Bamberg und kreisfreie Stadt Bamberg |
+| 27 | Finanzamt Bayreuth in Bayreuth | Landkreis Bayreuth und kreisfreie Stadt Bayreuth |
+| 28 | Finanzamt Coburg in Coburg | Landkreis Coburg und kreisfreie Stadt Coburg |
+| 29 | Finanzamt Forchheim in Forchheim | Landkreis Forchheim |
+| 30 | Finanzamt Hof in Hof | Landkreis Hof und kreisfreie Stadt Hof |
+| 31 | Finanzamt Kronach in Kronach | Landkreis Kronach |
+| 32 | Finanzamt Kulmbach in Kulmbach | Landkreis Kulmbach |
+| 33 | Finanzamt Lichtenfels in Lichtenfels | Landkreis Lichtenfels |
+| 34 | Finanzamt Wunsiedel in Wunsiedel | Landkreis Wunsiedel i. Fichtelgebirge |
 |  | **Regierungsbezirk Mittelfranken** |  |
-| 47 | Finanzamt Mittelfranken-Ost in Erlangen | Landkreis Erlangen-Höchstadt und kreisfreie Stadt Erlangen, Landkreis Nürnberger Land, Landkreis Roth und kreisfreie Stadt Schwabach |
-| 48 | Finanzamt Mittelfranken-West in Ansbach | Landkreis Ansbach und kreisfreie Stadt Ansbach, Landkreis Fürth und kreisfreie Stadt Fürth, Landkreis Weißenburg-Gunzenhausen, Landkreis Neustadt a.d.Aisch-Bad Windsheim |
-| 49 | Finanzamt Nürnberg in Nürnberg | Kreisfreie Stadt Nürnberg |
+| 35 | Finanzamt Mittelfranken-Ost in Erlangen | Landkreis Erlangen-Höchstadt und kreisfreie Stadt Erlangen, Landkreis Nürnberger Land, Landkreis Roth und kreisfreie Stadt Schwabach |
+| 36 | Finanzamt Mittelfranken-West in Ansbach | Landkreis Ansbach und kreisfreie Stadt Ansbach, Landkreis Fürth und kreisfreie Stadt Fürth, Landkreis Weißenburg-Gunzenhausen, Landkreis Neustadt a.d.Aisch-Bad Windsheim |
+| 37 | Finanzamt Nürnberg in Nürnberg | Kreisfreie Stadt Nürnberg |
 |  | **Regierungsbezirk Unterfranken** |  |
-| 50 | Finanzamt Aschaffenburg in Aschaffenburg | Landkreis Aschaffenburg und kreisfreie Stadt Aschaffenburg |
-| 51 | Finanzamt Bad Kissingen in Bad Kissingen | Landkreis Bad Kissingen |
-| 52 | Finanzamt Bad Neustadt a. d. Saale in Bad Neustadt a. d. Saale | Landkreis Rhön-Grabfeld |
-| 53 | Finanzamt Kitzingen in Kitzingen | Landkreis Kitzingen |
-| 54 | Finanzamt Lohr a. Main in Lohr a. Main | Landkreis Main-Spessart |
-| 55 | Finanzamt Obernburg a. Main in Obernburg a. Main | Landkreis Miltenberg |
-| 56 | Finanzamt Schweinfurt in Schweinfurt | Landkreis Schweinfurt und kreisfreie Stadt Schweinfurt |
-| 57 | Finanzamt Würzburg in Würzburg | Landkreis Würzburg und kreisfreie Stadt Würzburg |
-| 58 | Finanzamt Zeil a. Main in Zeil a. Main | Landkreis Haßberge |
+| 38 | Finanzamt Aschaffenburg in Aschaffenburg | Landkreis Aschaffenburg und kreisfreie Stadt Aschaffenburg |
+| 39 | Finanzamt Bad Kissingen in Bad Kissingen | Landkreis Bad Kissingen |
+| 40 | Finanzamt Bad Neustadt a. d. Saale in Bad Neustadt a. d. Saale | Landkreis Rhön-Grabfeld |
+| 41 | Finanzamt Kitzingen in Kitzingen | Landkreis Kitzingen |
+| 42 | Finanzamt Lohr a. Main in Lohr a. Main | Landkreis Main-Spessart |
+| 43 | Finanzamt Obernburg a. Main in Obernburg a. Main | Landkreis Miltenberg |
+| 44 | Finanzamt Schweinfurt in Schweinfurt | Landkreis Schweinfurt und kreisfreie Stadt Schweinfurt |
+| 45 | Finanzamt Würzburg in Würzburg | Landkreis Würzburg und kreisfreie Stadt Würzburg |
+| 46 | Finanzamt Zeil a. Main in Zeil a. Main | Landkreis Haßberge |
 |  | **Regierungsbezirk Schwaben** |  |
-| 59 | Finanzamt Augsburg-Land in Augsburg | Landkreise Aichach-Friedberg und Augsburg |
-| 60 | Finanzamt Augsburg-Stadt in Augsburg | Kreisfreie Stadt Augsburg |
-| 61 | Finanzamt Dillingen a. d. Donau in Dillingen a. d. Donau | Landkreis Dillingen a. d. Donau |
-| 62 | Finanzamt Günzburg in Günzburg | Landkreis Günzburg |
-| 63 | Finanzamt Kaufbeuren in Kaufbeuren | Landkreis Ostallgäu und kreisfreie Stadt Kaufbeuren |
-| 64 | Finanzamt Kempten-Immenstadt in Kempten (Allgäu) | Landkreis Oberallgäu und kreisfreie Stadt Kempten (Allgäu) |
-| 65 | Finanzamt Lindau (Bodensee) in Lindau (Bodensee) | Landkreis Lindau (Bodensee) |
-| 66 | Finanzamt Memmingen-Mindelheim in Memmingen | Landkreis Unterallgäu und kreisfreie Stadt Memmingen |
-| 67 | Finanzamt Neu-Ulm in Neu-Ulm | Landkreis Neu-Ulm |
-| 68 | Finanzamt Nördlingen in Nördlingen | Landkreis Donau-Ries |
+| 47 | Finanzamt Augsburg-Land in Augsburg | Landkreise Aichach-Friedberg und Augsburg |
+| 48 | Finanzamt Augsburg-Stadt in Augsburg | Kreisfreie Stadt Augsburg |
+| 49 | Finanzamt Dillingen a. d. Donau in Dillingen a. d. Donau | Landkreis Dillingen a. d. Donau |
+| 50 | Finanzamt Günzburg in Günzburg | Landkreis Günzburg |
+| 51 | Finanzamt Kaufbeuren in Kaufbeuren | Landkreis Ostallgäu und kreisfreie Stadt Kaufbeuren |
+| 52 | Finanzamt Kempten-Immenstadt in Kempten (Allgäu) | Landkreis Oberallgäu und kreisfreie Stadt Kempten (Allgäu) |
+| 53 | Finanzamt Lindau (Bodensee) in Lindau (Bodensee) | Landkreis Lindau (Bodensee) |
+| 54 | Finanzamt Memmingen-Mindelheim in Memmingen | Landkreis Unterallgäu und kreisfreie Stadt Memmingen |
+| 55 | Finanzamt Neu-Ulm in Neu-Ulm | Landkreis Neu-Ulm |
+| 56 | Finanzamt Nördlingen in Nördlingen | Landkreis Donau-Ries |
 
 <!-- norm id="anlage2" -->
 ## Anlage 2
@@ -239,25 +227,19 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 | 17 | Schrobenhausen | Neuburg a. d. Donau |
 | 20 | Weilheim-Schongau | Schongau |
 | 21 | Wolfratshausen | Bad Tölz |
-|  | **Regierungsbezirk Niederbayern** |  |
-| 28 | Passau | Bad Griesbach und Vilshofen |
-| 30 | Zwiesel | Viechtach |
-|  | **Regierungsbezirk Oberpfalz** |  |
-| 32 | Cham | Bad Kötzting |
-| 35 | Schwandorf | Neunburg vorm Wald |
 |  | **Regierungsbezirk Oberfranken** |  |
-| 42 | Hof | Münchberg und Naila |
-| 46 | Wunsiedel | Selb |
+| 30 | Hof | Münchberg und Naila |
+| 34 | Wunsiedel | Selb |
 |  | **Regierungsbezirk Unterfranken** |  |
-| 54 | Lohr a. Main | Karlstadt und Marktheidenfeld |
-| 55 | Obernburg a. Main | Amorbach |
-| 57 | Würzburg | Ochsenfurt |
-| 58 | Zeil a. Main | Ebern |
+| 42 | Lohr a. Main | Karlstadt und Marktheidenfeld |
+| 43 | Obernburg a. Main | Amorbach |
+| 45 | Würzburg | Ochsenfurt |
+| 46 | Zeil a. Main | Ebern |
 |  | **Regierungsbezirk Schwaben** |  |
-| 63 | Kaufbeuren | Füssen |
-| 64 | Kempten (Allgäu) | Immenstadt i. Allgäu |
-| 66 | Memmingen | Mindelheim |
-| 68 | Nördlingen | Donauwörth |
+| 51 | Kaufbeuren | Füssen |
+| 52 | Kempten (Allgäu) | Immenstadt i. Allgäu |
+| 54 | Memmingen | Mindelheim |
+| 56 | Nördlingen | Donauwörth |
 
 <!-- norm id="anlage3" -->
 ## Anlage 3
@@ -298,19 +280,19 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | c) | Betriebsprüfung |  | Eichstätt,<br>Pfaffenhofen a. d. Ilm,<br>Schrobenhausen |
 |  |  | d) | Umsatzsteuerprüfung |  | Eichstätt,<br>Pfaffenhofen a. d. Ilm,<br>Schrobenhausen |
 |  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Eichstätt,<br>Pfaffenhofen a. d. Ilm,<br>Schrobenhausen |
-|  |  | f) | Liquiditätsprüfung |  | Eichstätt,<br>Kelheim,<br>Pfaffenhofen a. d. Ilm,<br>Schrobenhausen |
+|  |  | f) | Liquiditätsprüfung |  | Eichstätt,<br>Niederbayern-West, dort jedoch nur Landkreis Kelheim,<br>Pfaffenhofen a.d.Ilm,<br>Schrobenhausen |
 | 12 | Miesbach | a) | Besteuerung der Körperschaften |  | Wolfratshausen |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Wolfratshausen |
 |  |  | c) | Betriebsprüfung |  | Wolfratshausen |
 |  |  | d) | Umsatzsteuerprüfung |  | Wolfratshausen |
 |  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Wolfratshausen |
-| 13 | Mühldorf a. Inn | a) | Besteuerung der Körperschaften |  | Burghausen,<br>Eggenfelden |
-|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Burghausen,<br>Eggenfelden |
-|  |  | c) | Betriebsprüfung |  | Burghausen,<br>Eggenfelden |
-|  |  | d) | Umsatzsteuerprüfung |  | Burghausen,<br>Eggenfelden |
-|  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Burghausen,<br>Eggenfelden |
+| 13 | Mühldorf a. Inn | a) | Besteuerung der Körperschaften |  | Burghausen,<br>Niederbayern-West, dort jedoch nur Landkreis Rottal-Inn |
+|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Burghausen,<br>Niederbayern-West, dort jedoch nur Landkreis Rottal-Inn |
+|  |  | c) | Betriebsprüfung |  | Burghausen,<br>Niederbayern-West, dort jedoch nur Landkreis Rottal-Inn |
+|  |  | d) | Umsatzsteuerprüfung |  | Burghausen,<br>Niederbayern-West, dort jedoch nur Landkreis Rottal-Inn |
+|  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Burghausen,<br>Niederbayern-West, dort jedoch nur Landkreis Rottal-Inn |
 |  |  | f) | Grunderwerbsteuer |  | München |
-|  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Eggenfelden |
+|  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Niederbayern-West, dort jedoch nur Landkreis Rottal-Inn |
 | 14 | München | a) | Besteuerung der Betriebe gewerblicher Art der Bundeswehr, die durch die Wehrbereichsverwaltung VI in München bearbeitet werden |  | alle Finanzämter des Freistaates Bayern |
 |  |  | b) | Lohnsteuerangelegenheiten der Arbeitgeber der Film- und Fernsehindustrie |  | Dachau,<br>Ebersberg,<br>Erding,<br>Freising,<br>Fürstenfeldbruck,<br>Starnberg,<br>Wolfratshausen, |
 |  |  | c) | Veranlagung der steuerpflichtigen natürlichen Personen ohne Wohnsitz oder gewöhnlichen Aufenthalt im Inland, die bei einem Arbeitgeber der Film- und Fernsehindustrie beschäftigt sind, wenn Einkünfte aus nichtselbstständiger Arbeit in die Veranlagung einzubeziehen sind |  | Dachau,<br>Ebersberg,<br>Erding,<br>Freising,<br>Fürstenfeldbruck,<br>Starnberg,<br>Wolfratshausen |
@@ -341,9 +323,10 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | r) | Bußgeld- und Strafsachen |  | Dachau,<br>Fürstenfeldbruck,<br>Starnberg, |
 |  |  | s) | Steuerfahndung |  | Dachau,<br>Fürstenfeldbruck,<br>Starnberg, |
 |  |  | t) | Steuerfahndung in Zusammenhang mit der Bekämpfung der organisierten Kriminalität oder Korruption oder gewerbsmäßiger Begehung und bei anderen besonders schweren Fällen der Steuerhinterziehung |  | alle Finanzämter der Regierungsbezirke Ober- und Niederbayern und Schwaben |
-|  |  | u) | Veranlagung nach dem Mindeststeuergesetz |  | alle Finanzämter des Freistaates Bayern |
+|  |  | u) | Besteuerung nach dem Mindeststeuergesetz mit Ausnahme der Betriebsprüfung |  | alle Finanzämter des Freistaates Bayern |
 |  |  | v) | Verwaltung der Forschungszulage |  | alle Finanzämter des Freistaates Bayern |
-| 15 | Pfaffenhofen a. d. Ilm |  | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Freising,<br>Kelheim |
+|  |  | w) | Betriebsprüfung von Kreditinstituten (Unternehmensart K) |  | alle Finanzämter der Regierungsbezirke Oberbayern und Schwaben |
+| 15 | Pfaffenhofen a. d. Ilm | a) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Freising,<br>Niederbayern-West, dort jedoch nur Landkreis Kelheim |
 | 16 | Rosenheim | a) | Bußgeld- und Strafsachen |  | Berchtesgaden,<br>Burghausen,<br>Ebersberg,<br>Miesbach,<br>Mühldorf a. Inn,<br>Traunstein,<br>Wolfratshausen |
 |  |  | b) | Steuerfahndung |  | Berchtesgaden,<br>Burghausen,<br>Ebersberg,<br>Miesbach,<br>Mühldorf a. Inn,<br>Traunstein,<br>Wolfratshausen |
 |  |  | c) | Liquiditätsprüfung |  | Ebersberg |
@@ -364,74 +347,29 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | b) | Erhebung |  | Garmisch-Partenkirchen, Miesbach, Wolfratshausen- Bad Tölz |
 | 21 | Wolfratshausen | a) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Garmisch-Partenkirchen,<br>Weilheim-Schongau |
 |  | **Regierungsbezirk Niederbayern** |  |  |  |  |
-| 22 | Deggendorf | a) | Besteuerung der Körperschaften |  | Dingolfing |
-|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Dingolfing |
-|  |  | c) | Betriebsprüfung |  | Dingolfing |
-|  |  | d) | Umsatzsteuerprüfung |  | Dingolfing |
-|  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Dingolfing |
-| 24 | Eggenfelden | a) | Erbschaftsteuer, Schenkungsteuer |  | Berchtesgaden,<br>Burghausen,<br>Deggendorf,<br>Dingolfing,<br>Ebersberg,<br>Grafenau,<br>Kelheim,<br>Landshut,<br>Miesbach,<br>Mühldorf a. Inn,<br>Passau,<br>Rosenheim,<br>Straubing,<br>Traunstein,<br>Zwiesel |
-|  |  | b) | gesonderte Feststellungen nach § 151 Abs. 1 Nrn. 2 bis 4 BewG, § 13a und § 13b ErbStG |  | Berchtesgaden,<br>Burghausen,<br>Deggendorf,<br>Dingolfing,<br>Ebersberg,<br>Grafenau,<br>Kelheim,<br>Landshut,<br>Miesbach,<br>Mühldorf a. Inn,<br>Passau,<br>Rosenheim,<br>Straubing,<br>Traunstein,<br>Zwiesel |
-|  |  | c) | Erhebung |  | Dingolfing,<br>Kelheim,<br>Landshut |
-| 26 | Kelheim | a) | Grunderwerbsteuer |  | Eichstätt,<br>Erding,<br>Freising,<br>Ingolstadt |
-| 27 | Landshut | a) | Besteuerung der Körperschaften |  | Kelheim |
-|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Kelheim |
-|  |  | c) | Bußgeld- und Strafsachen |  | Dingolfing,<br>Eggenfelden,<br>Erding,<br>Freising,<br>Kelheim |
-|  |  | d) | Betriebsprüfung |  | Kelheim |
-|  |  | e) | Umsatzsteuerprüfung |  | Kelheim |
-|  |  | f) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Kelheim |
-|  |  | g) | Steuerfahndung |  | Deggendorf,<br>Dingolfing,<br>Eggenfelden,<br>Erding,<br>Freising,<br>Grafenau,<br>Kelheim,<br>Passau,<br>Straubing,<br>Zwiesel |
-|  |  | h) | Liquiditätsprüfung |  | Erding,<br>Freising |
-|  |  | i) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Dingolfing |
-| 28 | Passau | a) | Besteuerung der Körperschaften |  | Grafenau |
-|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Grafenau |
-|  |  | c) | Bußgeld- und Strafsachen |  | Deggendorf,<br>Grafenau,<br>Straubing,<br>Zwiesel |
-|  |  | d) | Betriebsprüfung |  | Grafenau |
-|  |  | e) | Umsatzsteuerprüfung |  | Grafenau |
-|  |  | f) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Grafenau |
-|  |  | g) | Grunderwerbsteuer |  | Deggendorf,<br>Eggenfelden,<br>Grafenau |
-|  |  | h) | Liquiditätsprüfung |  | Burghausen,<br>Eggenfelden |
-|  |  | i) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Grafenau,<br>Zwiesel |
-| 29 | Straubing | a) | Besteuerung der Körperschaften |  | Zwiesel |
-|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Zwiesel |
-|  |  | c) | Betriebsprüfung |  | Zwiesel |
-|  |  | d) | Umsatzsteuerprüfung |  | Zwiesel |
-|  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Zwiesel |
-|  |  | f) | Liquiditätsprüfung |  | Deggendorf,<br>Dingolfing,<br>Grafenau,<br>Zwiesel |
-|  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Deggendorf |
-| 30 | Zwiesel | a) | Grunderwerbsteuer |  | Dingolfing,<br>Landshut,<br>Straubing |
-|  |  | b) | Erhebung |  | Deggendorf,<br>Grafenau,<br>Passau,<br>Straubing |
-|  |  | c) | die Feststellung der Grundsteueräquivalenzbeträge, Grundsteuerwerte, Grundsteuermessbeträge und der Grundsteuerzerlegungen |  | Amberg,<br>Deggendorf,<br>Dingolfing,<br>Eggenfelden,<br>Eichstätt,<br>Erding,<br>Grafenau,<br>Ingolstadt,<br>Kaufbeuren,<br>Kempten-Immenstadt,<br>Mittelfranken-Ost,<br>Mittelfranken-West,<br>Nördlingen,<br>Nürnberg,<br>Pfaffenhofen,<br>Starnberg,<br>Straubing,<br>Wunsiedel |
+| 22 | Niederbayern-Ost | a) | Erhebung |  | Niederbayern-West, dort jedoch nur Landkreis Deggendorf |
+|  |  | b) | Grunderwerbsteuer |  | Niederbayern-West, dort jedoch nur die Landkreise Deggendorf, Dingolfing-Landau, Rottal-Inn und Landshut und kreisfreie Stadt Landshut |
+|  |  | c) | Liquiditätsprüfung |  | Burghausen,<br>Niederbayern-West, dort jedoch nur die Landkreise Deggendorf, Dingolfing-Landau und Rottal-Inn |
+|  |  | d) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Niederbayern-West, dort jedoch nur Landkreis Deggendorf |
+|  |  | e) | die Feststellung der Grundsteueräquivalenzbeträge, Grundsteuerwerte, Grundsteuermessbeträge und der Grundsteuerzerlegungen |  | Eichstätt,<br>Erding,<br>Ingolstadt,<br>Kaufbeuren,<br>Kempten-Immenstadt,<br>Mittelfranken-West,<br>Mittelfranken-Ost,<br>Niederbayern-West, dort jedoch nur die Landkreise Deggendorf, Dingolfing-Landau und Rottal-Inn,<br>Nördlingen,<br>Nürnberg,<br>Oberpfalz-West, dort jedoch nur Landkreis Amberg-Sulzbach und kreisfreie Stadt Amberg,<br>Pfaffenhofen,<br>Starnberg,<br>Wunsiedel |
+|  |  | f) | Bußgeld- und Strafsachen |  | Niederbayern-West, dort jedoch nur Landkreis Deggendorf |
+| 23 | Niederbayern-West | a) | Erbschaftsteuer, Schenkungsteuer |  | Berchtesgaden,<br>Burghausen,<br>Ebersberg,<br>Miesbach,<br>Mühldorf,<br>Niederbayern-Ost,<br>Rosenheim,<br>Traunstein |
+|  |  | b) | gesonderte Feststellungen nach § 151 Abs. 1 Satz 1 Nr. 2 bis 4 BewG, §§ 13a und 13b ErbStG |  | Berchtesgaden,<br>Burghausen,<br>Ebersberg,<br>Miesbach,<br>Mühldorf,<br>Niederbayern-Ost,<br>Rosenheim,<br>Traunstein |
+|  |  | c) | Grunderwerbsteuer |  | Eichstätt,<br>Erding,<br>Freising,<br>Ingolstadt |
+|  |  | d) | Bußgeld- und Strafsachen |  | Erding,<br>Freising |
+|  |  | e) | Steuerfahndung |  | Erding,<br>Freising,<br>Niederbayern-Ost |
+|  |  | f) | Liquiditätsprüfung |  | Erding,<br>Freising |
 |  | **Regierungsbezirk Oberpfalz** |  |  |  |  |
-| 31 | Amberg | a) | Besteuerung der Körperschaften |  | Neumarkt i. d. OPf. |
-|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Neumarkt i. d. OPf. |
-|  |  | c) | Erbschaftsteuer, Schenkungsteuer |  | Cham,<br>Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth, kreisfreie Stadt Schwabach,<br>Neumarkt i.d.OPf.,<br>Nürnberg,<br>Regensburg,<br>Schwandorf,<br>Waldsassen,<br>Weiden i.d.OPf. |
-|  |  | d) | gesonderte Feststellungen nach § 151 Abs. 1 Nrn. 2 bis 4 BewG, § 13a und § 13b ErbStG |  | Cham,<br>Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth, kreisfreie Stadt Schwabach,<br>Neumarkt i.d.OPf.,<br>Nürnberg,<br>Regensburg,<br>Schwandorf,<br>Waldsassen,<br>Weiden i.d.OPf. |
-|  |  | e) | Betriebsprüfung |  | Neumarkt i. d. OPf. |
-|  |  | f) | Umsatzsteuerprüfung |  | Neumarkt i. d. OPf. |
-|  |  | g) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Neumarkt i. d. OPf. |
-|  |  | h) | Erhebung |  | Neumarkt i.d.OPf., Regensburg |
-|  |  | i) | Liquiditätsprüfung |  | Neumarkt i. d. OPf.,<br>Schwandorf,<br>Waldsassen,<br>Weiden i. d. OPf. |
-| 32 | Cham | a) | Besteuerung der Körperschaften |  | Schwandorf |
-|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Schwandorf |
-|  |  | c) | Betriebsprüfung |  | Schwandorf |
-|  |  | d) | Umsatzsteuerprüfung |  | Schwandorf |
-|  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Schwandorf |
-|  |  | f) | Grunderwerbsteuer |  | Regensburg,<br>Schwandorf |
-|  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Regensburg |
-| 33 | Neumarkt i. d. OPf. |  | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Mittelfranken-Ost, dort jedoch nur vom Landkreis Roth die Städte Greding, Heideck und Hilpoltstein, die Gemeinden Allersberg, Rottenbach und Thalmässing,<br>Schwandorf |
-| 34 | Regensburg | a) | Bußgeld- und Strafsachen |  | Amberg,<br>Cham,<br>Schwandorf,<br>Waldsassen,<br>Weiden i. d. OPf. |
-|  |  | b) | Steuerfahndung |  | Amberg,<br>Cham,<br>Schwandorf,<br>Waldsassen,<br>Weiden i. d. OPf. |
-|  |  | c) | Liquiditätsprüfung |  | Cham |
-| 36 | Waldsassen | a) | Grunderwerbsteuer |  | Amberg,<br>Neumarkt i. d. OPf.,<br>Weiden i. d. OPf. |
-| 37 | Weiden i. d. OPf. | a) | Besteuerung der Körperschaften |  | Waldsassen |
-|  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Waldsassen |
+| 24 | Oberpfalz-Ost | a) | Bußgeld- und Strafsachen |  | Oberpfalz-West |
+|  |  | b) | Steuerfahndung |  | Oberpfalz-West |
+| 25 | Oberpfalz-West | a) | Erbschaftsteuer, Schenkungsteuer |  | Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth, kreisfreie Stadt Schwabach,<br>Nürnberg,<br>Oberpfalz-Ost |
+|  |  | b) | gesonderte Feststellungen nach § 151 Abs. 1 Satz 1 Nr. 2 bis 4 BewG, §§ 13a und 13b ErbStG |  | Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth, kreisfreie Stadt Schwabach,<br>Nürnberg,<br>Oberpfalz-Ost |
 |  |  | c) | Verwaltungsaufgaben, die über die Festsetzung der Umsatzsteuer im grenzüberschreitenden Personenverkehr hinausgehen |  | alle Finanzämter der Regierungsbezirke Oberpfalz, Mittel-, Ober- und Unterfranken |
-|  |  | d) | Betriebsprüfung |  | Waldsassen |
-|  |  | e) | Umsatzsteuerprüfung |  | Waldsassen |
-|  |  | f) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Waldsassen |
-|  |  | g) | Erhebung |  | Cham,<br>Schwandorf,<br>Waldsassen |
+|  |  | d) | Liquiditätsprüfung |  | Oberpfalz-Ost, dort jedoch nur Landkreis Schwandorf |
+|  |  | e) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Mittelfranken-Ost, dort jedoch nur vom Landkreis Roth die Städte Greding, Heideck und Hilpoltstein, die Gemeinden Allersberg, Röttenbach und Thalmässing,<br>Oberpfalz-Ost, dort jedoch nur Landkreis Schwandorf |
+|  |  | f) | Erhebung |  | Oberpfalz-Ost |
 |  | **Regierungsbezirk Oberfranken** |  |  |  |  |
-| 38 | Bamberg | a) | Grunderwerbsteuer |  | Bayreuth,<br>Forchheim,<br>Kulmbach |
+| 26 | Bamberg | a) | Grunderwerbsteuer |  | Bayreuth,<br>Forchheim,<br>Kulmbach |
 |  |  | b) | Liquiditätsprüfung |  | Forchheim |
 |  |  | c) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Coburg,<br>Lichtenfels |
 |  |  | d) | Besteuerung der Körperschaften |  | Forchheim |
@@ -439,7 +377,7 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | f) | Betriebsprüfung |  | Forchheim |
 |  |  | g) | Umsatzsteuerprüfung |  | Forchheim |
 |  |  | h) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Forchheim |
-| 39 | Bayreuth | a) | Besteuerung der Körperschaften |  | Kulmbach |
+| 27 | Bayreuth | a) | Besteuerung der Körperschaften |  | Kulmbach |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Kulmbach |
 |  |  | c) | Bußgeld- und Strafsachen |  | Bamberg,<br>Forchheim,<br>Kulmbach,<br>Zeil a. Main |
 |  |  | d) | Betriebsprüfung |  | Kulmbach |
@@ -448,13 +386,13 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | g) | Steuerfahndung |  | Bamberg,<br>Coburg,<br>Forchheim,<br>Hof,<br>Kronach,<br>Kulmbach,<br>Lichtenfels,<br>Wunsiedel,<br>Zeil a. Main |
 |  |  | h) | Liquiditätsprüfung |  | Kulmbach |
 |  |  | i) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Kronach,<br>Kulmbach |
-| 40 | Coburg | a) | Besteuerung der Körperschaften |  | Kronach,<br>Lichtenfels |
+| 28 | Coburg | a) | Besteuerung der Körperschaften |  | Kronach,<br>Lichtenfels |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Kronach,<br>Lichtenfels |
 |  |  | c) | Betriebsprüfung |  | Kronach,<br>Lichtenfels |
 |  |  | d) | Umsatzsteuerprüfung |  | Kronach,<br>Lichtenfels |
 |  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Kronach,<br>Lichtenfels |
 |  |  | f) | Grunderwerbsteuer |  | Hof,<br>Kronach,<br>Lichtenfels,<br>Wunsiedel |
-| 42 | Hof | a) | Besteuerung der Körperschaften |  | Wunsiedel |
+| 30 | Hof | a) | Besteuerung der Körperschaften |  | Wunsiedel |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Wunsiedel |
 |  |  | c) | Erbschaftsteuer, Schenkungsteuer |  | Bamberg,<br>Bayreuth,<br>Coburg,<br>Forchheim,<br>Kronach,<br>Kulmbach,<br>Lichtenfels,<br>Mittelfranken-Ost, dort jedoch nur Landkreis Erlangen-Höchstadt und kreisfreie Stadt Erlangen,<br>Wunsiedel |
 |  |  | d) | gesonderte Feststellungen nach § 151 Abs. 1 Nrn. 2 bis 4 BewG, § 13a und § 13b ErbStG |  | Bamberg,<br>Bayreuth,<br>Coburg,<br>Forchheim,<br>Kulmbach,<br>Lichtenfels,<br>Mittelfranken-Ost, dort jedoch nur Landkreis Erlangen-Höchstadt und kreisfreie Stadt Erlangen,<br>Kronach,<br>Wunsiedel |
@@ -464,18 +402,18 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | h) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Wunsiedel |
 |  |  | i) | Erhebung |  | Bayreuth,<br>Kulmbach,<br>Wunsiedel |
 |  |  | j) | Liquiditätsprüfung |  | Coburg,<br>Kronach,<br>Lichtenfels,<br>Wunsiedel |
-|  |  | k) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Waldsassen,<br>Wunsiedel |
-| 45 | Lichtenfels | a) | Erhebung |  | Bamberg,<br>Coburg,<br>Forchheim,<br>Kronach |
-| 46 | Wunsiedel | a) | Datenerfassung und Scannen |  | alle Finanzämter des Freistaates Bayern |
+|  |  | k) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Oberpfalz-West, dort jedoch nur Landkreis Tirschenreuth,<br>Wunsiedel |
+| 33 | Lichtenfels | a) | Erhebung |  | Bamberg,<br>Coburg,<br>Forchheim,<br>Kronach |
+| 34 | Wunsiedel | a) | Datenerfassung und Scannen |  | alle Finanzämter des Freistaates Bayern |
 |  |  | b) | Verwaltung der Wohnungsbauprämie, soweit nach dem Wohnungsbau-Prämiengesetz das Wohnsitzfinanzamt des Prämienberechtigten zuständig ist |  | alle Finanzämter des Freistaates Bayern |
 |  | **Regierungsbezirk Mittelfranken** |  |  |  |  |
-| 47 | Mittelfranken-Ost | a) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Amberg,<br>Forchheim,<br>Mittelfranken-West, dort jedoch nur Landkreis Neustadt a.d.Aisch-Bad<br>Windsheim,<br>Weiden i.d.OPf. |
-| 48 | Mittelfranken-West | a) | Grunderwerbsteuer |  | Mittelfranken-Ost, dort jedoch nur Landkreis Roth und kreisfreie Stadt Schwabach |
+| 35 | Mittelfranken-Ost | a) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Forchheim,<br>Mittelfranken-West, dort jedoch nur Landkreis Neustadt a.d.Aisch-Bad Windsheim,<br>Oberpfalz-West, dort jedoch nur Landkreis Amberg-Sulzbach,<br>kreisfreie Stadt Amberg,<br>Landkreis Neustadt a.d.Waldnaab und<br>kreisfreie Stadt Weiden i.d.OPf. |
+| 36 | Mittelfranken-West | a) | Grunderwerbsteuer |  | Mittelfranken-Ost, dort jedoch nur Landkreis Roth und kreisfreie Stadt Schwabach |
 |  |  | b) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Eichstätt,<br>Mittelfranken-Ost, dort jedoch nur kreisfreie Stadt Schwabach und vom Landkreis Roth die Städte Abenberg, Roth und Spalt, die Gemeinden Büchenbach, Georgensgmünd, Kammerstein, Rednitzhembach, Rohr, Schwanstetten und Wendelstein sowie die gemeindefreien Gebiete Abenberger Wald, Dechenwald, Heidenberg, Forst Kleinschwarzenlohe und Soos, Nürnberg |
-| 49 | Nürnberg | a) | Betriebsprüfung von Körperschaften |  | Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth und kreisfreie Stadt Schwabach |
+| 37 | Nürnberg | a) | Betriebsprüfung von Körperschaften |  | Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth und kreisfreie Stadt Schwabach |
 |  |  | b) | Umsatzsteuerprüfung von Körperschaften |  | Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth und kreisfreie Stadt Schwabach |
-|  |  | c) | Bußgeld- und Strafsachen |  | Mittelfranken-Ost,<br>Mittelfranken-West,<br>Neumarkt i.d.OPf. |
-|  |  | d) | Steuerfahndung |  | Mittelfranken-Ost,<br>Mittelfranken-West,<br>Neumarkt i.d.OPf. |
+|  |  | c) | Bußgeld- und Strafsachen |  | Mittelfranken-Ost,<br>Mittelfranken-West, |
+|  |  | d) | Steuerfahndung |  | Mittelfranken-Ost,<br>Mittelfranken-West, |
 |  |  | e) | Steuerfahndung im Zusammenhang mit der Bearbeitung von Verdachtsmeldungen nach dem Geldwäschegesetz (GWG-Meldungen) und der Mitteilungen zur Bekämpfung der Geldwäsche und Terrorismusfinanzierung (§ 31b AO-Mitteilungen) |  | alle Finanzämter des Freistaates Bayern |
 |  |  | f) | Steuerfahndung in Zusammenhang mit der Bekämpfung der organisierten Kriminalität oder Korruption, bandenmäßiger oder gewerbsmäßiger Begehung und bei anderen besonders schweren Fällen der Steuerhinterziehung |  | alle Finanzämter der Regierungsbezirke Oberpfalz, Mittel-, Ober- und Unterfranken |
 |  |  | g) | Besteuerung von Körperschaften |  | Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth und kreisfreie Stadt Schwabach |
@@ -484,14 +422,15 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | j) | Gesonderte Feststellungen nach § 180 Abs. 5 Nr. 1 AO |  | alle Finanzämter der Regierungsbezirke Oberpfalz, Mittel-, Ober- und Unterfranken |
 |  |  | k) | Lohnsteueraußenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Mittelfranken-Ost, dort jedoch nur Landkreis Nürnberger Land, Landkreis Roth und kreisfreie Stadt Schwabach |
 |  |  | l) | Umsatzbesteuerung aller Organisationseinheiten des Finanzamts München nach § 18 Abs. 4f Satz 1 und 4 UStG |  | München |
-| 50 | Aschaffenburg | a) | Besteuerung der Körperschaften |  | Obernburg a. Main |
+|  |  | m) | Betriebsprüfung von Kreditinstituten (Unternehmensart K) |  | alle Finanzämter der Regierungsbezirke Mittel-, Ober- und Unterfranken, Oberpfalz und Niederbayern |
+| 38 | Aschaffenburg | a) | Besteuerung der Körperschaften |  | Obernburg a. Main |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Obernburg a. Main |
 |  |  | c) | Betriebsprüfung |  | Obernburg a. Main |
 |  |  | d) | Umsatzsteuerprüfung |  | Obernburg a. Main |
 |  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Obernburg a. Main |
 |  |  | f) | Liquiditätsprüfung |  | Obernburg a. Main |
 |  |  | g) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Lohr a. Main,<br>Obernburg a.Main |
-| 51 | Bad Kissingen | a) | Besteuerung der Körperschaften |  | Bad Neustadt a. d. Saale |
+| 39 | Bad Kissingen | a) | Besteuerung der Körperschaften |  | Bad Neustadt a. d. Saale |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Bad Neustadt a. d. Saale |
 |  |  | c) | Betriebsprüfung |  | Bad Neustadt a. d. Saale |
 |  |  | d) | Umsatzsteuerprüfung |  | Bad Neustadt a. d. Saale |
@@ -499,10 +438,10 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | f) | Grunderwerbsteuer |  | Aschaffenburg,<br>Bad Neustadt a. d. Saale,<br>Lohr a. Main,<br>Obernburg a. Main |
 |  |  | g) | Erhebung |  | Aschaffenburg, Bad Neustadt a.d. Saale, Lohr a. Main, Obernburg a. Main |
 |  |  | h) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Bad Neustadt a.d. Saale,<br>Zeil a. Main |
-| 54 | Lohr a. Main | a) | Grunderwerbsteuer |  | Mittelfranken-Ost, dort jedoch nur Landkreise Nürnberger Land, Erlangen-Höchstadt und kreisfreie Stadt Erlangen,<br>Nürnberg |
+| 42 | Lohr a. Main | a) | Grunderwerbsteuer |  | Mittelfranken-Ost, dort jedoch nur Landkreise Nürnberger Land, Erlangen-Höchstadt und kreisfreie Stadt Erlangen,<br>Nürnberg |
 |  |  | b) | Erbschaftsteuer, Schenkungsteuer |  | Aschaffenburg,<br>Bad Kissingen,<br>Bad Neustadt a.d.Saale,<br>Kitzingen,<br>Mittelfranken-West,<br>Obernburg a. Main,<br>Schweinfurt,<br>Würzburg,<br>Zeil a.Main |
 |  |  | c) | gesonderte Feststellungen nach § 151 Abs. 1 Nrn. 2 bis 4 BewG, § 13a und § 13b ErbStG |  | Aschaffenburg,<br>Bad Kissingen,<br>Bad Neustadt a.d.Saale,<br>Kitzingen,<br>Mittelfranken-West,<br>Obernburg a. Main,<br>Schweinfurt,<br>Würzburg,<br>Zeil a.Main |
-| 56 | Schweinfurt | a) | Besteuerung der Körperschaften |  | Zeil a. Main |
+| 44 | Schweinfurt | a) | Besteuerung der Körperschaften |  | Zeil a. Main |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Zeil a. Main |
 |  |  | c) | Betriebsprüfung |  | Zeil a. Main |
 |  |  | d) | Umsatzsteuerprüfung |  | Zeil a. Main |
@@ -511,7 +450,7 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | g) | Erhebung |  | Kitzingen,<br>Würzburg,<br>Zeil a. Main |
 |  |  | h) | Liquiditätsprüfung |  | Bad Kissingen,<br>Bad Neustadt a. d. Saale,<br>Zeil a. Main |
 |  |  | i) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Kitzingen,<br>Würzburg |
-| 57 | Würzburg | a) | Besteuerung der Körperschaften |  | Kitzingen |
+| 45 | Würzburg | a) | Besteuerung der Körperschaften |  | Kitzingen |
 |  |  | b) | Veranlagung der steuerpflichtigen natürlichen Personen ohne Wohnsitz oder gewöhnlichen Aufenthalt im Inland, die beim Freistaat Bayern oder bei einem Arbeitgeber, der vom Landesamt für Finanzen abgerechnet wird, beschäftigt sind, wenn Einkünfte aus nichtselbständiger Arbeit in die Veranlagung einzubeziehen sind |  | alle Finanzämter des Freistaates Bayern |
 |  |  | c) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Kitzingen |
 |  |  | d) | Bußgeld- und Strafsachen |  | Aschaffenburg,<br>Bad Kissingen,<br>Bad Neustadt a. d. Saale,<br>Kitzingen,<br>Lohr a. Main,<br>Obernburg a. Main,<br>Schweinfurt |
@@ -522,16 +461,16 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | i) | Steuerfahndung |  | Aschaffenburg,<br>Bad Kissingen,<br>Bad Neustadt a. d. Saale,<br>Kitzingen,<br>Lohr a. Main,<br>Obernburg a. Main,<br>Schweinfurt |
 |  |  | j) | Liquiditätsprüfung |  | Lohr a. Main,<br>Kitzingen |
 |  | **Regierungsbezirk Schwaben** |  |  |  |  |
-| 59 | Augsburg-Land | a) | Grunderwerbsteuer |  | Augsburg-Stadt |
+| 47 | Augsburg-Land | a) | Grunderwerbsteuer |  | Augsburg-Stadt |
 |  |  | b) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Augsburg-Stadt,<br>Dillingen |
-| 60 | Augsburg-Stadt | a) | Gesonderte Feststellungen nach § 180 Abs. 5 Nr. 1 AO |  | alle Finanzämter des Regierungsbezirks Schwaben |
+| 48 | Augsburg-Stadt | a) | Gesonderte Feststellungen nach § 180 Abs. 5 Nr. 1 AO |  | alle Finanzämter des Regierungsbezirks Schwaben |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Augsburg-Land |
 |  |  | c) | Bußgeld- und Strafsachen |  | Augsburg-Land,<br>Dillingen a. d. Donau,<br>Eichstätt,<br>Günzburg,<br>Ingolstadt,<br>Landsberg am Lech,<br>Neu-Ulm,<br>Nördlingen,<br>Pfaffenhofen a. d. Ilm,<br>Schrobenhausen |
 |  |  | d) | Steuerfahndung |  | Augsburg-Land,<br>Dillingen a. d. Donau,<br>Eichstätt,<br>Günzburg,<br>Ingolstadt,<br>Landsberg am Lech,<br>Neu-Ulm,<br>Nördlingen,<br>Pfaffenhofen a. d. Ilm,<br>Schrobenhausen |
 |  |  | e) | Liquiditätsprüfung |  | Augsburg-Land,<br>Nördlingen |
-| 62 | Günzburg | a) | Erhebung |  | Augsburg-Land,<br>Augsburg-Stadt,<br>Dillingen,<br>Neu-Ulm,<br>Nördlingen |
+| 50 | Günzburg | a) | Erhebung |  | Augsburg-Land,<br>Augsburg-Stadt,<br>Dillingen,<br>Neu-Ulm,<br>Nördlingen |
 |  |  | b) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Memmingen,<br>Neu-Ulm |
-| 63 | Kaufbeuren | a) | Besteuerung der Körperschaften |  | Landsberg am Lech |
+| 51 | Kaufbeuren | a) | Besteuerung der Körperschaften |  | Landsberg am Lech |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Landsberg am Lech |
 |  |  | c) | Erbschaftsteuer, Schenkungsteuer |  | Garmisch-Partenkirchen,<br>Kempten (Allgäu),<br>Landsberg am Lech,<br>Lindau (Bodensee),<br>München,<br>Starnberg,<br>Weilheim-Schongau,<br>Wolfratshausen |
 |  |  | d) | gesonderte Feststellungen nach § 151 Abs. 1 Nrn. 2 bis 4 BewG, § 13a und § 13b ErbStG |  | Garmisch-Partenkirchen,<br>Kempten (Allgäu),<br>Landsberg am Lech,<br>Lindau (Bodensee),<br>München,<br>Starnberg,<br>Weilheim-Schongau,<br>Wolfratshausen |
@@ -539,7 +478,7 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | f) | Umsatzsteuerprüfung |  | Landsberg am Lech |
 |  |  | g) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Landsberg am Lech |
 |  |  | h) | Erhebung |  | Kempten (Allgäu), Lindau (Bodensee), Memmingen |
-| 64 | Kempten (Allgäu) | a) | Besteuerung der Körperschaften |  | Lindau (Bodensee) |
+| 52 | Kempten (Allgäu) | a) | Besteuerung der Körperschaften |  | Lindau (Bodensee) |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Lindau (Bodensee) |
 |  |  | c) | Bußgeld- und Strafsachen |  | Garmisch-Partenkirchen,<br>Kaufbeuren,<br>Lindau (Bodensee),<br>Memmingen,<br>Weilheim-Schongau |
 |  |  | d) | Betriebsprüfung |  | Lindau (Bodensee) |
@@ -548,15 +487,15 @@ Prof. Dr. Kurt Faltlhauser, Staatsminister
 |  |  | g) | Steuerfahndung |  | Garmisch-Partenkirchen,<br>Kaufbeuren,<br>Lindau (Bodensee),<br>Memmingen,<br>Weilheim-Schongau |
 |  |  | h) | Liquiditätsprüfung |  | Kaufbeuren,<br>Lindau (Bodensee) |
 |  |  | i) | Durchführung des Gesetzes zur Schätzung des landwirtschaftlichen Kulturbodens |  | Kaufbeuren,<br>Lindau (Bodensee) |
-| 66 | Memmingen | a) | Grunderwerbsteuer |  | Kaufbeuren,<br>Kempten (Allgäu),<br>Lindau (Bodensee) |
-| 67 | Neu-Ulm | a) | Besteuerung der Körperschaften |  | Günzburg |
+| 54 | Memmingen | a) | Grunderwerbsteuer |  | Kaufbeuren,<br>Kempten (Allgäu),<br>Lindau (Bodensee) |
+| 55 | Neu-Ulm | a) | Besteuerung der Körperschaften |  | Günzburg |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Günzburg |
 |  |  | c) | Betriebsprüfung |  | Günzburg |
 |  |  | d) | Umsatzsteuerprüfung |  | Günzburg |
 |  |  | e) | Lohnsteuer-Außenprüfung bei Arbeitgebern mit mehr als 499 Arbeitnehmern |  | Günzburg |
 |  |  | f) | Grunderwerbsteuer |  | Dillingen a. d. Donau,<br>Günzburg,<br>Nördlingen |
 |  |  | g) | Liquiditätsprüfung |  | Dillingen a. d. Donau,<br>Günzburg,<br>Memmingen |
-| 68 | Nördlingen | a) | Besteuerung der Körperschaften |  | Dillingen a. d Donau |
+| 56 | Nördlingen | a) | Besteuerung der Körperschaften |  | Dillingen a. d Donau |
 |  |  | b) | Steuerabzug bei beschränkt Steuerpflichtigen nach § 50a Abs. 1 EStG |  | Dillingen a. d. Donau |
 |  |  | c) | Erbschaftsteuer, Schenkungsteuer |  | Augsburg-Land,<br>Augsburg-Stadt,<br>Dachau,<br>Dillingen a. d. Donau,<br>Eichstätt,<br>Erding,<br>Freising,<br>Fürstenfeldbruck,<br>Günzburg,<br>Ingolstadt,<br>Memmingen,<br>Neu-Ulm,<br>Pfaffenhofen a. d. Ilm,<br>Schrobenhausen |
 |  |  | d) | gesonderte Feststellungen nach § 151 Abs. 1 Nrn. 2 bis 4 BewG, § 13a und § 13b ErbStG |  | Augsburg-Land,<br>Augsburg-Stadt,<br>Dachau,<br>Dillingen a. d. Donau,<br>Eichstätt,<br>Erding,<br>Freising,<br>Fürstenfeldbruck,<br>Günzburg,<br>Ingolstadt,<br>Memmingen,<br>Neu-Ulm,<br>Pfaffenhofen a. d. Ilm,<br>Schrobenhausen |

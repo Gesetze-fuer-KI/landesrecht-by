@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BayWG
 titel: Bayerisches Wassergesetz
-stand: Fassung gültig ab 15.12.2026
-gilt_ab: '2026-12-15'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayWG
 ---
 
 # Bayerisches Wassergesetz (BayWG)
 
-Stand: Fassung gültig ab 15.12.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayWG>
 
@@ -530,6 +530,11 @@ Ist der Freistaat Bayern zum Ausbau verpflichtet, so wird der Ausbau von den Was
 nach Abzug der Allgemeinkosten. ⁵Erhält zum Zeitpunkt nach Satz 4 Nr. 4 eine Gemeinde Stabilisierungshilfen nach Art. 11 des Bayerischen Finanzausgleichsgesetzes (BayFAG) oder gehört sie zum finanzkraftschwächsten Zehntel ihrer jeweiligen Größenklasse, ermittelt anhand der vom Landesamt für Statistik veröffentlichten Daten, kann abweichend von Satz 1 von der Erhebung von Beiträgen und Vorschüssen ganz oder teilweise abgesehen werden, soweit die Erhebung nach Lage des einzelnen Falls unbillig wäre; § 163 der Abgabenordnung (AO) gilt entsprechend. ⁶Beiträge und Vorschüsse nach Satz 1 werden durch die Wasserwirtschaftsämter festgesetzt, sofern diese nicht in einem öffentlich-rechtlichen Vertrag festgelegt wurden.
 
 (3) ¹Erlangt eine Person durch einen Ausbau, der in einem anderen Land durchgeführt wird, einen Vorteil, so ist sie verpflichtet, auf Verlangen der zuständigen Behörde des Landes, in dem der Ausbau durchgeführt wird, nach den Bestimmungen des dortigen Rechts Kostenbeiträge zu leisten. ²Das gilt nur, soweit Gegenseitigkeit besteht.
+
+<!-- norm id="art42a" -->
+#### Art. 42a Moorwiedervernässung (zu § 67 Abs. 2 WHG)
+
+¹Maßnahmen zur Wiedervernässung von entwässerten Moor- oder Anmoorflächen stehen dem Gewässerausbau gleich. ²Dies gilt nicht, wenn sich die Maßnahme ausschließlich auf erlaubnisfreie Gewässerbenutzungen oder die Rückgängigmachung von erlaubnisfreien Gewässerbenutzungen beschränkt.
 
 <!-- gliederung id="teil3-abschnitt6" ebene="2" -->
 ### Abschnitt 6 Schutz vor Hochwasser und Dürre, Wasser- und Eisgefahr

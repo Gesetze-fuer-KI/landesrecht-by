@@ -3,14 +3,14 @@ land: BY
 abkuerzung: KurtaxV
 titel: Verordnung über die Erhebung der Kurtaxe
 kurztitel: Kurtax-Verordnung
-stand: Fassung gültig ab 01.01.2025
-gilt_ab: '2025-01-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BayKurtaxV
 ---
 
 # Verordnung über die Erhebung der Kurtaxe (KurtaxV)
 
-Stand: Fassung gültig ab 01.01.2025
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BayKurtaxV>
 
@@ -161,22 +161,22 @@ Der Kurbezirk umfasst das Gebiet des Markts Bad Bocklet, ausgenommen den Gemeind
 | **Nr.** | **Staatsbad** | **EURO** |
 |---|---|---|
 | **1.** | **Bad Reichenhall:** |  |
-| 1.1 | Normalsatz | 3,60 |
-| 1.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 3,10 |
-| 1.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 1,80 |
+| 1.1 | Normalsatz | 3,70 |
+| 1.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 3,20 |
+| 1.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 1,85 |
 | **2.** | **Bad Steben:** |  |
-| 2.1 | Normalsatz | 3,40 |
-| 2.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 2,90 |
-| 2.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 1,70 |
+| 2.1 | Normalsatz | 3,50 |
+| 2.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 3,00 |
+| 2.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 1,75 |
 | **3.** | **Bad Kissingen:** |  |
-| 3.1 | Normalsatz | 4,00 |
-| 3.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 3,50 |
-| 3.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 2,00 |
+| 3.1 | Normalsatz | 4,10 |
+| 3.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 3,60 |
+| 3.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 2,05 |
 | **4.** | **Bad Brückenau:** |  |
-| 4.1 | Normalsatz | 3,30 |
-| 4.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 2,80 |
-| 4.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 1,65 |
+| 4.1 | Normalsatz | 3,40 |
+| 4.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 2,90 |
+| 4.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 1,70 |
 | **5.** | **Bad Bocklet:** |  |
-| 5.1 | Normalsatz | 2,80 |
-| 5.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 2,30 |
-| 5.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 1,40 |
+| 5.1 | Normalsatz | 2,90 |
+| 5.2 | Gäste gemäß § 4 Abs. 2 Nr. 1 | 2,40 |
+| 5.3 | Gäste gemäß § 4 Abs. 2 Nr. 2 und 3 | 1,45 |

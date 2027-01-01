@@ -2,14 +2,14 @@
 land: BY
 abkuerzung: BaySchFG
 titel: Bayerisches Schulfinanzierungsgesetz
-stand: Fassung gültig ab 01.08.2026
-gilt_ab: '2026-08-01'
+stand: Fassung gültig ab 01.01.2027
+gilt_ab: '2027-01-01'
 quelle: https://www.gesetze-bayern.de/Content/Document/BaySchFG
 ---
 
 # Bayerisches Schulfinanzierungsgesetz (BaySchFG)
 
-Stand: Fassung gültig ab 01.08.2026
+Stand: Fassung gültig ab 01.01.2027
 
 Quelle: <https://www.gesetze-bayern.de/Content/Document/BaySchFG>
 
@@ -70,7 +70,27 @@ Bei dem Betrieb und der Unterhaltung öffentlicher Schulen wirken Staat und komm
 
 (2) Der Staat gewährt den Gemeinden, Schulverbänden, Landkreisen und Bezirken Finanzhilfen nach Maßgabe des Bayerischen Finanzausgleichsgesetzes zu der notwendigen Beförderung der Schülerinnen und Schüler an Grundschulen, an Mittelschulen und an Förderschulen auf dem Schulweg.
 
-(3) ¹Der Staat unterstützt die Gemeinden, Schulverbände, Landkreise und Bezirke für Haushaltsjahre ab dem 1. Januar 2025 bei der Finanzierung der technischen Wartung und Pflege der schulischen digitalen Infrastruktur durch Zuweisungen. ²Die Höhe der Zuweisungen wird als Pauschalbetrag je Schülerin und Schüler und Haushaltsjahr bemessen und durch das Staatsministerium im Einvernehmen mit dem Staatsministerium der Finanzen und für Heimat durch Rechtsverordnung geregelt. ³Grundlage für die erstmalige Bemessung ist die Hälfte der Gesamtsumme der nach einer Erhebung bei den kommunalen Körperschaften angefallenen notwendigen Ist-Kosten. ⁴Die Höhe des Pauschalbetrags soll nach Schulart und Größe der Schule gestaffelt werden. ⁵Sie ist im Abstand von jeweils drei Jahren durch eine Erhebung der notwendigen Ist-Kosten zu überprüfen und erforderlichenfalls anzupassen.
+(3) ¹Der Staat unterstützt die Gemeinden, Schulverbände, Landkreise und Bezirke durch Zuweisungen zu den notwendigen Kosten der Investitionen in die schulische digitale Infrastruktur. ²Dazu werden für die Gebäude-Digitalinfrastruktur, für mobile Endgeräte sowie für digitale Bildungsmedien und KI-Anwendungen Pauschalbeträge je Schülerin und Schüler und Haushaltsjahr entsprechend folgender Tabelle gewährt:
+
+| **Nr.** | **Schulart** | **Gebäude-Digitalinfrastruktur** | **Mobile Endgeräte** | **Digitale Bildungsmedien und KI-Anwendungen** |
+|---|---|---|---|---|
+| 1. | Grundschule | 45,40 € | 59,40 € | 4,68 € |
+| 2. | Mittelschule | 69,88 € | 46,54 € | 11,06 € |
+| 3. | Förderzentrum<br>(Jahrgangsstufen 1 bis 6) | 94,16 € | 94,78 € | 6,67 € |
+| 4. | Förderzentrum<br>(Jahrgangsstufen 7 bis 10) | 94,16 € | 140,29 € | 15,08 € |
+| 5. | Realschule, Gymnasium, Schule besonderer Art gemäß Art. 122 Abs. 1 BayEUG | 42,84 € | 39,55 € | 11,44 € |
+| 6. | Realschule zur sonderpädagogischen Förderung | 100,83 € | 66,52 € | 13,11 € |
+| 7. | Abendrealschule, Abendgymnasium, Kolleg | 72,99 € | 107,99 € | 13,53 € |
+| 8. | Wirtschaftsschule<br>(Jahrgangsstufen 5 und 6) | 61,97 € | 64,59 € | 7,28 € |
+| 9. | Wirtschaftsschule<br>(Jahrgangsstufen 7 bis 11) | 61,97 € | 31,19 € | 13,26 € |
+| 10. | Berufsschule | 89,94 € | 61,10 € | 9,48 € |
+| 11. | Fachoberschule, Berufsoberschule | 50,07 € | 65,02 € | 7,30 € |
+| 12. | Berufsfachschule, Fachschule, Fachakademie | 104,20 € | 86,92 € | 11,13 € |
+| 13. | Berufliche Förderschule | 161,17 € | 83,14 € | 10,84 € |
+
+³Schülerinnen und Schüler in Teilzeitbeschulung werden an Berufsschulen mit dem Faktor 0,4, an Berufsschulen zur sonderpädagogischen Förderung mit dem Faktor 0,55 und an sonstigen beruflichen Schulen und beruflichen Schulen zur sonderpädagogischen Förderung mit dem Faktor 0,5 berücksichtigt. ⁴Die staatlichen Zuweisungen können innerhalb der Zweckbindung nach Satz 1 flexibel eingesetzt werden; für digitale Schulbücher sind vorrangig die Zuweisungen nach Art. 22 zu verwenden. ⁵Die Pauschalbeträge nach Satz 2 werden entsprechend der Änderung des Verbraucherpreisindex für Bayern im abgelaufenen Kalenderjahr durch Rechtsverordnung des Staatsministeriums jährlich zum 1. Januar angepasst.
+
+(4) ¹Der Staat unterstützt die Gemeinden, Schulverbände, Landkreise und Bezirke bei der Finanzierung der technischen Wartung und Pflege der schulischen digitalen Infrastruktur durch Zuweisungen. ²Die Höhe der Zuweisungen wird als Pauschalbetrag je Schülerin und Schüler und Haushaltsjahr bemessen und durch das Staatsministerium im Einvernehmen mit dem Staatsministerium der Finanzen und für Heimat durch Rechtsverordnung geregelt. ³Grundlage für die erstmalige Bemessung ist die Hälfte der Gesamtsumme der nach einer Erhebung bei den kommunalen Körperschaften angefallenen notwendigen Ist-Kosten. ⁴Die Höhe des Pauschalbetrags soll nach Schulart und Größe der Schule gestaffelt werden. ⁵Sie ist im Abstand von jeweils drei Jahren durch eine Erhebung der notwendigen Ist-Kosten zu überprüfen und erforderlichenfalls anzupassen.
 
 <!-- gliederung id="zweiterteil-abschnittii" ebene="2" -->
 ### Abschnitt II Staatliche Schulen
@@ -147,8 +167,8 @@ Der Staat trägt den Personalaufwand.
 |---|---|---|
 | 1. | Grundschulen und Mittelschulen | 1 425 €, |
 | 2. | Realschulen und Abendrealschulen | 850 €, |
-| 3. | Gymnasien – einschließlich Kollegs – und Abendgymnasien | 975 €, |
-| 4. | Wirtschaftsschulen | 1 800€. |
+| 3. | Gymnasien – einschließlich Kollegs – und Abendgymnasien | 900 €, |
+| 4. | Wirtschaftsschulen | 1 675 €. |
 
 ³Die Pauschalen sind am 1. Juli eines jeden Haushaltsjahres fällig und werden im Abstand von zwei Jahren durch Rechtsverordnung des Staatsministeriums nach folgenden Regeln angepasst:
 
@@ -260,15 +280,15 @@ Die kommunale Körperschaft, die Dienstherr des Lehrpersonals ist, trägt den Pe
 - 2\. Realschulen
   | **Anzahl der Schüler** | **je Schüler … LWStd** | **für die ersten … Schüler** | **LWStd** |
   |---|---|---|---|
-  | 0 bis 100 | 1,616 | – | – |
-  | 101 bis 200 | 1,558 | 100 | 161,6 |
-  | 201 bis 300 | 1,501 | 200 | 317,4 |
-  | 301 bis 400 | 1,443 | 300 | 467,5 |
-  | 401 bis 500 | 1,386 | 400 | 611,8 |
-  | 501 bis 600 | 1,386 | 500 | 750,4 |
-  | 601 bis 700 | 1,386 | 600 | 889,0 |
-  | 701 bis 800 | 1,327 | 700 | 1 027,6 |
-  | ab 801 | 1,327 | 800 | 1 160,3 |
+  | 0 bis 100 | 1,605 | – | – |
+  | 101 bis 200 | 1,547 | 100 | 160,5 |
+  | 201 bis 300 | 1,490 | 200 | 315,2 |
+  | 301 bis 400 | 1,433 | 300 | 464,2 |
+  | 401 bis 500 | 1,376 | 400 | 607,5 |
+  | 501 bis 600 | 1,376 | 500 | 745,1 |
+  | 601 bis 700 | 1,376 | 600 | 882,7 |
+  | 701 bis 800 | 1,318 | 700 | 1 020,3 |
+  | ab 801 | 1,318 | 800 | 1 152,1 |
 - 3\. Abendgymnasien
   | **Anzahl der Schüler** | **je Schüler … LWStd** | **für die ersten … Schüler** | **LWStd** |
   |---|---|---|---|
@@ -315,7 +335,7 @@ Die kommunale Körperschaft, die Dienstherr des Lehrpersonals ist, trägt den Pe
 
 (1) ¹Der Schulträger kann für jede Gastschülerin und jeden Gastschüler einen Beitrag (Gastschulbeitrag), für jede Gastschülerin und jeden Gastschüler an Berufsschulen und Berufsschulen zur sonderpädagogischen Förderung einen Kostenersatz in entsprechender Anwendung des Art. 10 verlangen. ²Der Kostenersatz je Schülerin bzw. Schüler wird dabei errechnet, indem der laufende Personalaufwand und der Schulaufwand nach Abzug der staatlichen Leistungen durch die Gesamtschülerzahl geteilt wird.
 
-(2) ¹Für Gastschülerinnen und Gastschüler an kommunalen Realschulen, Abendrealschulen, Gymnasien – einschließlich Kollegs –, Abendgymnasien und Wirtschaftsschulen kann zusätzlich zu den Pauschalen für den laufenden Schulaufwand nach Art. 10 Abs. 3 eine jährliche Gastschulbeitragspauschale von 850 € verlangt werden. ²Diese Pauschale ist am 1. Juli eines jeden Haushaltsjahres fällig und wird im Abstand von zwei Jahren durch Rechtsverordnung des Staatsministeriums nach folgenden Regeln angepasst:
+(2) ¹Für Gastschülerinnen und Gastschüler an kommunalen Realschulen, Abendrealschulen, Gymnasien – einschließlich Kollegs –, Abendgymnasien und Wirtschaftsschulen kann zusätzlich zu den Pauschalen für den laufenden Schulaufwand nach Art. 10 Abs. 3 eine jährliche Gastschulbeitragspauschale von 900 € verlangt werden. ²Diese Pauschale ist am 1. Juli eines jeden Haushaltsjahres fällig und wird im Abstand von zwei Jahren durch Rechtsverordnung des Staatsministeriums nach folgenden Regeln angepasst:
 
 - 1\. Der Unterschiedsbetrag zwischen einem fiktiven Lehrpersonalzuschuss von 100 v. H. nach Maßgabe der Art. 17 und 18 und dem Haushaltsansatz des Lehrpersonalzuschusses im Jahr vor dem Fortschreibungsjahr für die betreffenden Schularten insgesamt wird durch die Gesamtschülerzahl der kommunalen Schularten für das dem Fortschreibungsjahr vorvorhergehende Jahr geteilt.
 - 2\. Der so ermittelte Durchschnittsbetrag wird durch drei geteilt und auf volle 25 € kaufmännisch gerundet.
@@ -434,7 +454,13 @@ Der Schulträger trägt den Personalaufwand und den Schulaufwand.
 <!-- norm id="art30" -->
 #### Art. 30 Digitale Infrastruktur
 
-¹Für den Aufwand bei der technischen Wartung und Pflege der schulischen digitalen Infrastruktur gewährt der Staat dem Schulträger einen Zuschuss in entsprechender Anwendung des Art. 5 Abs. 3. ²Dem Träger einer privaten Förderschule oder einer privaten Schule für Kranke wird der Zuschuss in doppelter Höhe gewährt.
+¹Für die notwendigen Kosten der Investitionen in die schulische digitale Infrastruktur sowie für den Aufwand bei ihrer technischen Wartung und Pflege gewährt der Staat dem Schulträger einen Zuschuss in entsprechender Anwendung des Art. 5 Abs. 3 und 4. ²Abweichend von Satz 1 wird dem Träger einer privaten Förderschule oder einer privaten Schule für Kranke der Zuschuss
+
+- 1\. für die Gebäude-Digitalinfrastruktur in 1,667-facher Höhe,
+- 2\. für mobile Endgeräte an Realschulen zur sonderpädagogischen Förderung in 1,208-facher Höhe, im Übrigen in 1,491-facher Höhe und
+- 3\. für digitale Bildungsmedien und KI-Anwendungen sowie für die technische Wartung und Pflege in 2,0-facher Höhe
+
+gewährt.
 
 <!-- gliederung id="dritterteil-abschnittii" ebene="2" -->
 ### Abschnitt II Private Grundschulen und Mittelschulen
@@ -822,7 +848,7 @@ Das Staatsministerium wird ermächtigt, soweit erforderlich im Einvernehmen mit 
 - 8\. den Schulgeldersatz beim Besuch von Ersatzschulen gemäß Art. 47 Abs. 3 und 4,
 - 9\. die Berücksichtigung von Praktika (Art. 50 Abs. 4 BayEUG) bei der Gewährung von Zuschüssen und von Schulgeldersatz nach diesem Gesetz,
 - 10\. die näheren Voraussetzungen für die notwendige Beförderung der Schülerinnen und Schüler an Grundschulen, Mittelschulen und an Förderschulen auf dem Schulweg (Art. 3 Abs. 4, Art. 57 Abs. 1 Satz 2),
-- 11\. das Nähere über Bemessung und Berechnung der Zuweisungen nach Art. 5 Abs. 3,
+- 11\. das Nähere über Bemessung und Berechnung der Zuweisungen nach Art. 5 Abs. 3 und 4,
 - 12\. die Pauschalierung oder Budgetierung des Kostenersatzes für den notwendigen Schulaufwand insgesamt schulbezogen oder für bestimmte Kostengruppen – einschließlich des Baukostenersatzes – bei privaten Grundschulen, Mittelschulen, Förderschulen und Klinikschulen; als Anhalt dienen die durchschnittlichen Aufwendungen der öffentlichen und privaten Schulen in den letzten fünf Jahren und die allgemeine Preisentwicklung,
 - 13\. die Mindesterfordernisse für den Sachaufwand der Förderschule und der Klinikschule,
 - 14\. den Umfang der Kostenpflicht bei Unterbringung in Heimen oder ähnlichen Einrichtungen bei Förderschulen,
